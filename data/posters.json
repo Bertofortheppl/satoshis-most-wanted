@@ -3249,7 +3249,7 @@
       "dead_attempts": 40,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 19,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -9578,6 +9578,731 @@
       ]
     },
     {
+      "id": "bounty_sweep-83dc19a601e5368a",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "tine1117/oss-hunter-livefire#1",
+      "title": "parse_duration drops the days (d) unit",
+      "url": "https://github.com/tine1117/oss-hunter-livefire/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "tine1117",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "tine1117/oss-hunter-livefire",
+      "repo_archived": false,
+      "repo_last_push": "2026-06-18",
+      "contested_prs": 55,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "VexCode24",
+          "title": "Fix day duration parsing",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 7,
+          "user": "LPC-0828",
+          "title": "Fix parse_duration day unit handling",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 9,
+          "user": "Recon1993",
+          "title": "Fix parse_duration day unit handling",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 10,
+          "user": "mateoalifraco",
+          "title": "fix: support days in duration parser",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 11,
+          "user": "luisalias007-cmyk",
+          "title": "Fix days unit in parse_duration",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 12,
+          "user": "cryptomentor139-cell",
+          "title": "fix: count days in parse_duration",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 13,
+          "user": "s0584273828-ctrl",
+          "title": "fix: support days (`d`) unit in parse_duration",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 14,
+          "user": "barton87",
+          "title": "fix: count day duration unit",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 15,
+          "user": "fxpolice1-sketch",
+          "title": "Fix parse_duration days unit",
+          "state": "open",
+          "age_days": 179
+        },
+        {
+          "number": 17,
+          "user": "vinhcafe25-ops",
+          "title": "fix: count the days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 179
+        },
+        {
+          "number": 19,
+          "user": "bryantrinh",
+          "title": "[Antigravity] parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 178
+        },
+        {
+          "number": 20,
+          "user": "luresun1988-bot",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 178
+        },
+        {
+          "number": 21,
+          "user": "florerialife-ship-it",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 22,
+          "user": "sam-bamboo1979",
+          "title": "fix: add days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 24,
+          "user": "asddda121",
+          "title": "Fix day duration parsing",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 26,
+          "user": "gptgiw-oss",
+          "title": "fix: add days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 27,
+          "user": "makaiachildress-web",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 29,
+          "user": "gavin2014",
+          "title": "Fix parse_duration day unit",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 32,
+          "user": "Lequanganh241209",
+          "title": "fix: include days in duration parsing",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 33,
+          "user": "1612324529zby-blip",
+          "title": "fix: include days in duration parsing",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 34,
+          "user": "hanuas",
+          "title": "Fix day duration parsing",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 35,
+          "user": "yeb-sls",
+          "title": "fix: include days in duration parsing",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 37,
+          "user": "tivanovic21",
+          "title": "Fix days unit parsing",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 39,
+          "user": "380712766-dot",
+          "title": "fix: support day duration unit",
+          "state": "open",
+          "age_days": 175
+        },
+        {
+          "number": 40,
+          "user": "smithtaylor7748-ops",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 175
+        },
+        {
+          "number": 41,
+          "user": "Modestiny",
+          "title": "fix: count days in parse_duration",
+          "state": "open",
+          "age_days": 175
+        },
+        {
+          "number": 44,
+          "user": "Viodmian",
+          "title": "fix: support days in duration parser",
+          "state": "open",
+          "age_days": 174
+        },
+        {
+          "number": 46,
+          "user": "SyntaxHQDEV",
+          "title": "fix: add missing days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 173
+        },
+        {
+          "number": 47,
+          "user": "dinghuang01-pixel",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 172
+        },
+        {
+          "number": 48,
+          "user": "CJN158",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 172
+        },
+        {
+          "number": 49,
+          "user": "maojianian25-png",
+          "title": "Fix parse_duration day unit",
+          "state": "open",
+          "age_days": 171
+        },
+        {
+          "number": 50,
+          "user": "minhhieu180920",
+          "title": "fix: add missing d (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 171
+        },
+        {
+          "number": 51,
+          "user": "qyu450724-source",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 171
+        },
+        {
+          "number": 52,
+          "user": "jiangyj545",
+          "title": "fix: add days (d) unit support to parse_duration (fixes #1)",
+          "state": "open",
+          "age_days": 171
+        },
+        {
+          "number": 53,
+          "user": "KaisAbiyyi",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 171
+        },
+        {
+          "number": 54,
+          "user": "iwanha",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 170
+        },
+        {
+          "number": 55,
+          "user": "NONONO3199",
+          "title": "fix: add days (\"d\") unit to parse_duration",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 56,
+          "user": "coagente",
+          "title": "Fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 57,
+          "user": "Votienduong2208",
+          "title": "fix: parse_duration to handle 'd' (days) unit",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 58,
+          "user": "GhostAOI",
+          "title": "Fix days unit in duration parser",
+          "state": "open",
+          "age_days": 168
+        },
+        {
+          "number": 59,
+          "user": "dmthong181096",
+          "title": "fix: add days (d) support to parse_duration",
+          "state": "open",
+          "age_days": 168
+        },
+        {
+          "number": 62,
+          "user": "lucahermes444-arch",
+          "title": "fix: add missing days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 63,
+          "user": "desh16gmz",
+          "title": "Fix parse_duration to handle days (d) unit",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 65,
+          "user": "XananasX7",
+          "title": "fix: add missing 'd' (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 66,
+          "user": "CribaGIT",
+          "title": "fix(#1): parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 166
+        },
+        {
+          "number": 68,
+          "user": "XananasX7",
+          "title": "fix: add missing 'd' (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 164
+        },
+        {
+          "number": 70,
+          "user": "GautamKumarOffical",
+          "title": "Add day (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 162
+        },
+        {
+          "number": 72,
+          "user": "protivon",
+          "title": "fix: count days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 161
+        },
+        {
+          "number": 73,
+          "user": "GautamKumarOffical",
+          "title": "fix: add missing days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 161
+        },
+        {
+          "number": 74,
+          "user": "ellitedom03",
+          "title": "fix: add missing 'd' (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 161
+        },
+        {
+          "number": 76,
+          "user": "spektre-labs",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 160
+        },
+        {
+          "number": 77,
+          "user": "aethernet404",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 159
+        },
+        {
+          "number": 78,
+          "user": "zzc18429155766",
+          "title": "fix: add days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 158
+        },
+        {
+          "number": 79,
+          "user": "luzhi53704-spec",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 158
+        },
+        {
+          "number": 80,
+          "user": "GautamKumarOffical",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 158
+        }
+      ],
+      "dead_attempts": 12,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 90,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "tine1117/oss-hunter-livefire",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:28:19Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-28",
+      "last_checked": "2026-11-28",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "12 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 163d ago (> 90d)",
+        "last reply 90d ago (> 60d)",
+        "contested by 55 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-c97f59b5c70d9978",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "revertinc/revert#372",
+      "title": "[REVER-48] Workday Integration",
+      "url": "https://github.com/revertinc/revert/issues/372",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "revertinc",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "revertinc/revert",
+      "repo_archived": false,
+      "repo_last_push": "2025-04-07",
+      "contested_prs": 17,
+      "contest_detail": [
+        {
+          "number": 653,
+          "user": "maoshuorz",
+          "title": "feat: add Workday ATS integration",
+          "state": "open",
+          "age_days": 266
+        },
+        {
+          "number": 661,
+          "user": "Aduersarius",
+          "title": "feat: add Workday ATS integration",
+          "state": "open",
+          "age_days": 82
+        },
+        {
+          "number": 662,
+          "user": "iprasen",
+          "title": "feat: add Workday ATS integration",
+          "state": "open",
+          "age_days": 78
+        },
+        {
+          "number": 666,
+          "user": "projectcarbonfiber",
+          "title": "feat: add Workday ATS integration",
+          "state": "open",
+          "age_days": 68
+        },
+        {
+          "number": 668,
+          "user": "Ahmed5754",
+          "title": "feat: add Workday ATS integration",
+          "state": "open",
+          "age_days": 60
+        },
+        {
+          "number": 674,
+          "user": "sonofkratos92",
+          "title": "feat(ats): add Workday connection and OAuth credential support",
+          "state": "open",
+          "age_days": 32
+        },
+        {
+          "number": 675,
+          "user": "heroking777",
+          "title": "feat: add Workday ATS integration",
+          "state": "open",
+          "age_days": 32
+        },
+        {
+          "number": 676,
+          "user": "kazuyaroz",
+          "title": "feat(ats): add Workday integration [REVER-48]",
+          "state": "open",
+          "age_days": 32
+        },
+        {
+          "number": 684,
+          "user": "garter-black",
+          "title": "feat(integrations): add Workday REST API v1 client and worker/job mappers (#372)",
+          "state": "open",
+          "age_days": 25
+        },
+        {
+          "number": 687,
+          "user": "mau16ro",
+          "title": "fix: solution for #372 ([REVER-48] Workday Integration)",
+          "state": "open",
+          "age_days": 23
+        },
+        {
+          "number": 690,
+          "user": "khuxaiphi-stack",
+          "title": "feat(ats): add Workday unified ATS integration (#372)",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 694,
+          "user": "ossamartinaaron09-ui",
+          "title": "feat(ats): add Workable and Workday adapters (#551, #372)",
+          "state": "open",
+          "age_days": 21
+        },
+        {
+          "number": 700,
+          "user": "almagas",
+          "title": "feat(ats): [REVER-48] Workday Integration (#372)",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 703,
+          "user": "satoshinakamoto666666",
+          "title": "feat(ats): add Workday REST v1 integration, OAuth2 token handler & unified mappe",
+          "state": "open",
+          "age_days": 17
+        },
+        {
+          "number": 706,
+          "user": "hussain-alsaibai",
+          "title": "feat(ats): wire Workday into the ATS services and OAuth flow",
+          "state": "open",
+          "age_days": 14
+        },
+        {
+          "number": 711,
+          "user": "y1149435315",
+          "title": "feat(ats): [REVER-48] add Workday ATS integration",
+          "state": "open",
+          "age_days": 0
+        },
+        {
+          "number": 713,
+          "user": "apdoi90",
+          "title": "feat: Workday Integration",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 7,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "revertinc/revert",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:50Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-28",
+      "last_checked": "2026-11-28",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "7 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 600d ago (> 90d)",
+        "contested by 17 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-cee3274f607ccbf1",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#4926",
+      "title": "[wildcard] Make callback boundaries unobservable for finite-state stream kernels",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4926",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-28",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 4927,
+          "user": "dankezo",
+          "title": "spikes: W-4926 callback-boundary checker for finite-state stream kernels (#4926)",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-28",
+      "last_checked": "2026-11-28",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "lightly contested (1 fresh PR)",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)"
+      ]
+    },
+    {
       "id": "bounty_sweep-1665704472a5ae15",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11318,464 +12043,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-83dc19a601e5368a",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "tine1117/oss-hunter-livefire#1",
-      "title": "parse_duration drops the days (d) unit",
-      "url": "https://github.com/tine1117/oss-hunter-livefire/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "tine1117",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "tine1117/oss-hunter-livefire",
-      "repo_archived": false,
-      "repo_last_push": "2026-06-18",
-      "contested_prs": 55,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "VexCode24",
-          "title": "Fix day duration parsing",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 7,
-          "user": "LPC-0828",
-          "title": "Fix parse_duration day unit handling",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 9,
-          "user": "Recon1993",
-          "title": "Fix parse_duration day unit handling",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 10,
-          "user": "mateoalifraco",
-          "title": "fix: support days in duration parser",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 11,
-          "user": "luisalias007-cmyk",
-          "title": "Fix days unit in parse_duration",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 12,
-          "user": "cryptomentor139-cell",
-          "title": "fix: count days in parse_duration",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 13,
-          "user": "s0584273828-ctrl",
-          "title": "fix: support days (`d`) unit in parse_duration",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 14,
-          "user": "barton87",
-          "title": "fix: count day duration unit",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 15,
-          "user": "fxpolice1-sketch",
-          "title": "Fix parse_duration days unit",
-          "state": "open",
-          "age_days": 179
-        },
-        {
-          "number": 17,
-          "user": "vinhcafe25-ops",
-          "title": "fix: count the days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 179
-        },
-        {
-          "number": 19,
-          "user": "bryantrinh",
-          "title": "[Antigravity] parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 178
-        },
-        {
-          "number": 20,
-          "user": "luresun1988-bot",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 178
-        },
-        {
-          "number": 21,
-          "user": "florerialife-ship-it",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 22,
-          "user": "sam-bamboo1979",
-          "title": "fix: add days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 24,
-          "user": "asddda121",
-          "title": "Fix day duration parsing",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 26,
-          "user": "gptgiw-oss",
-          "title": "fix: add days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 27,
-          "user": "makaiachildress-web",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 29,
-          "user": "gavin2014",
-          "title": "Fix parse_duration day unit",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 32,
-          "user": "Lequanganh241209",
-          "title": "fix: include days in duration parsing",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 33,
-          "user": "1612324529zby-blip",
-          "title": "fix: include days in duration parsing",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 34,
-          "user": "hanuas",
-          "title": "Fix day duration parsing",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 35,
-          "user": "yeb-sls",
-          "title": "fix: include days in duration parsing",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 37,
-          "user": "tivanovic21",
-          "title": "Fix days unit parsing",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 39,
-          "user": "380712766-dot",
-          "title": "fix: support day duration unit",
-          "state": "open",
-          "age_days": 175
-        },
-        {
-          "number": 40,
-          "user": "smithtaylor7748-ops",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 175
-        },
-        {
-          "number": 41,
-          "user": "Modestiny",
-          "title": "fix: count days in parse_duration",
-          "state": "open",
-          "age_days": 175
-        },
-        {
-          "number": 44,
-          "user": "Viodmian",
-          "title": "fix: support days in duration parser",
-          "state": "open",
-          "age_days": 174
-        },
-        {
-          "number": 46,
-          "user": "SyntaxHQDEV",
-          "title": "fix: add missing days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 173
-        },
-        {
-          "number": 47,
-          "user": "dinghuang01-pixel",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 172
-        },
-        {
-          "number": 48,
-          "user": "CJN158",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 172
-        },
-        {
-          "number": 49,
-          "user": "maojianian25-png",
-          "title": "Fix parse_duration day unit",
-          "state": "open",
-          "age_days": 171
-        },
-        {
-          "number": 50,
-          "user": "minhhieu180920",
-          "title": "fix: add missing d (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 171
-        },
-        {
-          "number": 51,
-          "user": "qyu450724-source",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 171
-        },
-        {
-          "number": 52,
-          "user": "jiangyj545",
-          "title": "fix: add days (d) unit support to parse_duration (fixes #1)",
-          "state": "open",
-          "age_days": 171
-        },
-        {
-          "number": 53,
-          "user": "KaisAbiyyi",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 171
-        },
-        {
-          "number": 54,
-          "user": "iwanha",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 170
-        },
-        {
-          "number": 55,
-          "user": "NONONO3199",
-          "title": "fix: add days (\"d\") unit to parse_duration",
-          "state": "open",
-          "age_days": 169
-        },
-        {
-          "number": 56,
-          "user": "coagente",
-          "title": "Fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 169
-        },
-        {
-          "number": 57,
-          "user": "Votienduong2208",
-          "title": "fix: parse_duration to handle 'd' (days) unit",
-          "state": "open",
-          "age_days": 169
-        },
-        {
-          "number": 58,
-          "user": "GhostAOI",
-          "title": "Fix days unit in duration parser",
-          "state": "open",
-          "age_days": 168
-        },
-        {
-          "number": 59,
-          "user": "dmthong181096",
-          "title": "fix: add days (d) support to parse_duration",
-          "state": "open",
-          "age_days": 168
-        },
-        {
-          "number": 62,
-          "user": "lucahermes444-arch",
-          "title": "fix: add missing days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 63,
-          "user": "desh16gmz",
-          "title": "Fix parse_duration to handle days (d) unit",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 65,
-          "user": "XananasX7",
-          "title": "fix: add missing 'd' (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 66,
-          "user": "CribaGIT",
-          "title": "fix(#1): parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 166
-        },
-        {
-          "number": 68,
-          "user": "XananasX7",
-          "title": "fix: add missing 'd' (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 164
-        },
-        {
-          "number": 70,
-          "user": "GautamKumarOffical",
-          "title": "Add day (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 162
-        },
-        {
-          "number": 72,
-          "user": "protivon",
-          "title": "fix: count days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 161
-        },
-        {
-          "number": 73,
-          "user": "GautamKumarOffical",
-          "title": "fix: add missing days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 161
-        },
-        {
-          "number": 74,
-          "user": "ellitedom03",
-          "title": "fix: add missing 'd' (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 161
-        },
-        {
-          "number": 76,
-          "user": "spektre-labs",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 160
-        },
-        {
-          "number": 77,
-          "user": "aethernet404",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 159
-        },
-        {
-          "number": 78,
-          "user": "zzc18429155766",
-          "title": "fix: add days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 158
-        },
-        {
-          "number": 79,
-          "user": "luzhi53704-spec",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 158
-        },
-        {
-          "number": 80,
-          "user": "GautamKumarOffical",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 158
-        }
-      ],
-      "dead_attempts": 12,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 90,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "tine1117/oss-hunter-livefire",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:28:19Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "12 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 163d ago (> 90d)",
-        "last reply 90d ago (> 60d)",
-        "contested by 55 open PRs (> 1)"
-      ]
-    },
-    {
       "id": "bounty_sweep-6d914fa2e8d33f17",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -12490,182 +12757,6 @@
         "3 prior attempts died unmerged (battle scars, D7)",
         "trap verdict CAUTION (wall requires CLEAN)",
         "contested by 2 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-c97f59b5c70d9978",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "revertinc/revert#372",
-      "title": "[REVER-48] Workday Integration",
-      "url": "https://github.com/revertinc/revert/issues/372",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "revertinc",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "revertinc/revert",
-      "repo_archived": false,
-      "repo_last_push": "2025-04-07",
-      "contested_prs": 16,
-      "contest_detail": [
-        {
-          "number": 653,
-          "user": "maoshuorz",
-          "title": "feat: add Workday ATS integration",
-          "state": "open",
-          "age_days": 266
-        },
-        {
-          "number": 661,
-          "user": "Aduersarius",
-          "title": "feat: add Workday ATS integration",
-          "state": "open",
-          "age_days": 82
-        },
-        {
-          "number": 662,
-          "user": "iprasen",
-          "title": "feat: add Workday ATS integration",
-          "state": "open",
-          "age_days": 78
-        },
-        {
-          "number": 666,
-          "user": "projectcarbonfiber",
-          "title": "feat: add Workday ATS integration",
-          "state": "open",
-          "age_days": 68
-        },
-        {
-          "number": 668,
-          "user": "Ahmed5754",
-          "title": "feat: add Workday ATS integration",
-          "state": "open",
-          "age_days": 60
-        },
-        {
-          "number": 674,
-          "user": "sonofkratos92",
-          "title": "feat(ats): add Workday connection and OAuth credential support",
-          "state": "open",
-          "age_days": 32
-        },
-        {
-          "number": 675,
-          "user": "heroking777",
-          "title": "feat: add Workday ATS integration",
-          "state": "open",
-          "age_days": 32
-        },
-        {
-          "number": 676,
-          "user": "kazuyaroz",
-          "title": "feat(ats): add Workday integration [REVER-48]",
-          "state": "open",
-          "age_days": 32
-        },
-        {
-          "number": 684,
-          "user": "garter-black",
-          "title": "feat(integrations): add Workday REST API v1 client and worker/job mappers (#372)",
-          "state": "open",
-          "age_days": 25
-        },
-        {
-          "number": 687,
-          "user": "mau16ro",
-          "title": "fix: solution for #372 ([REVER-48] Workday Integration)",
-          "state": "open",
-          "age_days": 23
-        },
-        {
-          "number": 690,
-          "user": "khuxaiphi-stack",
-          "title": "feat(ats): add Workday unified ATS integration (#372)",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 694,
-          "user": "ossamartinaaron09-ui",
-          "title": "feat(ats): add Workable and Workday adapters (#551, #372)",
-          "state": "open",
-          "age_days": 21
-        },
-        {
-          "number": 700,
-          "user": "almagas",
-          "title": "feat(ats): [REVER-48] Workday Integration (#372)",
-          "state": "open",
-          "age_days": 18
-        },
-        {
-          "number": 703,
-          "user": "satoshinakamoto666666",
-          "title": "feat(ats): add Workday REST v1 integration, OAuth2 token handler & unified mappe",
-          "state": "open",
-          "age_days": 17
-        },
-        {
-          "number": 706,
-          "user": "hussain-alsaibai",
-          "title": "feat(ats): wire Workday into the ATS services and OAuth flow",
-          "state": "open",
-          "age_days": 14
-        },
-        {
-          "number": 711,
-          "user": "y1149435315",
-          "title": "feat(ats): [REVER-48] add Workday ATS integration",
-          "state": "open",
-          "age_days": 0
-        }
-      ],
-      "dead_attempts": 7,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "revertinc/revert",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:50Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "7 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 600d ago (> 90d)",
-        "contested by 16 open PRs (> 1)"
       ]
     },
     {
@@ -18813,266 +18904,6 @@
         "4 prior attempts died unmerged (battle scars, D7)",
         "repo last push 555d ago (> 90d)",
         "contested by 15 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-0e33910fdf687439",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "tscircuit/file-server#5",
-      "title": "Create download endpoint `/files/download?...` as well as `/files/download/[[file_path]]`",
-      "url": "https://github.com/tscircuit/file-server/issues/5",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "tscircuit",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "tscircuit/file-server",
-      "repo_archived": false,
-      "repo_last_push": "2026-08-19",
-      "contested_prs": 28,
-      "contest_detail": [
-        {
-          "number": 26,
-          "user": "gavin-openops",
-          "title": "Add coverage and docs for download endpoints",
-          "state": "open",
-          "age_days": 272
-        },
-        {
-          "number": 124,
-          "user": "MINBBBIGcode",
-          "title": "fix: harden file download responses",
-          "state": "open",
-          "age_days": 192
-        },
-        {
-          "number": 126,
-          "user": "huangse199",
-          "title": "Document and cover file download endpoints",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 127,
-          "user": "yanziwei",
-          "title": "Document and cover file download endpoints",
-          "state": "open",
-          "age_days": 173
-        },
-        {
-          "number": 128,
-          "user": "snkk2x-collab",
-          "title": "docs: document file download routes",
-          "state": "open",
-          "age_days": 163
-        },
-        {
-          "number": 129,
-          "user": "XananasX7",
-          "title": "feat: document and comprehensively test download endpoints (#5)",
-          "state": "open",
-          "age_days": 163
-        },
-        {
-          "number": 130,
-          "user": "caaeco",
-          "title": "fix: encode international download filenames",
-          "state": "open",
-          "age_days": 160
-        },
-        {
-          "number": 131,
-          "user": "guiwenlingmu962-bot",
-          "title": "[codex] preserve HTTP proxy path delimiters",
-          "state": "open",
-          "age_days": 153
-        },
-        {
-          "number": 132,
-          "user": "vagdotdev",
-          "title": "fix: prefer most specific file proxy match",
-          "state": "open",
-          "age_days": 152
-        },
-        {
-          "number": 133,
-          "user": "vagdotdev",
-          "title": "fix: normalize all repeated path slashes",
-          "state": "open",
-          "age_days": 152
-        },
-        {
-          "number": 134,
-          "user": "vagdotdev",
-          "title": "fix: keep disk proxy reads inside root",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 135,
-          "user": "vagdotdev",
-          "title": "fix: serve zero-byte binary files correctly",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 136,
-          "user": "vagdotdev",
-          "title": "fix: escape admin file page values",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 137,
-          "user": "vagdotdev",
-          "title": "fix: escape admin event page values",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 138,
-          "user": "vagdotdev",
-          "title": "fix: correct admin dashboard links",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 139,
-          "user": "vagdotdev",
-          "title": "Harden download attachment filenames",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 140,
-          "user": "vagdotdev",
-          "title": "Fix static proxy responses forcing attachment downloads",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 141,
-          "user": "vagdotdev",
-          "title": "fix: normalize file proxy patterns",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 143,
-          "user": "singularitycurse26-svg",
-          "title": "docs: document download endpoints in API index page",
-          "state": "open",
-          "age_days": 132
-        },
-        {
-          "number": 144,
-          "user": "kapookky123",
-          "title": "fix: Create download endpoint `/files/download?...` as well as `/files/download/",
-          "state": "open",
-          "age_days": 132
-        },
-        {
-          "number": 153,
-          "user": "fabiosandernt",
-          "title": "Create download endpoint /files/download?... as well as...",
-          "state": "open",
-          "age_days": 79
-        },
-        {
-          "number": 154,
-          "user": "fabiosandernt",
-          "title": "Resolve create download endpoint /files/download",
-          "state": "open",
-          "age_days": 79
-        },
-        {
-          "number": 155,
-          "user": "iprasen",
-          "title": "feat: harden download endpoints and document API usage (#5)",
-          "state": "open",
-          "age_days": 71
-        },
-        {
-          "number": 156,
-          "user": "infosbighouse-glitch",
-          "title": "fix: reject conflicting file selectors",
-          "state": "open",
-          "age_days": 67
-        },
-        {
-          "number": 158,
-          "user": "jztdjfcsdj",
-          "title": "fix: preserve binary proxy request bodies",
-          "state": "open",
-          "age_days": 53
-        },
-        {
-          "number": 164,
-          "user": "Ratanlavate",
-          "title": "feat: harden download endpoints and document usage (#5)",
-          "state": "open",
-          "age_days": 48
-        },
-        {
-          "number": 166,
-          "user": "Angelel02",
-          "title": "fix: solution for bounty issue #5 - Create download endpoint `/files/download?..",
-          "state": "open",
-          "age_days": 48
-        },
-        {
-          "number": 170,
-          "user": "Lion0871",
-          "title": "fix: make normalizePath fully idempotent (collapse all repeated slash groups)",
-          "state": "open",
-          "age_days": 36
-        }
-      ],
-      "dead_attempts": 2,
-      "merged_attempts": 1,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 37,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "tscircuit/file-server",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:29:01Z",
-        "checked_files": [
-          "README.md",
-          "issue #175"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-28",
-      "last_checked": "2026-11-28",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "repo last push 101d ago (> 90d)",
-        "contested by 28 open PRs (> 1)"
       ]
     }
   ]
