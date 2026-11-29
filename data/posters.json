@@ -25,7 +25,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 3,
@@ -155,7 +155,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -285,7 +285,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 6,
@@ -415,7 +415,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -545,7 +545,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 12,
@@ -675,13 +675,21 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 0,
-      "contest_detail": [],
+      "repo_last_push": "2026-11-29",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 6384,
+          "user": "dennisganyo",
+          "title": "Fix #178: Add request ID middleware for log correlation",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
       "dead_attempts": 26,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 11,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -805,7 +813,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 41,
@@ -935,13 +943,21 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 16,
+      "repo_last_push": "2026-11-29",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 6383,
+          "user": "dennisganyo",
+          "title": "Fix #166: Add configurable CORS middleware to main.py",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 17,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 11,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -1065,7 +1081,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -1195,7 +1211,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 4,
@@ -1325,7 +1341,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 6,
@@ -1455,7 +1471,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 13,
@@ -1585,7 +1601,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -1715,7 +1731,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -1845,7 +1861,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -1975,7 +1991,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 6,
@@ -2105,7 +2121,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -2235,7 +2251,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 4,
@@ -2365,7 +2381,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 24,
@@ -2495,7 +2511,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 27,
@@ -2625,7 +2641,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 34,
@@ -2755,13 +2771,21 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 12,
+      "repo_last_push": "2026-11-29",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 6382,
+          "user": "dennisganyo",
+          "title": "Fix #173: Add endpoint URL validation with SSRF protection to agents.py",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 13,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 11,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -2885,7 +2909,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 10,
@@ -3015,7 +3039,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-24",
+      "repo_last_push": "2026-11-29",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 21,
@@ -9578,6 +9602,232 @@
       ]
     },
     {
+      "id": "bounty_sweep-a746a996c567f0be",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#4940",
+      "title": "[wildcard] Compile the extra subtotals that keep a future regrouping exact after a task discards its input",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4940",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-29",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 4945,
+          "user": "dankezo",
+          "title": "spikes: W-4940 subtotal-regrouping verifier for exact future regrouping",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": false,
+      "maintainer_last_reply_age_days": null,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-29",
+      "last_checked": "2026-11-29",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "lightly contested (1 fresh PR)",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "no responder signal on the thread"
+      ]
+    },
+    {
+      "id": "bounty_sweep-cca89242d97c22a2",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "kolotikwoan/robot-001#9",
+      "title": "treee11",
+      "url": "https://github.com/kolotikwoan/robot-001/issues/9",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "kolotikwoan",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "unknown",
+      "repo": "kolotikwoan/robot-001",
+      "repo_archived": false,
+      "repo_last_push": "2024-08-16",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "kolotikwoan/robot-001",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-29T17:48:24Z",
+        "checked_files": [
+          "issue #12",
+          "issue #11",
+          "issue #10",
+          "issue #9",
+          "issue #8",
+          "issue #7",
+          "issue #6",
+          "issue #5"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-29",
+      "last_checked": "2026-11-29",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "repo last push 835d ago (> 90d)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-6ba66333394cbdf2",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "onyx-dot-app/onyx#2281",
+      "title": "Jira Service Management Connector",
+      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "onyx-dot-app",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "onyx-dot-app/onyx",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-29",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 8557,
+          "user": "jefferteleco",
+          "title": "feat: Add Jira Service Management Connector",
+          "state": "open",
+          "age_days": 284
+        }
+      ],
+      "dead_attempts": 6,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 255,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "onyx-dot-app/onyx",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:47Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "SECURITY.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-29",
+      "last_checked": "2026-11-29",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 0d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "6 prior attempts died unmerged (battle scars, D7)",
+        "last reply 255d ago (> 60d)",
+        "1 open PR but 284d old (> 30d)"
+      ]
+    },
+    {
       "id": "bounty_sweep-560400be06557283",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11406,7 +11656,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-29",
-      "contested_prs": 2,
+      "contested_prs": 3,
       "contest_detail": [
         {
           "number": 4738,
@@ -11421,6 +11671,13 @@
           "title": "spikes: W-4634 transfer plan with write partition and conservation (#4634)",
           "state": "open",
           "age_days": 1
+        },
+        {
+          "number": 4949,
+          "user": "rhys-mor",
+          "title": "fix: [wildcard] Let a transfer plan carry both the write partition and the co (#",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -11468,7 +11725,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict CAUTION (wall requires CLEAN)",
-        "contested by 2 open PRs (> 1)"
+        "contested by 3 open PRs (> 1)"
       ]
     },
     {
@@ -11497,7 +11754,7 @@
       "repo": "madin-ll/bounty-pipeline-e2e-verify",
       "repo_archived": false,
       "repo_last_push": "2026-11-24",
-      "contested_prs": 10,
+      "contested_prs": 12,
       "contest_detail": [
         {
           "number": 3,
@@ -11568,6 +11825,20 @@
           "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
           "state": "open",
           "age_days": 0
+        },
+        {
+          "number": 14,
+          "user": "ChewyKyoko",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 0
+        },
+        {
+          "number": 15,
+          "user": "rhys-mor",
+          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -11599,7 +11870,7 @@
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "contested by 10 open PRs (> 1)",
+        "contested by 12 open PRs (> 1)",
         "low-trust rewarder"
       ]
     },
@@ -12947,80 +13218,6 @@
         "trap verdict CAUTION (wall requires CLEAN)",
         "repo last push 150d ago (> 90d)",
         "contested by 14 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-6ba66333394cbdf2",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "onyx-dot-app/onyx#2281",
-      "title": "Jira Service Management Connector",
-      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "onyx-dot-app",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "onyx-dot-app/onyx",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-29",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 8557,
-          "user": "jefferteleco",
-          "title": "feat: Add Jira Service Management Connector",
-          "state": "open",
-          "age_days": 284
-        }
-      ],
-      "dead_attempts": 6,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 255,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "onyx-dot-app/onyx",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:47Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "CLAUDE.md",
-          "SECURITY.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-29",
-      "last_checked": "2026-11-29",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 0d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "last reply 255d ago (> 60d)",
-        "1 open PR but 284d old (> 30d)"
       ]
     },
     {
@@ -18688,165 +18885,6 @@
         "6 prior attempts died unmerged (battle scars, D7)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
         "contested by 12 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-a4ee85eb167bcfbb",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "WillSmithTE/qdrant-qdrant#337",
-      "title": "Handle Out-Of-Disk gracefully",
-      "url": "https://github.com/WillSmithTE/qdrant-qdrant/issues/337",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "WillSmithTE",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "unknown",
-      "repo": "WillSmithTE/qdrant-qdrant",
-      "repo_archived": false,
-      "repo_last_push": "2026-06-11",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 394,
-          "user": "namdamdoi68-oss",
-          "title": "fix(storage): handle out-of-disk gracefully on update operations",
-          "state": "open",
-          "age_days": 110
-        }
-      ],
-      "dead_attempts": 1,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 164,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "WillSmithTE/qdrant-qdrant",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:28:57Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "docs/CONTRIBUTING.md",
-          "issue #392",
-          "issue #391",
-          "issue #390",
-          "issue #389",
-          "issue #388"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-29",
-      "last_checked": "2026-11-29",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "repo last push 171d ago (> 90d)",
-        "last reply 164d ago (> 60d)",
-        "1 open PR but 110d old (> 30d)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-c37adde6579015d6",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "WillSmithTE/qdrant-qdrant#320",
-      "title": "Implement better handling of OOD issues in optimizer",
-      "url": "https://github.com/WillSmithTE/qdrant-qdrant/issues/320",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "WillSmithTE",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "unknown",
-      "repo": "WillSmithTE/qdrant-qdrant",
-      "repo_archived": false,
-      "repo_last_push": "2026-06-11",
-      "contested_prs": 2,
-      "contest_detail": [
-        {
-          "number": 393,
-          "user": "harshaaaaw",
-          "title": "fix(optimizer): check disk space before creating temp segment",
-          "state": "open",
-          "age_days": 123
-        },
-        {
-          "number": 395,
-          "user": "LuckyTurtleLabs",
-          "title": "optimizer: mid-flight free-space watchdog for OOD handling",
-          "state": "open",
-          "age_days": 47
-        }
-      ],
-      "dead_attempts": 1,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 45,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "WillSmithTE/qdrant-qdrant",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:28:57Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "docs/CONTRIBUTING.md",
-          "issue #392",
-          "issue #391",
-          "issue #390",
-          "issue #389",
-          "issue #388"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-29",
-      "last_checked": "2026-11-29",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "repo last push 171d ago (> 90d)",
-        "contested by 2 open PRs (> 1)"
       ]
     }
   ]
