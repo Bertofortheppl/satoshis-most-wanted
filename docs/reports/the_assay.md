@@ -71,6 +71,7 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| ClankerNation | 25 | 0 | 0 | 4 | 4 |
 | limitlessprojects | 29 | 0 | 0 | 1 | 1 |
 | kolotikwoan | 1 | 0 | 0 | 0 | 0 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
@@ -81,7 +82,7 @@
 | tine1117 | 1 | 0 | 0 | 0 | 0 |
 | revertinc | 2 | 0 | 0 | 0 | 0 |
 | lablab-ai | 4 | 0 | 0 | 0 | 0 |
-| UnsafeLabs | 6 | 0 | 0 | 4 | 4 |
+| UnsafeLabs | 5 | 0 | 0 | 4 | 4 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
 | PG-AGI | 1 | 0 | 0 | 0 | 0 |
 | TheSolaAI | 1 | 0 | 0 | 0 | 0 |
@@ -89,10 +90,9 @@
 | BAWES-Universe | 1 | 0 | 0 | 1 | 1 |
 | javelin-anticheat | 2 | 0 | 0 | 1 | 1 |
 | SecureBananaLabs | 10 | 0 | 0 | 8 | 8 |
-| ClankerNation | 24 | 0 | 0 | 4 | 4 |
 | speakers-in-tech | 3 | 0 | 0 | 2 | 2 |
 | getdozer | 2 | 0 | 0 | 1 | 1 |
 | tscircuit | 1 | 0 | 0 | 0 | 0 |
 | caley-io | 1 | 0 | 0 | 0 | 0 |
 | scratchdata | 2 | 0 | 0 | 0 | 0 |
-| unknown | 0 | 0 | 0 | 113 | 113 |
+| unknown | 0 | 0 | 0 | 114 | 114 |
