@@ -6,36 +6,36 @@
 
 | Repo | Score | Decisive rules | Purse advertised | First seen |
 |---|---|---|---|---|
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/78) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/174) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/178) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/173) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/166) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/49) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/101) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/82) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/182) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/202) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/149) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/130) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/135) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/172) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/11) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/14) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/65) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/75) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/95) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/98) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/183) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/161) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/198) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/176) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/181) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/916) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/913) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/915) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/920) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/919) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-29 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/173) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/78) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/174) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/178) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/166) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/49) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/101) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/82) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/182) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/202) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/149) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/130) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/135) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/172) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/11) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/14) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/65) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/75) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/95) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/98) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/183) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/161) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/198) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/176) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/181) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/916) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/913) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/915) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/920) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/919) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-11-30 |
 
 ## Evidence
 
