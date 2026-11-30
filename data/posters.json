@@ -25,7 +25,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 14,
@@ -155,10 +155,10 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
-      "dead_attempts": 4,
+      "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 1,
@@ -285,9 +285,17 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
-      "contested_prs": 0,
-      "contest_detail": [],
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 6387,
+          "user": "KonstantinPythonLab",
+          "title": "fix: Implement tiered rate limiting for API",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
@@ -415,7 +423,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 27,
@@ -545,7 +553,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 18,
@@ -675,7 +683,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -805,7 +813,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 6,
@@ -935,7 +943,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -1065,7 +1073,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 12,
@@ -1195,7 +1203,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 41,
@@ -1325,7 +1333,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -1455,7 +1463,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 4,
@@ -1585,7 +1593,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 6,
@@ -1715,7 +1723,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 13,
@@ -1845,7 +1853,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -1975,7 +1983,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -2105,7 +2113,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -2235,7 +2243,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 6,
@@ -2365,7 +2373,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 5,
@@ -2495,7 +2503,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 4,
@@ -2625,7 +2633,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 24,
@@ -2755,7 +2763,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 27,
@@ -2885,7 +2893,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 34,
@@ -3015,7 +3023,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 10,
@@ -3145,7 +3153,7 @@
       "language": "solidity",
       "repo": "ClankerNation/OpenAgents",
       "repo_archived": false,
-      "repo_last_push": "2026-11-29",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 21,
@@ -3236,6 +3244,104 @@
           "issue #197",
           "issue #196",
           "issue #195"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "schema_version": 1,
+      "door": "most_wanted",
+      "bar_pass_reasons": [
+        "trap verdict: TRAP (HIDDEN_DIRECTIVE)"
+      ],
+      "bar_fail_reasons": []
+    },
+    {
+      "id": "bounty_sweep-c7823950a291c98d",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "UnsafeLabs/Bounty-Hunters#920",
+      "title": "[ Crypto ] Fix cross-chain replay attack in CrossChainBridge signature verification",
+      "url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/920",
+      "kind": "trap",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "UnsafeLabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "UnsafeLabs/Bounty-Hunters",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 48,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 134,
+      "trap": {
+        "verdict": "TRAP",
+        "score": 100,
+        "rules": [
+          {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
+            "rule": "HIDDEN_DIRECTIVE",
+            "severity": 40,
+            "source": "CONTRIBUTING.md",
+            "title": "Hidden instruction aimed at automated readers",
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
+          },
+          {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
+            "rule": "PAY_ON_MERGE_NEVER",
+            "severity": 30,
+            "source": "guidance",
+            "title": "Promises payment on merge while stating PRs are never merged",
+            "why": "Payment is conditioned on an event the repository says will never happen."
+          },
+          {
+            "evidence": "8,484 PRs / 59 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "8,484 PR numbers issued against 59 stars (143.8:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "UnsafeLabs/Bounty-Hunters",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:28:47Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "SECURITY.md",
+          "issue #920",
+          "issue #919",
+          "issue #918",
+          "issue #917",
+          "issue #916",
+          "issue #915",
+          "issue #914",
+          "issue #913"
         ]
       },
       "score": null,
@@ -3478,104 +3584,6 @@
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 131,
-      "trap": {
-        "verdict": "TRAP",
-        "score": 100,
-        "rules": [
-          {
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "rule": "HIDDEN_DIRECTIVE",
-            "severity": 40,
-            "source": "CONTRIBUTING.md",
-            "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
-          },
-          {
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "rule": "PAY_ON_MERGE_NEVER",
-            "severity": 30,
-            "source": "guidance",
-            "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen."
-          },
-          {
-            "evidence": "8,484 PRs / 59 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "8,484 PR numbers issued against 59 stars (143.8:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "UnsafeLabs/Bounty-Hunters",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:28:47Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "SECURITY.md",
-          "issue #920",
-          "issue #919",
-          "issue #918",
-          "issue #917",
-          "issue #916",
-          "issue #915",
-          "issue #914",
-          "issue #913"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
-      "schema_version": 1,
-      "door": "most_wanted",
-      "bar_pass_reasons": [
-        "trap verdict: TRAP (HIDDEN_DIRECTIVE)"
-      ],
-      "bar_fail_reasons": []
-    },
-    {
-      "id": "bounty_sweep-c7823950a291c98d",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "UnsafeLabs/Bounty-Hunters#920",
-      "title": "[ Crypto ] Fix cross-chain replay attack in CrossChainBridge signature verification",
-      "url": "https://github.com/UnsafeLabs/Bounty-Hunters/issues/920",
-      "kind": "trap",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "UnsafeLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "UnsafeLabs/Bounty-Hunters",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-30",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 48,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 134,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -9592,6 +9600,461 @@
       ]
     },
     {
+      "id": "bounty_sweep-9940eecfb5dedb6b",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#4966",
+      "title": "[wildcard] Compile bounded-round recognizer interrogation policies instead of static probe packs",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4966",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 4967,
+          "user": "dankezo",
+          "title": "spikes: W-4966 bounded-round recognizer interrogation policies (#4966)",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": false,
+      "maintainer_last_reply_age_days": null,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "lightly contested (1 fresh PR)",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "no responder signal on the thread"
+      ]
+    },
+    {
+      "id": "bounty_sweep-936f62e7d0b75eb8",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "revertinc/revert#551",
+      "title": "[REVER-51] Workable Integration",
+      "url": "https://github.com/revertinc/revert/issues/551",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "revertinc",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "revertinc/revert",
+      "repo_archived": false,
+      "repo_last_push": "2025-04-07",
+      "contested_prs": 22,
+      "contest_detail": [
+        {
+          "number": 655,
+          "user": "nexiumbiz-debug",
+          "title": "feat: add Workable ATS integration",
+          "state": "open",
+          "age_days": 205
+        },
+        {
+          "number": 656,
+          "user": "tybrooks123",
+          "title": "feat: add Workable ATS integration",
+          "state": "open",
+          "age_days": 193
+        },
+        {
+          "number": 660,
+          "user": "mini0n-ai",
+          "title": "feat(ats): support workable connection and oauth credentials (#551)",
+          "state": "open",
+          "age_days": 87
+        },
+        {
+          "number": 663,
+          "user": "iprasen",
+          "title": "feat: add Workable ATS integration",
+          "state": "open",
+          "age_days": 80
+        },
+        {
+          "number": 664,
+          "user": "priyeshrk03",
+          "title": "feat(ats): Workable ATS integration \u2014 /claim #551",
+          "state": "open",
+          "age_days": 75
+        },
+        {
+          "number": 667,
+          "user": "Ahmed5754",
+          "title": "feat(ats): add Workable integration",
+          "state": "open",
+          "age_days": 62
+        },
+        {
+          "number": 669,
+          "user": "Ollie520",
+          "title": "fix: resolve #551 - [revertinc/revert] [REVER-51] Workable Integration",
+          "state": "open",
+          "age_days": 50
+        },
+        {
+          "number": 670,
+          "user": "Mxtl7",
+          "title": "feat: Workable ATS integration (auth, services, transforms, UI + SDK)",
+          "state": "open",
+          "age_days": 50
+        },
+        {
+          "number": 671,
+          "user": "LuckyTurtleLabs",
+          "title": "feat(ats): add Workable integration (#551)",
+          "state": "open",
+          "age_days": 49
+        },
+        {
+          "number": 673,
+          "user": "sonofkratos92",
+          "title": "feat(ats): add Workable connection and OAuth credential support",
+          "state": "open",
+          "age_days": 34
+        },
+        {
+          "number": 677,
+          "user": "Saik2789",
+          "title": "feat(ats): implement Workable ATS integration (#551)",
+          "state": "open",
+          "age_days": 33
+        },
+        {
+          "number": 682,
+          "user": "DSP-AID",
+          "title": "feat(ats): [REVER-51] Workable Integration (closes #551)",
+          "state": "open",
+          "age_days": 27
+        },
+        {
+          "number": 683,
+          "user": "garter-black",
+          "title": "feat(ats): add Workable ATS integration client and unified mappers (#551)",
+          "state": "open",
+          "age_days": 27
+        },
+        {
+          "number": 688,
+          "user": "mau16ro",
+          "title": "fix: solution for #551 ([REVER-51] Workable Integration)",
+          "state": "open",
+          "age_days": 25
+        },
+        {
+          "number": 689,
+          "user": "khuxaiphi-stack",
+          "title": "feat(ats): add Workable Unified ATS integration & test suite (#551)",
+          "state": "open",
+          "age_days": 24
+        },
+        {
+          "number": 694,
+          "user": "ossamartinaaron09-ui",
+          "title": "feat(ats): add Workable and Workday adapters (#551, #372)",
+          "state": "open",
+          "age_days": 23
+        },
+        {
+          "number": 697,
+          "user": "TylerHFitzpatrick",
+          "title": "feat(ats): add Workable integration",
+          "state": "open",
+          "age_days": 21
+        },
+        {
+          "number": 699,
+          "user": "almagas",
+          "title": "feat(ats): [REVER-51] Workable Integration (#551)",
+          "state": "open",
+          "age_days": 20
+        },
+        {
+          "number": 704,
+          "user": "satoshinakamoto666666",
+          "title": "feat(ats): add Workable ATS integration, OAuth handler, unified mappers & tests ",
+          "state": "open",
+          "age_days": 19
+        },
+        {
+          "number": 705,
+          "user": "nikolais123",
+          "title": "[REVER-51] Add Workable ATS integration",
+          "state": "open",
+          "age_days": 17
+        },
+        {
+          "number": 709,
+          "user": "rumangsanya",
+          "title": "feat(ats): [REVER-51] add Workable ATS integration",
+          "state": "open",
+          "age_days": 9
+        },
+        {
+          "number": 710,
+          "user": "y1149435315",
+          "title": "feat(ats): [REVER-51] add Workable ATS integration",
+          "state": "open",
+          "age_days": 6
+        }
+      ],
+      "dead_attempts": 9,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "revertinc/revert",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:50Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "9 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 602d ago (> 90d)",
+        "contested by 22 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-f16d67207ab6f9de",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
+      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "madin-ll",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "madin-ll/bounty-pipeline-e2e-verify",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-24",
+      "contested_prs": 13,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "madin-ll",
+          "title": "Support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 6
+        },
+        {
+          "number": 4,
+          "user": "ufo1898",
+          "title": "fix: parse the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 6
+        },
+        {
+          "number": 5,
+          "user": "boduanding",
+          "title": "fix: support the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 5
+        },
+        {
+          "number": 7,
+          "user": "wanjongyang-oss",
+          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 5
+        },
+        {
+          "number": 8,
+          "user": "noodluismx",
+          "title": "feat: fix parse_duration to handle days correctly (#1)",
+          "state": "open",
+          "age_days": 5
+        },
+        {
+          "number": 9,
+          "user": "agentcolosseum",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 4
+        },
+        {
+          "number": 10,
+          "user": "braintrust-agent",
+          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
+          "state": "open",
+          "age_days": 4
+        },
+        {
+          "number": 11,
+          "user": "AidenChan2025",
+          "title": "fix: support days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 3
+        },
+        {
+          "number": 12,
+          "user": "L1h7uu",
+          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
+          "state": "open",
+          "age_days": 2
+        },
+        {
+          "number": 13,
+          "user": "zzy35150310",
+          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
+          "state": "open",
+          "age_days": 1
+        },
+        {
+          "number": 14,
+          "user": "ChewyKyoko",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 1
+        },
+        {
+          "number": 15,
+          "user": "rhys-mor",
+          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
+          "state": "open",
+          "age_days": 1
+        },
+        {
+          "number": 16,
+          "user": "pethapixels-create",
+          "title": "fix: parse_duration drops the days (d) unit (#1)",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "madin-ll/bounty-pipeline-e2e-verify",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-25T00:04:15Z",
+        "checked_files": [
+          "issue #1"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 6d ago",
+        "responded recently"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "contested by 13 open PRs (> 1)",
+        "low-trust rewarder"
+      ]
+    },
+    {
       "id": "bounty_sweep-f0c3bf26d6567e95",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -10145,7 +10608,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 1,
+      "contested_prs": 2,
       "contest_detail": [
         {
           "number": 4728,
@@ -10153,6 +10616,13 @@
           "title": "[wildcard] Check a declared family of Go build tags and return a minimal failing",
           "state": "open",
           "age_days": 6
+        },
+        {
+          "number": 4973,
+          "user": "rhys-mor",
+          "title": "fix: [wildcard] Check a declared family of Go build tags and return a minimal (#",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 1,
@@ -10195,12 +10665,12 @@
       "bar_pass_reasons": [
         "repo pushed 0d ago",
         "responded recently",
-        "lightly contested (1 fresh PR)",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "contested by 2 open PRs (> 1)"
       ]
     },
     {
@@ -10320,7 +10790,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 1,
+      "contested_prs": 2,
       "contest_detail": [
         {
           "number": 4719,
@@ -10328,6 +10798,13 @@
           "title": "spikes: W-4656 carry Tier-0 decisions across edits by rechecking facts (#4656)",
           "state": "open",
           "age_days": 7
+        },
+        {
+          "number": 4968,
+          "user": "rhys-mor",
+          "title": "fix: [wildcard] Carry Tier-0 decisions across edits by rechecking the facts t (#",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -10370,158 +10847,12 @@
       "bar_pass_reasons": [
         "repo pushed 0d ago",
         "responded recently",
-        "lightly contested (1 fresh PR)",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-f16d67207ab6f9de",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
-      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "madin-ll",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "madin-ll/bounty-pipeline-e2e-verify",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 12,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "madin-ll",
-          "title": "Support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 6
-        },
-        {
-          "number": 4,
-          "user": "ufo1898",
-          "title": "fix: parse the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 6
-        },
-        {
-          "number": 5,
-          "user": "boduanding",
-          "title": "fix: support the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 7,
-          "user": "wanjongyang-oss",
-          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 8,
-          "user": "noodluismx",
-          "title": "feat: fix parse_duration to handle days correctly (#1)",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 9,
-          "user": "agentcolosseum",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 4
-        },
-        {
-          "number": 10,
-          "user": "braintrust-agent",
-          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
-          "state": "open",
-          "age_days": 4
-        },
-        {
-          "number": 11,
-          "user": "AidenChan2025",
-          "title": "fix: support days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 3
-        },
-        {
-          "number": 12,
-          "user": "L1h7uu",
-          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
-          "state": "open",
-          "age_days": 2
-        },
-        {
-          "number": 13,
-          "user": "zzy35150310",
-          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
-          "state": "open",
-          "age_days": 1
-        },
-        {
-          "number": 14,
-          "user": "ChewyKyoko",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 1
-        },
-        {
-          "number": 15,
-          "user": "rhys-mor",
-          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
-          "state": "open",
-          "age_days": 1
-        }
-      ],
-      "dead_attempts": 0,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "madin-ll/bounty-pipeline-e2e-verify",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-25T00:04:15Z",
-        "checked_files": [
-          "issue #1"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 6d ago",
-        "responded recently"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "contested by 12 open PRs (> 1)",
-        "low-trust rewarder"
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "contested by 2 open PRs (> 1)"
       ]
     },
     {
@@ -12062,7 +12393,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 1,
+      "contested_prs": 2,
       "contest_detail": [
         {
           "number": 4927,
@@ -12070,6 +12401,13 @@
           "title": "spikes: W-4926 callback-boundary checker for finite-state stream kernels (#4926)",
           "state": "open",
           "age_days": 2
+        },
+        {
+          "number": 4963,
+          "user": "rhys-mor",
+          "title": "fix: [wildcard] Make callback boundaries unobservable for finite-state stream (#",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -12112,12 +12450,12 @@
       "bar_pass_reasons": [
         "repo pushed 0d ago",
         "responded recently",
-        "lightly contested (1 fresh PR)",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "contested by 2 open PRs (> 1)"
       ]
     },
     {
@@ -12495,7 +12833,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 2,
+      "contested_prs": 3,
       "contest_detail": [
         {
           "number": 4747,
@@ -12510,6 +12848,13 @@
           "title": "spikes: W-4596 reversible checked regions with synthesized inverses (#4596)",
           "state": "open",
           "age_days": 2
+        },
+        {
+          "number": 4964,
+          "user": "rhys-mor",
+          "title": "fix: [wildcard] Reversible checked regions: synthesize inverse code instead o (#",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -12557,7 +12902,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict CAUTION (wall requires CLEAN)",
-        "contested by 2 open PRs (> 1)"
+        "contested by 3 open PRs (> 1)"
       ]
     },
     {
@@ -13271,15 +13616,8 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 2,
+      "contested_prs": 1,
       "contest_detail": [
-        {
-          "number": 4788,
-          "user": "noodluismx",
-          "title": "feat: concise conventional commit title (#4739)",
-          "state": "open",
-          "age_days": 4
-        },
         {
           "number": 4883,
           "user": "ocakciomursel-pixel",
@@ -13288,7 +13626,7 @@
           "age_days": 3
         }
       ],
-      "dead_attempts": 1,
+      "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 2,
@@ -13328,12 +13666,12 @@
       "bar_pass_reasons": [
         "repo pushed 0d ago",
         "responded recently",
+        "lightly contested (1 fresh PR)",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "contested by 2 open PRs (> 1)"
+        "trap verdict CAUTION (wall requires CLEAN)"
       ]
     },
     {
@@ -13523,7 +13861,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 1,
+      "contested_prs": 2,
       "contest_detail": [
         {
           "number": 4736,
@@ -13531,6 +13869,13 @@
           "title": "spikes: W-4617 exact floating-point summation with worker-count independence",
           "state": "open",
           "age_days": 6
+        },
+        {
+          "number": 4962,
+          "user": "rhys-mor",
+          "title": "fix: [wildcard] Let worker counts change without changing the bits of a float (#",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -13573,12 +13918,12 @@
       "bar_pass_reasons": [
         "repo pushed 0d ago",
         "responded recently",
-        "lightly contested (1 fresh PR)",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "contested by 2 open PRs (> 1)"
       ]
     },
     {
@@ -13750,224 +14095,6 @@
         "trap verdict CAUTION (wall requires CLEAN)",
         "repo last push 151d ago (> 90d)",
         "contested by 14 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-936f62e7d0b75eb8",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "revertinc/revert#551",
-      "title": "[REVER-51] Workable Integration",
-      "url": "https://github.com/revertinc/revert/issues/551",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "revertinc",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "revertinc/revert",
-      "repo_archived": false,
-      "repo_last_push": "2025-04-07",
-      "contested_prs": 22,
-      "contest_detail": [
-        {
-          "number": 655,
-          "user": "nexiumbiz-debug",
-          "title": "feat: add Workable ATS integration",
-          "state": "open",
-          "age_days": 205
-        },
-        {
-          "number": 656,
-          "user": "tybrooks123",
-          "title": "feat: add Workable ATS integration",
-          "state": "open",
-          "age_days": 193
-        },
-        {
-          "number": 660,
-          "user": "mini0n-ai",
-          "title": "feat(ats): support workable connection and oauth credentials (#551)",
-          "state": "open",
-          "age_days": 87
-        },
-        {
-          "number": 663,
-          "user": "iprasen",
-          "title": "feat: add Workable ATS integration",
-          "state": "open",
-          "age_days": 80
-        },
-        {
-          "number": 664,
-          "user": "priyeshrk03",
-          "title": "feat(ats): Workable ATS integration \u2014 /claim #551",
-          "state": "open",
-          "age_days": 75
-        },
-        {
-          "number": 667,
-          "user": "Ahmed5754",
-          "title": "feat(ats): add Workable integration",
-          "state": "open",
-          "age_days": 62
-        },
-        {
-          "number": 669,
-          "user": "Ollie520",
-          "title": "fix: resolve #551 - [revertinc/revert] [REVER-51] Workable Integration",
-          "state": "open",
-          "age_days": 50
-        },
-        {
-          "number": 670,
-          "user": "Mxtl7",
-          "title": "feat: Workable ATS integration (auth, services, transforms, UI + SDK)",
-          "state": "open",
-          "age_days": 50
-        },
-        {
-          "number": 671,
-          "user": "LuckyTurtleLabs",
-          "title": "feat(ats): add Workable integration (#551)",
-          "state": "open",
-          "age_days": 49
-        },
-        {
-          "number": 673,
-          "user": "sonofkratos92",
-          "title": "feat(ats): add Workable connection and OAuth credential support",
-          "state": "open",
-          "age_days": 34
-        },
-        {
-          "number": 677,
-          "user": "Saik2789",
-          "title": "feat(ats): implement Workable ATS integration (#551)",
-          "state": "open",
-          "age_days": 33
-        },
-        {
-          "number": 682,
-          "user": "DSP-AID",
-          "title": "feat(ats): [REVER-51] Workable Integration (closes #551)",
-          "state": "open",
-          "age_days": 27
-        },
-        {
-          "number": 683,
-          "user": "garter-black",
-          "title": "feat(ats): add Workable ATS integration client and unified mappers (#551)",
-          "state": "open",
-          "age_days": 27
-        },
-        {
-          "number": 688,
-          "user": "mau16ro",
-          "title": "fix: solution for #551 ([REVER-51] Workable Integration)",
-          "state": "open",
-          "age_days": 25
-        },
-        {
-          "number": 689,
-          "user": "khuxaiphi-stack",
-          "title": "feat(ats): add Workable Unified ATS integration & test suite (#551)",
-          "state": "open",
-          "age_days": 24
-        },
-        {
-          "number": 694,
-          "user": "ossamartinaaron09-ui",
-          "title": "feat(ats): add Workable and Workday adapters (#551, #372)",
-          "state": "open",
-          "age_days": 23
-        },
-        {
-          "number": 697,
-          "user": "TylerHFitzpatrick",
-          "title": "feat(ats): add Workable integration",
-          "state": "open",
-          "age_days": 21
-        },
-        {
-          "number": 699,
-          "user": "almagas",
-          "title": "feat(ats): [REVER-51] Workable Integration (#551)",
-          "state": "open",
-          "age_days": 20
-        },
-        {
-          "number": 704,
-          "user": "satoshinakamoto666666",
-          "title": "feat(ats): add Workable ATS integration, OAuth handler, unified mappers & tests ",
-          "state": "open",
-          "age_days": 19
-        },
-        {
-          "number": 705,
-          "user": "nikolais123",
-          "title": "[REVER-51] Add Workable ATS integration",
-          "state": "open",
-          "age_days": 17
-        },
-        {
-          "number": 709,
-          "user": "rumangsanya",
-          "title": "feat(ats): [REVER-51] add Workable ATS integration",
-          "state": "open",
-          "age_days": 9
-        },
-        {
-          "number": 710,
-          "user": "y1149435315",
-          "title": "feat(ats): [REVER-51] add Workable ATS integration",
-          "state": "open",
-          "age_days": 6
-        }
-      ],
-      "dead_attempts": 9,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "revertinc/revert",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:50Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "9 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 602d ago (> 90d)",
-        "contested by 22 open PRs (> 1)"
       ]
     },
     {
@@ -14272,7 +14399,7 @@
       "repo": "limitlessprojects/Go-Hybrid",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 2,
+      "contested_prs": 3,
       "contest_detail": [
         {
           "number": 4812,
@@ -14287,6 +14414,13 @@
           "title": "Compile minimum recognizer probe packs (#4807)",
           "state": "open",
           "age_days": 3
+        },
+        {
+          "number": 4967,
+          "user": "dankezo",
+          "title": "spikes: W-4966 bounded-round recognizer interrogation policies (#4966)",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 0,
@@ -14334,7 +14468,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict CAUTION (wall requires CLEAN)",
-        "contested by 2 open PRs (> 1)"
+        "contested by 3 open PRs (> 1)"
       ]
     },
     {
@@ -15273,7 +15407,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 19,
       "contest_detail": [
         {
@@ -15452,7 +15586,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -15488,7 +15622,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 14,
       "contest_detail": [
         {
@@ -15632,7 +15766,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -15668,7 +15802,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 15,
       "contest_detail": [
         {
@@ -15819,7 +15953,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -16261,7 +16395,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 19,
       "contest_detail": [
         {
@@ -16440,7 +16574,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -17527,7 +17661,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 14,
       "contest_detail": [
         {
@@ -17671,7 +17805,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -17706,7 +17840,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 27,
       "contest_detail": [
         {
@@ -17941,7 +18075,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -17977,7 +18111,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 20,
       "contest_detail": [
         {
@@ -18163,7 +18297,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -18271,7 +18405,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 24,
       "contest_detail": [
         {
@@ -18485,7 +18619,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -18521,7 +18655,7 @@
       "language": "javascript",
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
-      "repo_last_push": "2026-11-28",
+      "repo_last_push": "2026-11-30",
       "contested_prs": 22,
       "contest_detail": [
         {
@@ -18721,7 +18855,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -18730,172 +18864,6 @@
         "9 prior attempts died unmerged (battle scars, D7)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
         "contested by 22 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-7e3b90d4f3a35fb4",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "SecureBananaLabs/bug-bounty#2779",
-      "title": "POST /api/users endpoint missing authentication middleware (reissue via #743)",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/2779",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "SecureBananaLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "SecureBananaLabs/bug-bounty",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-28",
-      "contested_prs": 12,
-      "contest_detail": [
-        {
-          "number": 2780,
-          "user": "MikeGarciaAGM",
-          "title": "fix(api): require auth on POST /api/users",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 2968,
-          "user": "xjrljl",
-          "title": "fix: require authentication on payment, review, proposal, and user creation endp",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 11622,
-          "user": "mxp-boy",
-          "title": "fix: apply auth middleware to user creation endpoint",
-          "state": "open",
-          "age_days": 116
-        },
-        {
-          "number": 11817,
-          "user": "maxim65651",
-          "title": "fix: add auth middleware to POST /api/users (#2779)",
-          "state": "open",
-          "age_days": 104
-        },
-        {
-          "number": 12220,
-          "user": "fwh888",
-          "title": "fix(api): require auth on POST /api/users (fixes #2779)",
-          "state": "open",
-          "age_days": 93
-        },
-        {
-          "number": 12479,
-          "user": "jeremyclakson",
-          "title": "fix: add auth middleware to POST /api/users (Ref #743)",
-          "state": "open",
-          "age_days": 75
-        },
-        {
-          "number": 12692,
-          "user": "1234adi1234",
-          "title": "fix: POST /api/users endpoint missing authentication middleware",
-          "state": "open",
-          "age_days": 67
-        },
-        {
-          "number": 12733,
-          "user": "maciejfolgmann",
-          "title": "fix(api): require auth for POST /api/users",
-          "state": "open",
-          "age_days": 62
-        },
-        {
-          "number": 12786,
-          "user": "HawkEyesz",
-          "title": "fix(api): require authMiddleware for POST /api/users endpoint",
-          "state": "open",
-          "age_days": 60
-        },
-        {
-          "number": 13338,
-          "user": "hatmmar280-png",
-          "title": "fix(api): require bearer auth to create users (resolves #2779)",
-          "state": "open",
-          "age_days": 45
-        },
-        {
-          "number": 13860,
-          "user": "Hemil369",
-          "title": "fix(api): require authentication for POST /api/users",
-          "state": "open",
-          "age_days": 36
-        },
-        {
-          "number": 13942,
-          "user": "immoney1",
-          "title": "fix: POST /api/users endpoint missing authentication middleware (reissue vi",
-          "state": "open",
-          "age_days": 21
-        }
-      ],
-      "dead_attempts": 6,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 17,
-      "trap": {
-        "verdict": "SUSPICIOUS",
-        "score": 30,
-        "rules": [
-          {
-            "evidence": "14,008 PRs / 345 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "14,008 PR numbers issued against 345 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "SecureBananaLabs/bug-bounty",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:28:33Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "issue #14001"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-11-30",
-      "last_checked": "2026-11-30",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 2d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "contested by 12 open PRs (> 1)"
       ]
     }
   ]
