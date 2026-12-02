@@ -681,11 +681,9 @@
     "verdict": "CLEAN"
   },
   "madin-ll/bounty-pipeline-e2e-verify": {
-    "checked_at": "2026-11-25T00:04:15Z",
-    "checked_date": "2026-11-24",
-    "checked_files": [
-      "issue #1"
-    ],
+    "checked_at": "2026-12-02T15:17:00Z",
+    "checked_date": "2026-12-02",
+    "checked_files": [],
     "rules": [],
     "score": 0,
     "target": "madin-ll/bounty-pipeline-e2e-verify",

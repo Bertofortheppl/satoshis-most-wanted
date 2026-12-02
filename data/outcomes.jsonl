@@ -478,3 +478,27 @@
 {"ts": "2026-12-01T15:36:44Z", "id": "bounty_sweep-534c5f367e0dcd73", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
 {"ts": "2026-12-01T15:36:44Z", "id": "bounty_sweep-bc7ae6e8844fe1eb", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
 {"ts": "2026-12-01T15:36:44Z", "id": "bounty_sweep-4da3d0d8a6e3e591", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-07b768e09680b1a3", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-9fc8b520ecdc36a1", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-426960170402c520", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-6da709266cb57f79", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-10366a10ac515c7a", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-d5a1743b209051fb", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-755a4764e4c5c977", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-44cae9be542910ff", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-a83db725eda45df7", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-be35c823c5261ad4", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-d0f9dd6cc9ea4cc7", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-0e9f60b0cd8307b4", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-5d890eacb75006c3", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-067f7f6efe7051ff", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-500377ce4c1a4ec4", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-8bea5e74b60f5bc1", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-96b6e127c6a6387c", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-9836bf56e57122fd", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-b4979e575f5341bb", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-759512015a7a0d7f", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-c970cace871fe0be", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-5a02ecb0069e5bac", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-df4bd1c8744b818f", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-02T15:17:00Z", "id": "bounty_sweep-22759590d8dd98ae", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
