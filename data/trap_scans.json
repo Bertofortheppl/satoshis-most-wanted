@@ -165,15 +165,19 @@
     "verdict": "TRAP"
   },
   "CodyTseng/jumble": {
-    "checked_at": "2026-11-25T08:10:58Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:31Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "AGENTS.md",
       "CLAUDE.md",
       "issue #886",
       "issue #875",
-      "issue #874"
+      "issue #874",
+      "issue #868",
+      "issue #866",
+      "issue #865",
+      "issue #864"
     ],
     "rules": [],
     "score": 0,
@@ -182,8 +186,8 @@
     "verdict": "CLEAN"
   },
   "MagnivOrg/prompt-layer-library": {
-    "checked_at": "2026-11-25T08:10:51Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:27Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "issue #358",
@@ -219,14 +223,15 @@
     "verdict": "CAUTION"
   },
   "PrimalHQ/primal-android-app": {
-    "checked_at": "2026-11-25T08:10:38Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:19Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
-      "issue #1117",
-      "issue #1115",
-      "issue #1110"
+      "issue #1126",
+      "issue #1125",
+      "issue #1124",
+      "issue #1123"
     ],
     "rules": [],
     "score": 0,
@@ -235,8 +240,8 @@
     "verdict": "CLEAN"
   },
   "PrimalHQ/primal-ios-app": {
-    "checked_at": "2026-11-25T08:10:32Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:16Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -249,11 +254,12 @@
     "verdict": "CLEAN"
   },
   "PrimalHQ/primal-web-app": {
-    "checked_at": "2026-11-25T08:10:45Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:24Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
+      "issue #248",
       "issue #243"
     ],
     "rules": [],
@@ -415,18 +421,18 @@
     "verdict": "CLEAN"
   },
   "chainwayxyz/clementine": {
-    "checked_at": "2026-11-25T08:11:05Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:35Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "SECURITY.md",
+      "issue #1287",
       "issue #1277",
       "issue #1269",
       "issue #1263",
       "issue #1176",
       "issue #1174",
-      "issue #1119",
-      "issue #1094"
+      "issue #1119"
     ],
     "rules": [],
     "score": 0,
@@ -449,8 +455,8 @@
     "verdict": "CLEAN"
   },
   "getAlby/ZapPlanner": {
-    "checked_at": "2026-11-25T08:11:51Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:30:01Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "issue #84",
@@ -467,8 +473,8 @@
     "verdict": "CLEAN"
   },
   "getAlby/bitcoin-connect": {
-    "checked_at": "2026-11-25T08:11:18Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:43Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -482,15 +488,16 @@
     "verdict": "CLEAN"
   },
   "getAlby/hub": {
-    "checked_at": "2026-11-25T08:11:37Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:54Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "AGENTS.md",
       "CLAUDE.md",
       "SECURITY.md",
-      "issue #2750",
-      "issue #2749"
+      "issue #2766",
+      "issue #2756",
+      "issue #2754"
     ],
     "rules": [],
     "score": 0,
@@ -499,8 +506,8 @@
     "verdict": "CLEAN"
   },
   "getAlby/lightning-browser-extension": {
-    "checked_at": "2026-11-25T08:11:24Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:47Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -515,8 +522,8 @@
     "verdict": "CLEAN"
   },
   "getAlby/nostr-wallet-connect": {
-    "checked_at": "2026-11-25T08:11:31Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:50Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "issue #275",
@@ -530,8 +537,8 @@
     "verdict": "CLEAN"
   },
   "getAlby/pos": {
-    "checked_at": "2026-11-25T08:11:44Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:57Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "issue #46",
@@ -664,15 +671,15 @@
     "verdict": "CAUTION"
   },
   "lnbits/lnbits": {
-    "checked_at": "2026-11-25T08:11:11Z",
-    "checked_date": "2026-11-25",
+    "checked_at": "2026-12-03T17:29:39Z",
+    "checked_date": "2026-12-03",
     "checked_files": [
       "README.md",
       "AGENTS.md",
       "SECURITY.md",
-      "issue #4363",
-      "issue #4357",
-      "issue #4354"
+      "issue #4393",
+      "issue #4392",
+      "issue #4391"
     ],
     "rules": [],
     "score": 0,
