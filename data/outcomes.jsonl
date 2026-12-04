@@ -530,3 +530,7 @@
 {"ts": "2026-12-03T17:30:01Z", "id": "bounty_sweep-3ca8b2e20b420c46", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
 {"ts": "2026-12-03T17:30:01Z", "id": "bounty_sweep-2c0fe5c76561b674", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
 {"ts": "2026-12-03T17:30:01Z", "id": "bounty_sweep-0bfc2ac48cc4ff38", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-04T09:53:23Z", "id": "bounty_sweep-a625173ae4b97fa5", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-04T09:53:23Z", "id": "bounty_sweep-3d928d6e7cb137cf", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-04T09:53:23Z", "id": "bounty_sweep-f3f1779382242312", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-04T09:53:23Z", "id": "bounty_sweep-1b3efdfddde3761f", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
