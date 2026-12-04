@@ -2927,7 +2927,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -2966,7 +2966,7 @@
       "bar_pass_reasons": [
         "negotiated lane, maintainer engaged (D7)",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -4422,7 +4422,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4468,7 +4468,7 @@
         "purse 10200 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -4548,7 +4548,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4594,7 +4594,7 @@
         "purse 2000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -5088,7 +5088,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -5126,7 +5126,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -5160,7 +5160,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -5206,7 +5206,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -6128,7 +6128,7 @@
       "language": "rust",
       "repo": "chainwayxyz/clementine",
       "repo_archived": false,
-      "repo_last_push": "2026-11-23",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6165,7 +6165,7 @@
         "purse 6500 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 11d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7194,7 +7194,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -7225,7 +7225,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7259,7 +7259,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -7290,7 +7290,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7453,7 +7453,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -7492,7 +7492,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -7657,7 +7657,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -7688,7 +7688,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7861,7 +7861,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-04",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -7892,7 +7892,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -8780,6 +8780,650 @@
       ]
     },
     {
+      "id": "bounty_sweep-f16d67207ab6f9de",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
+      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "madin-ll",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "madin-ll/bounty-pipeline-e2e-verify",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-24",
+      "contested_prs": 18,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "madin-ll",
+          "title": "Support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 10
+        },
+        {
+          "number": 4,
+          "user": "ufo1898",
+          "title": "fix: parse the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 10
+        },
+        {
+          "number": 5,
+          "user": "boduanding",
+          "title": "fix: support the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 9
+        },
+        {
+          "number": 7,
+          "user": "wanjongyang-oss",
+          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 9
+        },
+        {
+          "number": 8,
+          "user": "noodluismx",
+          "title": "feat: fix parse_duration to handle days correctly (#1)",
+          "state": "open",
+          "age_days": 9
+        },
+        {
+          "number": 9,
+          "user": "agentcolosseum",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 10,
+          "user": "braintrust-agent",
+          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 11,
+          "user": "AidenChan2025",
+          "title": "fix: support days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 7
+        },
+        {
+          "number": 12,
+          "user": "L1h7uu",
+          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
+          "state": "open",
+          "age_days": 6
+        },
+        {
+          "number": 13,
+          "user": "zzy35150310",
+          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
+          "state": "open",
+          "age_days": 5
+        },
+        {
+          "number": 14,
+          "user": "ChewyKyoko",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 5
+        },
+        {
+          "number": 15,
+          "user": "rhys-mor",
+          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
+          "state": "open",
+          "age_days": 5
+        },
+        {
+          "number": 17,
+          "user": "Thalassa09",
+          "title": "fix(duration): add missing days (d) unit (closes #1)",
+          "state": "open",
+          "age_days": 3
+        },
+        {
+          "number": 18,
+          "user": "duongtuan6598",
+          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 3
+        },
+        {
+          "number": 19,
+          "user": "Hood2012",
+          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
+          "state": "open",
+          "age_days": 3
+        },
+        {
+          "number": 22,
+          "user": "qtnt2xxx-wq",
+          "title": "fix: add missing days unit to parse_duration (issue #1, $50 bounty)",
+          "state": "open",
+          "age_days": 2
+        },
+        {
+          "number": 24,
+          "user": "ggwuat-afk",
+          "title": "Fix parse_duration to support the days (d) unit",
+          "state": "open",
+          "age_days": 0
+        },
+        {
+          "number": 25,
+          "user": "mnn590086-prog",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 0
+        }
+      ],
+      "dead_attempts": 1,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "madin-ll/bounty-pipeline-e2e-verify",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-02T15:17:00Z",
+        "checked_files": []
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 10d ago",
+        "responded recently"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "contested by 18 open PRs (> 1)",
+        "low-trust rewarder"
+      ]
+    },
+    {
+      "id": "bounty_sweep-83dc19a601e5368a",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "tine1117/oss-hunter-livefire#1",
+      "title": "parse_duration drops the days (d) unit",
+      "url": "https://github.com/tine1117/oss-hunter-livefire/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "tine1117",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "tine1117/oss-hunter-livefire",
+      "repo_archived": false,
+      "repo_last_push": "2026-06-18",
+      "contested_prs": 55,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "VexCode24",
+          "title": "Fix day duration parsing",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 7,
+          "user": "LPC-0828",
+          "title": "Fix parse_duration day unit handling",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 9,
+          "user": "Recon1993",
+          "title": "Fix parse_duration day unit handling",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 10,
+          "user": "mateoalifraco",
+          "title": "fix: support days in duration parser",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 11,
+          "user": "luisalias007-cmyk",
+          "title": "Fix days unit in parse_duration",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 12,
+          "user": "cryptomentor139-cell",
+          "title": "fix: count days in parse_duration",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 13,
+          "user": "s0584273828-ctrl",
+          "title": "fix: support days (`d`) unit in parse_duration",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 14,
+          "user": "barton87",
+          "title": "fix: count day duration unit",
+          "state": "open",
+          "age_days": 186
+        },
+        {
+          "number": 15,
+          "user": "fxpolice1-sketch",
+          "title": "Fix parse_duration days unit",
+          "state": "open",
+          "age_days": 185
+        },
+        {
+          "number": 17,
+          "user": "vinhcafe25-ops",
+          "title": "fix: count the days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 185
+        },
+        {
+          "number": 19,
+          "user": "bryantrinh",
+          "title": "[Antigravity] parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 184
+        },
+        {
+          "number": 20,
+          "user": "luresun1988-bot",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 184
+        },
+        {
+          "number": 21,
+          "user": "florerialife-ship-it",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 183
+        },
+        {
+          "number": 22,
+          "user": "sam-bamboo1979",
+          "title": "fix: add days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 183
+        },
+        {
+          "number": 24,
+          "user": "asddda121",
+          "title": "Fix day duration parsing",
+          "state": "open",
+          "age_days": 183
+        },
+        {
+          "number": 26,
+          "user": "gptgiw-oss",
+          "title": "fix: add days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 183
+        },
+        {
+          "number": 27,
+          "user": "makaiachildress-web",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 29,
+          "user": "gavin2014",
+          "title": "Fix parse_duration day unit",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 32,
+          "user": "Lequanganh241209",
+          "title": "fix: include days in duration parsing",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 33,
+          "user": "1612324529zby-blip",
+          "title": "fix: include days in duration parsing",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 34,
+          "user": "hanuas",
+          "title": "Fix day duration parsing",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 35,
+          "user": "yeb-sls",
+          "title": "fix: include days in duration parsing",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 37,
+          "user": "tivanovic21",
+          "title": "Fix days unit parsing",
+          "state": "open",
+          "age_days": 182
+        },
+        {
+          "number": 39,
+          "user": "380712766-dot",
+          "title": "fix: support day duration unit",
+          "state": "open",
+          "age_days": 181
+        },
+        {
+          "number": 40,
+          "user": "smithtaylor7748-ops",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 181
+        },
+        {
+          "number": 41,
+          "user": "Modestiny",
+          "title": "fix: count days in parse_duration",
+          "state": "open",
+          "age_days": 181
+        },
+        {
+          "number": 44,
+          "user": "Viodmian",
+          "title": "fix: support days in duration parser",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 46,
+          "user": "SyntaxHQDEV",
+          "title": "fix: add missing days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 179
+        },
+        {
+          "number": 47,
+          "user": "dinghuang01-pixel",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 178
+        },
+        {
+          "number": 48,
+          "user": "CJN158",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 178
+        },
+        {
+          "number": 49,
+          "user": "maojianian25-png",
+          "title": "Fix parse_duration day unit",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 50,
+          "user": "minhhieu180920",
+          "title": "fix: add missing d (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 51,
+          "user": "qyu450724-source",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 52,
+          "user": "jiangyj545",
+          "title": "fix: add days (d) unit support to parse_duration (fixes #1)",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 53,
+          "user": "KaisAbiyyi",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 177
+        },
+        {
+          "number": 54,
+          "user": "iwanha",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 55,
+          "user": "NONONO3199",
+          "title": "fix: add days (\"d\") unit to parse_duration",
+          "state": "open",
+          "age_days": 175
+        },
+        {
+          "number": 56,
+          "user": "coagente",
+          "title": "Fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 175
+        },
+        {
+          "number": 57,
+          "user": "Votienduong2208",
+          "title": "fix: parse_duration to handle 'd' (days) unit",
+          "state": "open",
+          "age_days": 175
+        },
+        {
+          "number": 58,
+          "user": "GhostAOI",
+          "title": "Fix days unit in duration parser",
+          "state": "open",
+          "age_days": 174
+        },
+        {
+          "number": 59,
+          "user": "dmthong181096",
+          "title": "fix: add days (d) support to parse_duration",
+          "state": "open",
+          "age_days": 174
+        },
+        {
+          "number": 62,
+          "user": "lucahermes444-arch",
+          "title": "fix: add missing days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 173
+        },
+        {
+          "number": 63,
+          "user": "desh16gmz",
+          "title": "Fix parse_duration to handle days (d) unit",
+          "state": "open",
+          "age_days": 173
+        },
+        {
+          "number": 65,
+          "user": "XananasX7",
+          "title": "fix: add missing 'd' (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 173
+        },
+        {
+          "number": 66,
+          "user": "CribaGIT",
+          "title": "fix(#1): parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 172
+        },
+        {
+          "number": 68,
+          "user": "XananasX7",
+          "title": "fix: add missing 'd' (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 170
+        },
+        {
+          "number": 70,
+          "user": "GautamKumarOffical",
+          "title": "Add day (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 168
+        },
+        {
+          "number": 72,
+          "user": "protivon",
+          "title": "fix: count days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 73,
+          "user": "GautamKumarOffical",
+          "title": "fix: add missing days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 74,
+          "user": "ellitedom03",
+          "title": "fix: add missing 'd' (days) unit to parse_duration",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 76,
+          "user": "spektre-labs",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 166
+        },
+        {
+          "number": 77,
+          "user": "aethernet404",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 165
+        },
+        {
+          "number": 78,
+          "user": "zzc18429155766",
+          "title": "fix: add days (d) unit to parse_duration",
+          "state": "open",
+          "age_days": 164
+        },
+        {
+          "number": 79,
+          "user": "luzhi53704-spec",
+          "title": "fix: count days in duration parser",
+          "state": "open",
+          "age_days": 164
+        },
+        {
+          "number": 80,
+          "user": "GautamKumarOffical",
+          "title": "fix: add days (d) unit support to parse_duration",
+          "state": "open",
+          "age_days": 164
+        }
+      ],
+      "dead_attempts": 12,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 96,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "tine1117/oss-hunter-livefire",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:28:19Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "12 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 169d ago (> 90d)",
+        "last reply 96d ago (> 60d)",
+        "contested by 55 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-ce2d9f0ca08517f9",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -8954,6 +9598,394 @@
         "trap verdict CAUTION (wall requires CLEAN)",
         "repo last push 856d ago (> 90d)",
         "contested by 15 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-5f1c7b6e826fac87",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#5011",
+      "title": "[wildcard] Check memory-bank port demand before lowering a Hybrid task pipeline",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5011",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-04",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-9940eecfb5dedb6b",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#4966",
+      "title": "[wildcard] Compile bounded-round recognizer interrogation policies instead of static probe packs",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4966",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-04",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 4967,
+          "user": "dankezo",
+          "title": "spikes: W-4966 bounded-round recognizer interrogation policies (#4966)",
+          "state": "open",
+          "age_days": 4
+        }
+      ],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "lightly contested (1 fresh PR)",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-384eb8ed2236352e",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#5019",
+      "title": "[wildcard] Make privacy loss a checked resource at task boundaries",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5019",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-04",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-1ba89dae56f16daf",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#5104",
+      "title": "[wildcard] Make integer foreign-call units an exact, checked ABI contract",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5104",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-04",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-e8c37034b6f118b4",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#5103",
+      "title": "[wildcard] Carry the comparator across the Go/Rust boundary with a sorted slice",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5103",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-04",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-11-28T03:27:53Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #4890",
+          "issue #4888",
+          "issue #4884"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-04",
+      "last_checked": "2026-12-04",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict CAUTION (wall requires CLEAN)"
       ]
     },
     {
@@ -9533,185 +10565,6 @@
         "2 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
         "repo last push 868d ago (> 90d)",
         "1 open PR but 35d old (> 30d)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-f16d67207ab6f9de",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
-      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "madin-ll",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "madin-ll/bounty-pipeline-e2e-verify",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 17,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "madin-ll",
-          "title": "Support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 10
-        },
-        {
-          "number": 4,
-          "user": "ufo1898",
-          "title": "fix: parse the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 10
-        },
-        {
-          "number": 5,
-          "user": "boduanding",
-          "title": "fix: support the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 9
-        },
-        {
-          "number": 7,
-          "user": "wanjongyang-oss",
-          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 9
-        },
-        {
-          "number": 8,
-          "user": "noodluismx",
-          "title": "feat: fix parse_duration to handle days correctly (#1)",
-          "state": "open",
-          "age_days": 9
-        },
-        {
-          "number": 9,
-          "user": "agentcolosseum",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 8
-        },
-        {
-          "number": 10,
-          "user": "braintrust-agent",
-          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
-          "state": "open",
-          "age_days": 8
-        },
-        {
-          "number": 11,
-          "user": "AidenChan2025",
-          "title": "fix: support days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 7
-        },
-        {
-          "number": 12,
-          "user": "L1h7uu",
-          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
-          "state": "open",
-          "age_days": 6
-        },
-        {
-          "number": 13,
-          "user": "zzy35150310",
-          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 14,
-          "user": "ChewyKyoko",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 15,
-          "user": "rhys-mor",
-          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 17,
-          "user": "Thalassa09",
-          "title": "fix(duration): add missing days (d) unit (closes #1)",
-          "state": "open",
-          "age_days": 3
-        },
-        {
-          "number": 18,
-          "user": "duongtuan6598",
-          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 3
-        },
-        {
-          "number": 19,
-          "user": "Hood2012",
-          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
-          "state": "open",
-          "age_days": 3
-        },
-        {
-          "number": 22,
-          "user": "qtnt2xxx-wq",
-          "title": "fix: add missing days unit to parse_duration (issue #1, $50 bounty)",
-          "state": "open",
-          "age_days": 2
-        },
-        {
-          "number": 24,
-          "user": "ggwuat-afk",
-          "title": "Fix parse_duration to support the days (d) unit",
-          "state": "open",
-          "age_days": 0
-        }
-      ],
-      "dead_attempts": 1,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "madin-ll/bounty-pipeline-e2e-verify",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-02T15:17:00Z",
-        "checked_files": []
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 10d ago",
-        "responded recently"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "contested by 17 open PRs (> 1)",
-        "low-trust rewarder"
       ]
     },
     {
@@ -10574,158 +11427,6 @@
         "3 prior attempts died unmerged (battle scars, D7)",
         "repo last push 495d ago (> 90d)",
         "contested by 16 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-384eb8ed2236352e",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "limitlessprojects/Go-Hybrid#5019",
-      "title": "[wildcard] Make privacy loss a checked resource at task boundaries",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5019",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "limitlessprojects",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "limitlessprojects/Go-Hybrid",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-04",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
-      "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
-          }
-        ],
-        "target": "limitlessprojects/Go-Hybrid",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:53Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "SECURITY.md",
-          "issue #4890",
-          "issue #4888",
-          "issue #4884"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 0d ago",
-        "uncontested",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "no responder signal on the thread"
-      ]
-    },
-    {
-      "id": "bounty_sweep-5f1c7b6e826fac87",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "limitlessprojects/Go-Hybrid#5011",
-      "title": "[wildcard] Check memory-bank port demand before lowering a Hybrid task pipeline",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5011",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "limitlessprojects",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "limitlessprojects/Go-Hybrid",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-04",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
-          }
-        ],
-        "target": "limitlessprojects/Go-Hybrid",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:53Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "SECURITY.md",
-          "issue #4890",
-          "issue #4888",
-          "issue #4884"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 0d ago",
-        "responded recently",
-        "uncontested",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
       ]
     },
     {
@@ -11939,90 +12640,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-9940eecfb5dedb6b",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "limitlessprojects/Go-Hybrid#4966",
-      "title": "[wildcard] Compile bounded-round recognizer interrogation policies instead of static probe packs",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4966",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "limitlessprojects",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "limitlessprojects/Go-Hybrid",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-04",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 4967,
-          "user": "dankezo",
-          "title": "spikes: W-4966 bounded-round recognizer interrogation policies (#4966)",
-          "state": "open",
-          "age_days": 4
-        }
-      ],
-      "dead_attempts": 0,
-      "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
-          }
-        ],
-        "target": "limitlessprojects/Go-Hybrid",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:53Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "SECURITY.md",
-          "issue #4890",
-          "issue #4888",
-          "issue #4884"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 0d ago",
-        "lightly contested (1 fresh PR)",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "no responder signal on the thread"
-      ]
-    },
-    {
       "id": "bounty_sweep-f0c3bf26d6567e95",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -12805,464 +13422,6 @@
         "no sats purse (negotiable/unknown)",
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
         "contested by 2 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-83dc19a601e5368a",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "tine1117/oss-hunter-livefire#1",
-      "title": "parse_duration drops the days (d) unit",
-      "url": "https://github.com/tine1117/oss-hunter-livefire/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "tine1117",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "tine1117/oss-hunter-livefire",
-      "repo_archived": false,
-      "repo_last_push": "2026-06-18",
-      "contested_prs": 55,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "VexCode24",
-          "title": "Fix day duration parsing",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 7,
-          "user": "LPC-0828",
-          "title": "Fix parse_duration day unit handling",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 9,
-          "user": "Recon1993",
-          "title": "Fix parse_duration day unit handling",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 10,
-          "user": "mateoalifraco",
-          "title": "fix: support days in duration parser",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 11,
-          "user": "luisalias007-cmyk",
-          "title": "Fix days unit in parse_duration",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 12,
-          "user": "cryptomentor139-cell",
-          "title": "fix: count days in parse_duration",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 13,
-          "user": "s0584273828-ctrl",
-          "title": "fix: support days (`d`) unit in parse_duration",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 14,
-          "user": "barton87",
-          "title": "fix: count day duration unit",
-          "state": "open",
-          "age_days": 186
-        },
-        {
-          "number": 15,
-          "user": "fxpolice1-sketch",
-          "title": "Fix parse_duration days unit",
-          "state": "open",
-          "age_days": 185
-        },
-        {
-          "number": 17,
-          "user": "vinhcafe25-ops",
-          "title": "fix: count the days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 185
-        },
-        {
-          "number": 19,
-          "user": "bryantrinh",
-          "title": "[Antigravity] parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 184
-        },
-        {
-          "number": 20,
-          "user": "luresun1988-bot",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 184
-        },
-        {
-          "number": 21,
-          "user": "florerialife-ship-it",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 22,
-          "user": "sam-bamboo1979",
-          "title": "fix: add days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 24,
-          "user": "asddda121",
-          "title": "Fix day duration parsing",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 26,
-          "user": "gptgiw-oss",
-          "title": "fix: add days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 27,
-          "user": "makaiachildress-web",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 29,
-          "user": "gavin2014",
-          "title": "Fix parse_duration day unit",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 32,
-          "user": "Lequanganh241209",
-          "title": "fix: include days in duration parsing",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 33,
-          "user": "1612324529zby-blip",
-          "title": "fix: include days in duration parsing",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 34,
-          "user": "hanuas",
-          "title": "Fix day duration parsing",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 35,
-          "user": "yeb-sls",
-          "title": "fix: include days in duration parsing",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 37,
-          "user": "tivanovic21",
-          "title": "Fix days unit parsing",
-          "state": "open",
-          "age_days": 182
-        },
-        {
-          "number": 39,
-          "user": "380712766-dot",
-          "title": "fix: support day duration unit",
-          "state": "open",
-          "age_days": 181
-        },
-        {
-          "number": 40,
-          "user": "smithtaylor7748-ops",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 181
-        },
-        {
-          "number": 41,
-          "user": "Modestiny",
-          "title": "fix: count days in parse_duration",
-          "state": "open",
-          "age_days": 181
-        },
-        {
-          "number": 44,
-          "user": "Viodmian",
-          "title": "fix: support days in duration parser",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 46,
-          "user": "SyntaxHQDEV",
-          "title": "fix: add missing days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 179
-        },
-        {
-          "number": 47,
-          "user": "dinghuang01-pixel",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 178
-        },
-        {
-          "number": 48,
-          "user": "CJN158",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 178
-        },
-        {
-          "number": 49,
-          "user": "maojianian25-png",
-          "title": "Fix parse_duration day unit",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 50,
-          "user": "minhhieu180920",
-          "title": "fix: add missing d (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 51,
-          "user": "qyu450724-source",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 52,
-          "user": "jiangyj545",
-          "title": "fix: add days (d) unit support to parse_duration (fixes #1)",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 53,
-          "user": "KaisAbiyyi",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 177
-        },
-        {
-          "number": 54,
-          "user": "iwanha",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 176
-        },
-        {
-          "number": 55,
-          "user": "NONONO3199",
-          "title": "fix: add days (\"d\") unit to parse_duration",
-          "state": "open",
-          "age_days": 175
-        },
-        {
-          "number": 56,
-          "user": "coagente",
-          "title": "Fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 175
-        },
-        {
-          "number": 57,
-          "user": "Votienduong2208",
-          "title": "fix: parse_duration to handle 'd' (days) unit",
-          "state": "open",
-          "age_days": 175
-        },
-        {
-          "number": 58,
-          "user": "GhostAOI",
-          "title": "Fix days unit in duration parser",
-          "state": "open",
-          "age_days": 174
-        },
-        {
-          "number": 59,
-          "user": "dmthong181096",
-          "title": "fix: add days (d) support to parse_duration",
-          "state": "open",
-          "age_days": 174
-        },
-        {
-          "number": 62,
-          "user": "lucahermes444-arch",
-          "title": "fix: add missing days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 173
-        },
-        {
-          "number": 63,
-          "user": "desh16gmz",
-          "title": "Fix parse_duration to handle days (d) unit",
-          "state": "open",
-          "age_days": 173
-        },
-        {
-          "number": 65,
-          "user": "XananasX7",
-          "title": "fix: add missing 'd' (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 173
-        },
-        {
-          "number": 66,
-          "user": "CribaGIT",
-          "title": "fix(#1): parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 172
-        },
-        {
-          "number": 68,
-          "user": "XananasX7",
-          "title": "fix: add missing 'd' (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 170
-        },
-        {
-          "number": 70,
-          "user": "GautamKumarOffical",
-          "title": "Add day (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 168
-        },
-        {
-          "number": 72,
-          "user": "protivon",
-          "title": "fix: count days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 73,
-          "user": "GautamKumarOffical",
-          "title": "fix: add missing days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 74,
-          "user": "ellitedom03",
-          "title": "fix: add missing 'd' (days) unit to parse_duration",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 76,
-          "user": "spektre-labs",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 166
-        },
-        {
-          "number": 77,
-          "user": "aethernet404",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 165
-        },
-        {
-          "number": 78,
-          "user": "zzc18429155766",
-          "title": "fix: add days (d) unit to parse_duration",
-          "state": "open",
-          "age_days": 164
-        },
-        {
-          "number": 79,
-          "user": "luzhi53704-spec",
-          "title": "fix: count days in duration parser",
-          "state": "open",
-          "age_days": 164
-        },
-        {
-          "number": 80,
-          "user": "GautamKumarOffical",
-          "title": "fix: add days (d) unit support to parse_duration",
-          "state": "open",
-          "age_days": 164
-        }
-      ],
-      "dead_attempts": 12,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 96,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "tine1117/oss-hunter-livefire",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:28:19Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "12 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 169d ago (> 90d)",
-        "last reply 96d ago (> 60d)",
-        "contested by 55 open PRs (> 1)"
       ]
     },
     {
@@ -17079,166 +17238,6 @@
       "external_id": "limitlessprojects/Go-Hybrid#4569",
       "title": "[wildcard] Kill go test -race as the Backstop: Deterministic Simulation Runtime (hyb sim) for Managed Blocks & Logical Races",
       "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4569",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "limitlessprojects",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "limitlessprojects/Go-Hybrid",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-04",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 16,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
-          }
-        ],
-        "target": "limitlessprojects/Go-Hybrid",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:53Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "SECURITY.md",
-          "issue #4890",
-          "issue #4888",
-          "issue #4884"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 0d ago",
-        "responded recently",
-        "uncontested",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-17d8364d60c676a0",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "limitlessprojects/Go-Hybrid#4565",
-      "title": "[wildcard] Dual-Polarity Foreign Escape Freeze (O5.3 / HYB-E3014): Flip GUARANTEES.md Row 9 from Read-Only Escape Exemption to Full Tier-0 Guarantee",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4565",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "limitlessprojects",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "limitlessprojects/Go-Hybrid",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-04",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 4566,
-          "user": "kestreldevstudio",
-          "title": "feat(spike): dual-polarity foreign escape freeze (O5.3 / HYB-E3014) to flip GUAR",
-          "state": "open",
-          "age_days": 16
-        }
-      ],
-      "dead_attempts": 1,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 16,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "4,891 PRs / 32 stars / 1 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "4,891 PR numbers issued against 32 stars (152.8:1). Real projects attract readers roughly in proportion to contributors."
-          }
-        ],
-        "target": "limitlessprojects/Go-Hybrid",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-11-28T03:27:53Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "SECURITY.md",
-          "issue #4890",
-          "issue #4888",
-          "issue #4884"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-04",
-      "last_checked": "2026-12-04",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 0d ago",
-        "responded recently",
-        "lightly contested (1 fresh PR)",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict CAUTION (wall requires CLEAN)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-67b1683878076ddd",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "limitlessprojects/Go-Hybrid#4564",
-      "title": "[wildcard] Run a checked Hybrid loop inside a SQLite snapshot",
-      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/4564",
       "kind": "unranked",
       "sats": null,
       "escrow": null,
