@@ -71,10 +71,10 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| limitlessprojects | 40 | 0 | 0 | 1 | 1 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
 | tine1117 | 1 | 0 | 0 | 0 | 0 |
 | speakers-in-tech | 2 | 0 | 0 | 1 | 1 |
-| limitlessprojects | 40 | 0 | 0 | 1 | 1 |
 | getdozer | 3 | 0 | 0 | 2 | 2 |
 | SecureBananaLabs | 4 | 0 | 0 | 3 | 3 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
