@@ -71,11 +71,11 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| arakoodev | 3 | 0 | 0 | 1 | 1 |
+| tryabby | 1 | 0 | 0 | 1 | 1 |
+| getdozer | 3 | 0 | 0 | 2 | 2 |
 | limitlessprojects | 42 | 0 | 0 | 1 | 1 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
-| getdozer | 3 | 0 | 0 | 2 | 2 |
-| tryabby | 1 | 0 | 0 | 1 | 1 |
-| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | speakers-in-tech | 1 | 0 | 0 | 0 | 0 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | highlight | 1 | 0 | 0 | 0 | 0 |
