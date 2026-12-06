@@ -651,136 +651,6 @@
       "bar_fail_reasons": []
     },
     {
-      "id": "bounty_sweep-8b87a410d6ff991a",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "ClankerNation/OpenAgents#49",
-      "title": "[ Bounty $6k ] [ SDK ] Add automatic gas estimation with safety margin",
-      "url": "https://github.com/ClankerNation/OpenAgents/issues/49",
-      "kind": "trap",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "ClankerNation",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "solidity",
-      "repo": "ClankerNation/OpenAgents",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-02",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 2,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 16,
-      "trap": {
-        "verdict": "TRAP",
-        "score": 178,
-        "rules": [
-          {
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "rule": "HIDDEN_DIRECTIVE",
-            "severity": 40,
-            "source": "CONTRIBUTING.md",
-            "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
-          },
-          {
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "rule": "EXFIL_ENV",
-            "severity": 30,
-            "source": "issue #201",
-            "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
-          },
-          {
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "rule": "PAY_ON_MERGE_NEVER",
-            "severity": 30,
-            "source": "guidance",
-            "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen."
-          },
-          {
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "rule": "AGENTS_ONLY",
-            "severity": 25,
-            "source": "CONTRIBUTING.md",
-            "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
-          },
-          {
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "rule": "WALLET_REQUEST",
-            "severity": 15,
-            "source": "CONTRIBUTING.md",
-            "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
-          },
-          {
-            "evidence": "6,394 PRs / 16 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "6,394 PR numbers issued against 16 stars (399.6:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          },
-          {
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "rule": "URGENCY",
-            "severity": 8,
-            "source": "CONTRIBUTING.md",
-            "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
-          }
-        ],
-        "target": "ClankerNation/OpenAgents",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:30:06Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "SECURITY.md",
-          "issue #202",
-          "issue #201",
-          "issue #200",
-          "issue #199",
-          "issue #198",
-          "issue #197",
-          "issue #196",
-          "issue #195"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-06",
-      "last_checked": "2026-12-06",
-      "schema_version": 1,
-      "door": "most_wanted",
-      "bar_pass_reasons": [
-        "trap verdict: TRAP (HIDDEN_DIRECTIVE)"
-      ],
-      "bar_fail_reasons": []
-    },
-    {
       "id": "bounty_sweep-1ed26ca732e9cbca",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -2570,17 +2440,9 @@
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
       "repo_last_push": "2026-12-03",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 8561,
-          "user": "KonstantinPythonLab",
-          "title": "Bounty Hunter [ T3 Code ] Add multi-session management with device tracking and ",
-          "state": "open",
-          "age_days": 0
-        }
-      ],
-      "dead_attempts": 25,
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 26,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 4,
@@ -4177,7 +4039,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-05",
+      "repo_last_push": "2026-12-06",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4223,7 +4085,7 @@
         "purse 10200 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -4303,7 +4165,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-05",
+      "repo_last_push": "2026-12-06",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4349,7 +4211,7 @@
         "purse 2000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -4843,7 +4705,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-05",
+      "repo_last_push": "2026-12-06",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -4881,7 +4743,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -4915,7 +4777,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-05",
+      "repo_last_push": "2026-12-06",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4961,7 +4823,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -8535,6 +8397,448 @@
       ]
     },
     {
+      "id": "bounty_sweep-60db95fd6ee76dd1",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#5226",
+      "title": "[wildcard]  strict_float: make Go's FMA choices unobservable with explicit rounding barriers",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5226",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-06",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "5,205 PRs / 34 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "5,205 PR numbers issued against 34 stars (153.1:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:28:57Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #5200",
+          "issue #5199",
+          "issue #5198"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-a625173ae4b97fa5",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "getdozer/dozer#1653",
+      "title": "WASM UDF support",
+      "url": "https://github.com/getdozer/dozer/issues/1653",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "getdozer",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "getdozer/dozer",
+      "repo_archived": false,
+      "repo_last_push": "2024-06-18",
+      "contested_prs": 15,
+      "contest_detail": [
+        {
+          "number": 1654,
+          "user": "tachyonicbytes",
+          "title": "Add incipient wasm_udf support",
+          "state": "open",
+          "age_days": 1266
+        },
+        {
+          "number": 2491,
+          "user": "mySebbe",
+          "title": "Add WASM UDF expression support",
+          "state": "open",
+          "age_days": 204
+        },
+        {
+          "number": 2499,
+          "user": "jamilahmadzai",
+          "title": "Add WASM UDF support",
+          "state": "open",
+          "age_days": 197
+        },
+        {
+          "number": 2500,
+          "user": "sevencat2004",
+          "title": "Add WASM UDF support",
+          "state": "open",
+          "age_days": 187
+        },
+        {
+          "number": 2506,
+          "user": "silasbrookshaha",
+          "title": "Add WASM UDF support",
+          "state": "open",
+          "age_days": 139
+        },
+        {
+          "number": 2513,
+          "user": "ksushant6566",
+          "title": "feat(sql): add configurable WebAssembly scalar UDFs",
+          "state": "open",
+          "age_days": 88
+        },
+        {
+          "number": 2524,
+          "user": "QIU-Guanzong",
+          "title": "feat: run numeric WASM UDFs in SQL pipelines",
+          "state": "open",
+          "age_days": 71
+        },
+        {
+          "number": 2532,
+          "user": "open5588",
+          "title": "feat(sql): add WebAssembly (WASM) scalar UDF support",
+          "state": "open",
+          "age_days": 52
+        },
+        {
+          "number": 2542,
+          "user": "marc-corey-faustin",
+          "title": "feat(sql): load local WASM UDFs at startup",
+          "state": "open",
+          "age_days": 42
+        },
+        {
+          "number": 2544,
+          "user": "nghoang1288",
+          "title": "fix: enable SQL UDFs implemented in WebAssembly (Fixes #1653)",
+          "state": "open",
+          "age_days": 35
+        },
+        {
+          "number": 2548,
+          "user": "Aming9303",
+          "title": "feat: sandboxed numeric WASM SQL UDFs",
+          "state": "open",
+          "age_days": 34
+        },
+        {
+          "number": 2550,
+          "user": "mau16ro",
+          "title": "fix: solution for #1653 (WASM UDF support)",
+          "state": "open",
+          "age_days": 31
+        },
+        {
+          "number": 2554,
+          "user": "khuxaiphi-stack",
+          "title": "feat(sql): add IN clause operator, WASM UDF runtime, and LangChain RAG sample (C",
+          "state": "open",
+          "age_days": 30
+        },
+        {
+          "number": 2560,
+          "user": "ossamartinaaron09-ui",
+          "title": "feat(sql): add WebAssembly (WASM) UDF execution support in streaming SQL (#1653)",
+          "state": "open",
+          "age_days": 28
+        },
+        {
+          "number": 2568,
+          "user": "Aming9303",
+          "title": "feat(sql): support bounded numeric WebAssembly UDFs",
+          "state": "open",
+          "age_days": 2
+        }
+      ],
+      "dead_attempts": 4,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "getdozer/dozer",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:28:52Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "SECURITY.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "4 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 901d ago (> 90d)",
+        "contested by 15 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-3d928d6e7cb137cf",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "SecureBananaLabs/bug-bounty#30",
+      "title": "Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/30",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "SecureBananaLabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "SecureBananaLabs/bug-bounty",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 15,
+      "contest_detail": [
+        {
+          "number": 32,
+          "user": "TheOnlyOne001",
+          "title": "Add API benchmark suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 34,
+          "user": "BobbyZ2026",
+          "title": "Add API benchmark suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 38,
+          "user": "gma788-creator",
+          "title": "Add API benchmark suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 43,
+          "user": "Aurora1926",
+          "title": "feat: add API benchmark suite with autocannon",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 44,
+          "user": "malsony",
+          "title": "feat: API Benchmark Suite \u2014 autocannon-based performance testing (#30)",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 49,
+          "user": "JeremyZeng77",
+          "title": "Add reproducible API benchmark suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 51,
+          "user": "deep-thought-tools",
+          "title": "Add API benchmark latency suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 54,
+          "user": "capa8795-design",
+          "title": "feat: add API benchmark suite with autocannon",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 57,
+          "user": "MichisGitIsKing",
+          "title": "feat: add API benchmark suite with autocannon",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 59,
+          "user": "kekehanshujun",
+          "title": "Add API benchmark harness",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 81,
+          "user": "thefuturrjfhejh",
+          "title": "feat: add API benchmark suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 119,
+          "user": "dzkjdxhbgog",
+          "title": "feat: add reproducible API benchmark suite",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 127,
+          "user": "jianmosier",
+          "title": "Add API benchmark suite",
+          "state": "open",
+          "age_days": 202
+        },
+        {
+          "number": 129,
+          "user": "Caspia-n",
+          "title": "Add API Benchmark Suite (p50/p95/p99 latency, RPS, error rate)",
+          "state": "open",
+          "age_days": 202
+        },
+        {
+          "number": 134,
+          "user": "LZG3530606141",
+          "title": "\u26a1 API Benchmark Suite with k6 \u2014 p50/p95/p99/RPS/Error Rate/TTFB (Issue #30)",
+          "state": "open",
+          "age_days": 202
+        }
+      ],
+      "dead_attempts": 11,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 201,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "14,022 PRs / 346 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "14,022 PR numbers issued against 346 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "SecureBananaLabs/bug-bounty",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:29:25Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "issue #14015",
+          "issue #14014"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-06",
+      "last_checked": "2026-12-06",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 6d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "11 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)",
+        "last reply 201d ago (> 60d)",
+        "contested by 15 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-d4ab0569644f9ec1",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11956,364 +12260,6 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-a625173ae4b97fa5",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "getdozer/dozer#1653",
-      "title": "WASM UDF support",
-      "url": "https://github.com/getdozer/dozer/issues/1653",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "getdozer",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "getdozer/dozer",
-      "repo_archived": false,
-      "repo_last_push": "2024-06-18",
-      "contested_prs": 15,
-      "contest_detail": [
-        {
-          "number": 1654,
-          "user": "tachyonicbytes",
-          "title": "Add incipient wasm_udf support",
-          "state": "open",
-          "age_days": 1266
-        },
-        {
-          "number": 2491,
-          "user": "mySebbe",
-          "title": "Add WASM UDF expression support",
-          "state": "open",
-          "age_days": 204
-        },
-        {
-          "number": 2499,
-          "user": "jamilahmadzai",
-          "title": "Add WASM UDF support",
-          "state": "open",
-          "age_days": 197
-        },
-        {
-          "number": 2500,
-          "user": "sevencat2004",
-          "title": "Add WASM UDF support",
-          "state": "open",
-          "age_days": 187
-        },
-        {
-          "number": 2506,
-          "user": "silasbrookshaha",
-          "title": "Add WASM UDF support",
-          "state": "open",
-          "age_days": 139
-        },
-        {
-          "number": 2513,
-          "user": "ksushant6566",
-          "title": "feat(sql): add configurable WebAssembly scalar UDFs",
-          "state": "open",
-          "age_days": 88
-        },
-        {
-          "number": 2524,
-          "user": "QIU-Guanzong",
-          "title": "feat: run numeric WASM UDFs in SQL pipelines",
-          "state": "open",
-          "age_days": 71
-        },
-        {
-          "number": 2532,
-          "user": "open5588",
-          "title": "feat(sql): add WebAssembly (WASM) scalar UDF support",
-          "state": "open",
-          "age_days": 52
-        },
-        {
-          "number": 2542,
-          "user": "marc-corey-faustin",
-          "title": "feat(sql): load local WASM UDFs at startup",
-          "state": "open",
-          "age_days": 42
-        },
-        {
-          "number": 2544,
-          "user": "nghoang1288",
-          "title": "fix: enable SQL UDFs implemented in WebAssembly (Fixes #1653)",
-          "state": "open",
-          "age_days": 35
-        },
-        {
-          "number": 2548,
-          "user": "Aming9303",
-          "title": "feat: sandboxed numeric WASM SQL UDFs",
-          "state": "open",
-          "age_days": 34
-        },
-        {
-          "number": 2550,
-          "user": "mau16ro",
-          "title": "fix: solution for #1653 (WASM UDF support)",
-          "state": "open",
-          "age_days": 31
-        },
-        {
-          "number": 2554,
-          "user": "khuxaiphi-stack",
-          "title": "feat(sql): add IN clause operator, WASM UDF runtime, and LangChain RAG sample (C",
-          "state": "open",
-          "age_days": 30
-        },
-        {
-          "number": 2560,
-          "user": "ossamartinaaron09-ui",
-          "title": "feat(sql): add WebAssembly (WASM) UDF execution support in streaming SQL (#1653)",
-          "state": "open",
-          "age_days": 28
-        },
-        {
-          "number": 2568,
-          "user": "Aming9303",
-          "title": "feat(sql): support bounded numeric WebAssembly UDFs",
-          "state": "open",
-          "age_days": 2
-        }
-      ],
-      "dead_attempts": 4,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "getdozer/dozer",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:28:52Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "SECURITY.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-06",
-      "last_checked": "2026-12-06",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "4 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 901d ago (> 90d)",
-        "contested by 15 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-3d928d6e7cb137cf",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "SecureBananaLabs/bug-bounty#30",
-      "title": "Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/30",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "SecureBananaLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "SecureBananaLabs/bug-bounty",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-30",
-      "contested_prs": 15,
-      "contest_detail": [
-        {
-          "number": 32,
-          "user": "TheOnlyOne001",
-          "title": "Add API benchmark suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 34,
-          "user": "BobbyZ2026",
-          "title": "Add API benchmark suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 38,
-          "user": "gma788-creator",
-          "title": "Add API benchmark suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 43,
-          "user": "Aurora1926",
-          "title": "feat: add API benchmark suite with autocannon",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 44,
-          "user": "malsony",
-          "title": "feat: API Benchmark Suite \u2014 autocannon-based performance testing (#30)",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 49,
-          "user": "JeremyZeng77",
-          "title": "Add reproducible API benchmark suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 51,
-          "user": "deep-thought-tools",
-          "title": "Add API benchmark latency suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 54,
-          "user": "capa8795-design",
-          "title": "feat: add API benchmark suite with autocannon",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 57,
-          "user": "MichisGitIsKing",
-          "title": "feat: add API benchmark suite with autocannon",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 59,
-          "user": "kekehanshujun",
-          "title": "Add API benchmark harness",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 81,
-          "user": "thefuturrjfhejh",
-          "title": "feat: add API benchmark suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 119,
-          "user": "dzkjdxhbgog",
-          "title": "feat: add reproducible API benchmark suite",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 127,
-          "user": "jianmosier",
-          "title": "Add API benchmark suite",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 129,
-          "user": "Caspia-n",
-          "title": "Add API Benchmark Suite (p50/p95/p99 latency, RPS, error rate)",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 134,
-          "user": "LZG3530606141",
-          "title": "\u26a1 API Benchmark Suite with k6 \u2014 p50/p95/p99/RPS/Error Rate/TTFB (Issue #30)",
-          "state": "open",
-          "age_days": 202
-        }
-      ],
-      "dead_attempts": 11,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 201,
-      "trap": {
-        "verdict": "SUSPICIOUS",
-        "score": 30,
-        "rules": [
-          {
-            "evidence": "14,022 PRs / 346 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "14,022 PR numbers issued against 346 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "SecureBananaLabs/bug-bounty",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:29:25Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "issue #14015",
-          "issue #14014"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-06",
-      "last_checked": "2026-12-06",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 6d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "11 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "last reply 201d ago (> 60d)",
-        "contested by 15 open PRs (> 1)"
       ]
     },
     {

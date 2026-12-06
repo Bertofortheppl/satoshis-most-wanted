@@ -548,3 +548,5 @@
 {"ts": "2026-12-05T20:23:59Z", "id": "bounty_sweep-deebe910a484505f", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
 {"ts": "2026-12-06T11:55:07Z", "id": "bounty_sweep-fecbb713976689f0", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
 {"ts": "2026-12-06T11:55:07Z", "id": "bounty_sweep-2d7e4e0b5675db4b", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
+{"ts": "2026-12-06T20:28:04Z", "id": "bounty_sweep-60db95fd6ee76dd1", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-06T20:28:04Z", "id": "bounty_sweep-8b87a410d6ff991a", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
