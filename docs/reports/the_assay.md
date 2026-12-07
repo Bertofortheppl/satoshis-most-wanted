@@ -71,6 +71,7 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| javelin-anticheat | 2 | 0 | 0 | 1 | 1 |
 | limitlessprojects | 44 | 0 | 0 | 1 | 1 |
 | getdozer | 3 | 0 | 0 | 2 | 2 |
 | SecureBananaLabs | 3 | 0 | 0 | 3 | 3 |
@@ -88,7 +89,6 @@
 | UnsafeLabs | 19 | 0 | 0 | 7 | 7 |
 | go-gitea | 1 | 0 | 0 | 1 | 1 |
 | caley-io | 1 | 0 | 0 | 0 | 0 |
-| javelin-anticheat | 2 | 0 | 0 | 1 | 1 |
 | lablab-ai | 4 | 0 | 0 | 0 | 0 |
 | ClankerNation | 5 | 0 | 0 | 0 | 0 |
 | kolotikwoan | 1 | 0 | 0 | 0 | 0 |
