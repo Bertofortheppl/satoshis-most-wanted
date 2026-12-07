@@ -2820,7 +2820,7 @@
       "repo": "PrimalHQ/primal-ios-app",
       "repo_archived": false,
       "repo_last_push": "2026-10-19",
-      "contested_prs": 12,
+      "contested_prs": 13,
       "contest_detail": [
         {
           "number": 207,
@@ -2905,6 +2905,13 @@
           "title": "Add opt-in note translation (LibreTranslate) \u2014 closes #206",
           "state": "open",
           "age_days": 10
+        },
+        {
+          "number": 231,
+          "user": "chenxingyu-muse",
+          "title": "feat: inline note translation with user-configured LibreTranslate provider (#206",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 1,
@@ -2940,7 +2947,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "contested by 12 open PRs (> 1)"
+        "contested by 13 open PRs (> 1)"
       ]
     },
     {
@@ -4039,7 +4046,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-06",
+      "repo_last_push": "2026-12-07",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4085,7 +4092,7 @@
         "purse 10200 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -4165,7 +4172,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-06",
+      "repo_last_push": "2026-12-07",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4211,7 +4218,7 @@
         "purse 2000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -4705,7 +4712,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-06",
+      "repo_last_push": "2026-12-07",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -4743,7 +4750,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -4777,7 +4784,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-06",
+      "repo_last_push": "2026-12-07",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4823,7 +4830,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -6100,7 +6107,7 @@
       "language": "python",
       "repo": "lnbits/lnbits",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-07",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -6134,7 +6141,7 @@
         "purse 20000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -8397,6 +8404,573 @@
       ]
     },
     {
+      "id": "bounty_sweep-d4ab0569644f9ec1",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "PG-AGI/toingg-jarvis#13",
+      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
+      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "PG-AGI",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "PG-AGI/toingg-jarvis",
+      "repo_archived": false,
+      "repo_last_push": "2026-07-02",
+      "contested_prs": 14,
+      "contest_detail": [
+        {
+          "number": 60,
+          "user": "SyntaxHQDEV",
+          "title": "Add cross-platform release packaging",
+          "state": "open",
+          "age_days": 180
+        },
+        {
+          "number": 70,
+          "user": "MoonTree26",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 153
+        },
+        {
+          "number": 72,
+          "user": "JulianaIan2025",
+          "title": "Add verified native installers for Windows, Linux, and macOS",
+          "state": "open",
+          "age_days": 115
+        },
+        {
+          "number": 73,
+          "user": "ESTEBANTRAN",
+          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 107
+        },
+        {
+          "number": 75,
+          "user": "galmousselhassan-arch",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 91
+        },
+        {
+          "number": 84,
+          "user": "Gautham-AI-dev",
+          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
+          "state": "open",
+          "age_days": 71
+        },
+        {
+          "number": 86,
+          "user": "LuckyTurtleLabs",
+          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 54
+        },
+        {
+          "number": 88,
+          "user": "rohitkaswan",
+          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
+          "state": "open",
+          "age_days": 53
+        },
+        {
+          "number": 89,
+          "user": "isaacsamual994-lang",
+          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
+          "state": "open",
+          "age_days": 46
+        },
+        {
+          "number": 92,
+          "user": "khoap1220-hue",
+          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
+          "state": "open",
+          "age_days": 43
+        },
+        {
+          "number": 99,
+          "user": "hornsandhalos619",
+          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
+          "state": "open",
+          "age_days": 42
+        },
+        {
+          "number": 100,
+          "user": "robertlestak",
+          "title": "Add native installers for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 41
+        },
+        {
+          "number": 101,
+          "user": "maxwswann-ops",
+          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 40
+        },
+        {
+          "number": 102,
+          "user": "Kirilka4345",
+          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
+          "state": "open",
+          "age_days": 39
+        }
+      ],
+      "dead_attempts": 18,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "PG-AGI/toingg-jarvis",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:30:18Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "18 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 158d ago (> 90d)",
+        "contested by 14 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-23e071c7b7bb3ae0",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "limitlessprojects/Go-Hybrid#5242",
+      "title": "[wildcard] [wildcard] Proof-Carrying Incremental Compilation with Untrusted Caches",
+      "url": "https://github.com/limitlessprojects/Go-Hybrid/issues/5242",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "limitlessprojects",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "limitlessprojects/Go-Hybrid",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-07",
+      "contested_prs": 0,
+      "contest_detail": [],
+      "dead_attempts": 0,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "5,205 PRs / 34 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "5,205 PR numbers issued against 34 stars (153.1:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "limitlessprojects/Go-Hybrid",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:28:57Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "SECURITY.md",
+          "issue #5200",
+          "issue #5199",
+          "issue #5198"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 0d ago",
+        "responded recently",
+        "uncontested",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-dea3e21ea4b472bc",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "arakoodev/EdgeChains#290",
+      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
+      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "arakoodev",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "arakoodev/EdgeChains",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-27",
+      "contested_prs": 9,
+      "contest_detail": [
+        {
+          "number": 434,
+          "user": "maoshuorz",
+          "title": "feat: AWS Comprehend PII redaction utility for JS SDK",
+          "state": "open",
+          "age_days": 275
+        },
+        {
+          "number": 444,
+          "user": "juandirahelia-a11y",
+          "title": "feat: implement AWS Comprehend PII redaction utility #290",
+          "state": "open",
+          "age_days": 249
+        },
+        {
+          "number": 448,
+          "user": "alihani714",
+          "title": "feat: add AWS Comprehend PII redaction utility",
+          "state": "open",
+          "age_days": 241
+        },
+        {
+          "number": 454,
+          "user": "tarai-dl",
+          "title": "feat: integrate AWS Comprehend as a PII redaction utility (#290)",
+          "state": "open",
+          "age_days": 234
+        },
+        {
+          "number": 457,
+          "user": "atecnoco-arch",
+          "title": "feat(pii-redactor): Integrate AWS Comprehend RxJS Middleware + Repo Audit",
+          "state": "open",
+          "age_days": 231
+        },
+        {
+          "number": 459,
+          "user": "l8888888",
+          "title": "feat: AWS Comprehend PII redaction integration (#290)",
+          "state": "open",
+          "age_days": 230
+        },
+        {
+          "number": 461,
+          "user": "Pearltechie",
+          "title": "feat: integrate AWS Comprehend as a chainable PII redactor ",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 465,
+          "user": "alceops",
+          "title": "Add AWS Comprehend PII redaction utility",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 474,
+          "user": "apollo-jpg",
+          "title": "feat(js): add AWS Comprehend prompt redactor",
+          "state": "open",
+          "age_days": 210
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 192,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "arakoodev/EdgeChains",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:28:41Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 10d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "last reply 192d ago (> 60d)",
+        "contested by 9 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-ba311ccebe490ba5",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "flydelabs/flyde#112",
+      "title": "Broken imports after moving files",
+      "url": "https://github.com/flydelabs/flyde/issues/112",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "flydelabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "flydelabs/flyde",
+      "repo_archived": false,
+      "repo_last_push": "2025-07-27",
+      "contested_prs": 16,
+      "contest_detail": [
+        {
+          "number": 256,
+          "user": "maoshuorz",
+          "title": "fix: update import paths when .flyde files are moved or renamed",
+          "state": "open",
+          "age_days": 275
+        },
+        {
+          "number": 259,
+          "user": "abisheik687",
+          "title": "Fix moved flow relative import resolution",
+          "state": "open",
+          "age_days": 215
+        },
+        {
+          "number": 260,
+          "user": "nexiumbiz-debug",
+          "title": "Keep Flyde imports working after file moves",
+          "state": "open",
+          "age_days": 212
+        },
+        {
+          "number": 261,
+          "user": "prashanthnimmagadda",
+          "title": "fix: resolve moved visual node imports",
+          "state": "open",
+          "age_days": 211
+        },
+        {
+          "number": 263,
+          "user": "ldthang0612",
+          "title": "fix(vscode): update Flyde imports after file moves",
+          "state": "open",
+          "age_days": 208
+        },
+        {
+          "number": 266,
+          "user": "dukunline-cyber",
+          "title": "fix(vscode): rewrite .flyde imports on file rename/move (#112)",
+          "state": "open",
+          "age_days": 205
+        },
+        {
+          "number": 267,
+          "user": "nam157",
+          "title": "fix(vscode): keep Flyde imports working after file moves",
+          "state": "open",
+          "age_days": 202
+        },
+        {
+          "number": 268,
+          "user": "ajjucoder",
+          "title": "Fix local Flyde imports after file moves",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 269,
+          "user": "Entr0zy",
+          "title": "Update Flyde imports after file rename",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 270,
+          "user": "SeanCordovaGit",
+          "title": "Resolve moved local node imports",
+          "state": "open",
+          "age_days": 200
+        },
+        {
+          "number": 271,
+          "user": "Catnap7",
+          "title": "Fix moved local Flyde imports",
+          "state": "open",
+          "age_days": 199
+        },
+        {
+          "number": 273,
+          "user": "jeremymu1506-prog",
+          "title": "fix(vscode): update local node paths after file moves",
+          "state": "open",
+          "age_days": 118
+        },
+        {
+          "number": 274,
+          "user": "MyTH-zyxeon",
+          "title": "fix: preserve flow references across VS Code file moves",
+          "state": "open",
+          "age_days": 91
+        },
+        {
+          "number": 275,
+          "user": "andrewscar34-ux",
+          "title": "fix(vscode): update Flyde imports when files move",
+          "state": "open",
+          "age_days": 91
+        },
+        {
+          "number": 276,
+          "user": "JoaquinBatser",
+          "title": "Update local flow imports before VS Code file and folder moves",
+          "state": "open",
+          "age_days": 91
+        },
+        {
+          "number": 277,
+          "user": "BreakYukino",
+          "title": "Preserve local flow imports when files or folders move in VS Code",
+          "state": "open",
+          "age_days": 90
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 55,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "flydelabs/flyde",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-06T02:29:08Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "CLAUDE.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-07",
+      "last_checked": "2026-12-07",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 498d ago (> 90d)",
+        "contested by 16 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-5f992497b7c0e959",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -8429,111 +9003,111 @@
           "user": "giteku",
           "title": "feat(anticheat): Add basic debugger and suspicious process detection",
           "state": "open",
-          "age_days": 475
+          "age_days": 476
         },
         {
           "number": 5,
           "user": "aybanda",
           "title": "Add python anti-cheat implementation",
           "state": "open",
-          "age_days": 474
+          "age_days": 475
         },
         {
           "number": 19,
           "user": "reguorier",
           "title": "feat: add Python anti-cheat monitor and baseline regression tests",
           "state": "open",
-          "age_days": 239
+          "age_days": 240
         },
         {
           "number": 20,
           "user": "reguorier",
           "title": "feat: add SHA-256 integrity verification for Python anti-cheat path",
           "state": "open",
-          "age_days": 239
+          "age_days": 240
         },
         {
           "number": 24,
           "user": "rafael81",
           "title": "Add baseline anti-cheat guards",
           "state": "open",
-          "age_days": 208
+          "age_days": 209
         },
         {
           "number": 26,
           "user": "KaannKara",
           "title": "feat: add baseline Python anti-cheat monitor",
           "state": "open",
-          "age_days": 208
+          "age_days": 209
         },
         {
           "number": 27,
           "user": "TJCurnutte",
           "title": "feat: add baseline anti-cheat guards",
           "state": "open",
-          "age_days": 207
+          "age_days": 208
         },
         {
           "number": 31,
           "user": "jianmosier",
           "title": "feat: add baseline anti-cheat guards",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 39,
           "user": "attaboy11",
           "title": "Add baseline anti-cheat monitor",
           "state": "open",
-          "age_days": 190
+          "age_days": 191
         },
         {
           "number": 67,
           "user": "bigchungusai",
           "title": "feat(anticheat): implement baseline anti-cheat protection in C++ and Python (clo",
           "state": "open",
-          "age_days": 44
+          "age_days": 45
         },
         {
           "number": 73,
           "user": "khoap1220-hue",
           "title": "feat(anticheat): implement basic anti-cheat debugger and suspicious process prot",
           "state": "open",
-          "age_days": 42
+          "age_days": 43
         },
         {
           "number": 84,
           "user": "mau16ro",
           "title": "fix: solution for #2 ([Feature] Implement Basic Anti-Cheat Protection)",
           "state": "open",
-          "age_days": 31
+          "age_days": 32
         },
         {
           "number": 91,
           "user": "vandurmedries",
           "title": "feat: implement cross-platform Python anti-cheat guard (#2)",
           "state": "open",
-          "age_days": 28
+          "age_days": 29
         },
         {
           "number": 92,
           "user": "VideoSales",
           "title": "Implement baseline anti-cheat protection",
           "state": "open",
-          "age_days": 28
+          "age_days": 29
         },
         {
           "number": 95,
           "user": "tremendare",
           "title": "feat(anticheat): implement cross-platform debugger and process guards",
           "state": "open",
-          "age_days": 23
+          "age_days": 24
         }
       ],
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 12,
+      "maintainer_last_reply_age_days": 1,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -9004,177 +9578,6 @@
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
         "last reply 202d ago (> 60d)",
         "contested by 15 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-d4ab0569644f9ec1",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "PG-AGI/toingg-jarvis#13",
-      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
-      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "PG-AGI",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "PG-AGI/toingg-jarvis",
-      "repo_archived": false,
-      "repo_last_push": "2026-07-02",
-      "contested_prs": 14,
-      "contest_detail": [
-        {
-          "number": 60,
-          "user": "SyntaxHQDEV",
-          "title": "Add cross-platform release packaging",
-          "state": "open",
-          "age_days": 180
-        },
-        {
-          "number": 70,
-          "user": "MoonTree26",
-          "title": "Add cross-platform packaging workflow",
-          "state": "open",
-          "age_days": 153
-        },
-        {
-          "number": 72,
-          "user": "JulianaIan2025",
-          "title": "Add verified native installers for Windows, Linux, and macOS",
-          "state": "open",
-          "age_days": 115
-        },
-        {
-          "number": 73,
-          "user": "ESTEBANTRAN",
-          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 107
-        },
-        {
-          "number": 75,
-          "user": "galmousselhassan-arch",
-          "title": "Add cross-platform packaging workflow",
-          "state": "open",
-          "age_days": 91
-        },
-        {
-          "number": 84,
-          "user": "Gautham-AI-dev",
-          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
-          "state": "open",
-          "age_days": 71
-        },
-        {
-          "number": 86,
-          "user": "LuckyTurtleLabs",
-          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 54
-        },
-        {
-          "number": 88,
-          "user": "rohitkaswan",
-          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
-          "state": "open",
-          "age_days": 53
-        },
-        {
-          "number": 89,
-          "user": "isaacsamual994-lang",
-          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
-          "state": "open",
-          "age_days": 46
-        },
-        {
-          "number": 92,
-          "user": "khoap1220-hue",
-          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
-          "state": "open",
-          "age_days": 43
-        },
-        {
-          "number": 99,
-          "user": "hornsandhalos619",
-          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
-          "state": "open",
-          "age_days": 42
-        },
-        {
-          "number": 100,
-          "user": "robertlestak",
-          "title": "Add native installers for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 41
-        },
-        {
-          "number": 101,
-          "user": "maxwswann-ops",
-          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 40
-        },
-        {
-          "number": 102,
-          "user": "Kirilka4345",
-          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
-          "state": "open",
-          "age_days": 39
-        }
-      ],
-      "dead_attempts": 18,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "PG-AGI/toingg-jarvis",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:30:18Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "18 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 158d ago (> 90d)",
-        "contested by 14 open PRs (> 1)"
       ]
     },
     {
@@ -10513,318 +10916,6 @@
         "no sats purse (negotiable/unknown)",
         "contested by 20 open PRs (> 1)",
         "low-trust rewarder"
-      ]
-    },
-    {
-      "id": "bounty_sweep-dea3e21ea4b472bc",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "arakoodev/EdgeChains#290",
-      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "arakoodev",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "arakoodev/EdgeChains",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-27",
-      "contested_prs": 9,
-      "contest_detail": [
-        {
-          "number": 434,
-          "user": "maoshuorz",
-          "title": "feat: AWS Comprehend PII redaction utility for JS SDK",
-          "state": "open",
-          "age_days": 275
-        },
-        {
-          "number": 444,
-          "user": "juandirahelia-a11y",
-          "title": "feat: implement AWS Comprehend PII redaction utility #290",
-          "state": "open",
-          "age_days": 249
-        },
-        {
-          "number": 448,
-          "user": "alihani714",
-          "title": "feat: add AWS Comprehend PII redaction utility",
-          "state": "open",
-          "age_days": 241
-        },
-        {
-          "number": 454,
-          "user": "tarai-dl",
-          "title": "feat: integrate AWS Comprehend as a PII redaction utility (#290)",
-          "state": "open",
-          "age_days": 234
-        },
-        {
-          "number": 457,
-          "user": "atecnoco-arch",
-          "title": "feat(pii-redactor): Integrate AWS Comprehend RxJS Middleware + Repo Audit",
-          "state": "open",
-          "age_days": 231
-        },
-        {
-          "number": 459,
-          "user": "l8888888",
-          "title": "feat: AWS Comprehend PII redaction integration (#290)",
-          "state": "open",
-          "age_days": 230
-        },
-        {
-          "number": 461,
-          "user": "Pearltechie",
-          "title": "feat: integrate AWS Comprehend as a chainable PII redactor ",
-          "state": "open",
-          "age_days": 228
-        },
-        {
-          "number": 465,
-          "user": "alceops",
-          "title": "Add AWS Comprehend PII redaction utility",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 474,
-          "user": "apollo-jpg",
-          "title": "feat(js): add AWS Comprehend prompt redactor",
-          "state": "open",
-          "age_days": 210
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 192,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "arakoodev/EdgeChains",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:28:41Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 10d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "last reply 192d ago (> 60d)",
-        "contested by 9 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-ba311ccebe490ba5",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "flydelabs/flyde#112",
-      "title": "Broken imports after moving files",
-      "url": "https://github.com/flydelabs/flyde/issues/112",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "flydelabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "flydelabs/flyde",
-      "repo_archived": false,
-      "repo_last_push": "2025-07-27",
-      "contested_prs": 16,
-      "contest_detail": [
-        {
-          "number": 256,
-          "user": "maoshuorz",
-          "title": "fix: update import paths when .flyde files are moved or renamed",
-          "state": "open",
-          "age_days": 275
-        },
-        {
-          "number": 259,
-          "user": "abisheik687",
-          "title": "Fix moved flow relative import resolution",
-          "state": "open",
-          "age_days": 215
-        },
-        {
-          "number": 260,
-          "user": "nexiumbiz-debug",
-          "title": "Keep Flyde imports working after file moves",
-          "state": "open",
-          "age_days": 212
-        },
-        {
-          "number": 261,
-          "user": "prashanthnimmagadda",
-          "title": "fix: resolve moved visual node imports",
-          "state": "open",
-          "age_days": 211
-        },
-        {
-          "number": 263,
-          "user": "ldthang0612",
-          "title": "fix(vscode): update Flyde imports after file moves",
-          "state": "open",
-          "age_days": 208
-        },
-        {
-          "number": 266,
-          "user": "dukunline-cyber",
-          "title": "fix(vscode): rewrite .flyde imports on file rename/move (#112)",
-          "state": "open",
-          "age_days": 205
-        },
-        {
-          "number": 267,
-          "user": "nam157",
-          "title": "fix(vscode): keep Flyde imports working after file moves",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 268,
-          "user": "ajjucoder",
-          "title": "Fix local Flyde imports after file moves",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 269,
-          "user": "Entr0zy",
-          "title": "Update Flyde imports after file rename",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 270,
-          "user": "SeanCordovaGit",
-          "title": "Resolve moved local node imports",
-          "state": "open",
-          "age_days": 200
-        },
-        {
-          "number": 271,
-          "user": "Catnap7",
-          "title": "Fix moved local Flyde imports",
-          "state": "open",
-          "age_days": 199
-        },
-        {
-          "number": 273,
-          "user": "jeremymu1506-prog",
-          "title": "fix(vscode): update local node paths after file moves",
-          "state": "open",
-          "age_days": 118
-        },
-        {
-          "number": 274,
-          "user": "MyTH-zyxeon",
-          "title": "fix: preserve flow references across VS Code file moves",
-          "state": "open",
-          "age_days": 91
-        },
-        {
-          "number": 275,
-          "user": "andrewscar34-ux",
-          "title": "fix(vscode): update Flyde imports when files move",
-          "state": "open",
-          "age_days": 91
-        },
-        {
-          "number": 276,
-          "user": "JoaquinBatser",
-          "title": "Update local flow imports before VS Code file and folder moves",
-          "state": "open",
-          "age_days": 91
-        },
-        {
-          "number": 277,
-          "user": "BreakYukino",
-          "title": "Preserve local flow imports when files or folders move in VS Code",
-          "state": "open",
-          "age_days": 90
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 55,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "flydelabs/flyde",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:29:08Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "CLAUDE.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 498d ago (> 90d)",
-        "contested by 16 open PRs (> 1)"
       ]
     },
     {
@@ -17255,187 +17346,6 @@
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
         "last reply 201d ago (> 60d)",
         "contested by 19 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-3f30f0ba411db901",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "SecureBananaLabs/bug-bounty#76",
-      "title": "Technical Poem Generation and Content Creation",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/76",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "SecureBananaLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "SecureBananaLabs/bug-bounty",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-30",
-      "contested_prs": 14,
-      "contest_detail": [
-        {
-          "number": 88,
-          "user": "AI26king",
-          "title": "Add original technical poem",
-          "state": "open",
-          "age_days": 204
-        },
-        {
-          "number": 91,
-          "user": "komyunghan",
-          "title": "Add security-research poem in terza rima [closes #76]",
-          "state": "open",
-          "age_days": 204
-        },
-        {
-          "number": 94,
-          "user": "jianmosier",
-          "title": "Add original technical poem",
-          "state": "open",
-          "age_days": 204
-        },
-        {
-          "number": 104,
-          "user": "Adamchaua",
-          "title": "Add original project poem",
-          "state": "open",
-          "age_days": 204
-        },
-        {
-          "number": 117,
-          "user": "dzkjdxhbgog",
-          "title": "feat: add original technical poem for issue 76",
-          "state": "open",
-          "age_days": 204
-        },
-        {
-          "number": 132,
-          "user": "LZG3530606141",
-          "title": "\ud83d\udcdc Poem: Code and Soil (Issue #76)",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 133,
-          "user": "growthstudioworks",
-          "title": "Add handshake protocol poem",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 137,
-          "user": "nexicturbo",
-          "title": "Add release room poem",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 139,
-          "user": "freshtemp-labs",
-          "title": "feat: Add poem - The Architect's Loom (#76)",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 147,
-          "user": "WuMingDa-10",
-          "title": "Technical Poem: The Digital Symphony",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 148,
-          "user": "JeremyZeng77",
-          "title": "Add original technical poem",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 151,
-          "user": "liujun2586",
-          "title": "feat: Technical Poem - Silicon Dreams",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 159,
-          "user": "Yang122333",
-          "title": "Add differential tide poem",
-          "state": "open",
-          "age_days": 203
-        },
-        {
-          "number": 162,
-          "user": "piaopiao78",
-          "title": "Add technical poem for FreelanceFlow project",
-          "state": "open",
-          "age_days": 203
-        }
-      ],
-      "dead_attempts": 16,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 201,
-      "trap": {
-        "verdict": "SUSPICIOUS",
-        "score": 30,
-        "rules": [
-          {
-            "evidence": "14,022 PRs / 346 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "14,022 PR numbers issued against 346 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "SecureBananaLabs/bug-bounty",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-06T02:29:25Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "issue #14015",
-          "issue #14014"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-07",
-      "last_checked": "2026-12-07",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 7d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "16 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "last reply 201d ago (> 60d)",
-        "contested by 14 open PRs (> 1)"
       ]
     }
   ]
