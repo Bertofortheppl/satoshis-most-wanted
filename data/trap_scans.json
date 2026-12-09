@@ -573,16 +573,16 @@
     "verdict": "CLEAN"
   },
   "go-gitea/gitea": {
-    "checked_at": "2026-12-01T15:36:38Z",
-    "checked_date": "2026-12-01",
+    "checked_at": "2026-12-09T03:53:48Z",
+    "checked_date": "2026-12-09",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
       "AGENTS.md",
       "SECURITY.md",
-      "issue #40604",
-      "issue #40602",
-      "issue #40601"
+      "issue #40727",
+      "issue #40726",
+      "issue #40724"
     ],
     "rules": [],
     "score": 0,
@@ -802,8 +802,8 @@
     "verdict": "CLEAN"
   },
   "scratchdata/scratchdata": {
-    "checked_at": "2026-12-01T15:36:44Z",
-    "checked_date": "2026-12-01",
+    "checked_at": "2026-12-09T03:53:45Z",
+    "checked_date": "2026-12-09",
     "checked_files": [
       "issue #170",
       "issue #167",
