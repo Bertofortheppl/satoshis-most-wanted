@@ -71,11 +71,12 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
-| limitlessprojects | 32 | 0 | 0 | 2 | 2 |
-| onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
-| arakoodev | 3 | 0 | 0 | 1 | 1 |
-| revertinc | 2 | 0 | 0 | 0 | 0 |
+| limitlessprojects | 35 | 0 | 0 | 2 | 2 |
 | SecureBananaLabs | 3 | 0 | 0 | 4 | 4 |
+| onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
+| tryabby | 1 | 0 | 0 | 1 | 1 |
+| revertinc | 2 | 0 | 0 | 0 | 0 |
+| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | UnsafeLabs | 28 | 0 | 0 | 12 | 12 |
 | speakers-in-tech | 1 | 0 | 0 | 0 | 0 |
 | highlight | 3 | 0 | 0 | 0 | 0 |
@@ -83,8 +84,7 @@
 | caley-io | 1 | 0 | 0 | 0 | 0 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | PG-AGI | 1 | 0 | 0 | 0 | 0 |
-| tryabby | 1 | 0 | 0 | 1 | 1 |
-| lablab-ai | 3 | 0 | 0 | 1 | 1 |
+| lablab-ai | 2 | 0 | 0 | 1 | 1 |
 | BAWES-Universe | 1 | 0 | 0 | 2 | 2 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | javelin-anticheat | 2 | 0 | 0 | 1 | 1 |
@@ -93,6 +93,4 @@
 | scratchdata | 1 | 0 | 0 | 1 | 1 |
 | go-gitea | 1 | 0 | 0 | 1 | 1 |
 | ClankerNation | 5 | 0 | 0 | 0 | 0 |
-| kolotikwoan | 1 | 0 | 0 | 0 | 0 |
-| outerbase | 1 | 0 | 0 | 0 | 0 |
-| unknown | 0 | 0 | 0 | 171 | 171 |
+| unknown | 0 | 0 | 0 | 174 | 174 |
