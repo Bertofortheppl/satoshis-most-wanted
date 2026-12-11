@@ -72,6 +72,7 @@
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
 | limitlessprojects | 32 | 0 | 0 | 2 | 2 |
+| onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
 | arakoodev | 3 | 0 | 0 | 1 | 1 |
 | revertinc | 2 | 0 | 0 | 0 | 0 |
 | SecureBananaLabs | 3 | 0 | 0 | 4 | 4 |
@@ -87,7 +88,6 @@
 | BAWES-Universe | 1 | 0 | 0 | 2 | 2 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | javelin-anticheat | 2 | 0 | 0 | 1 | 1 |
-| onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
 | tine1117 | 1 | 0 | 0 | 0 | 0 |
 | scratchdata | 1 | 0 | 0 | 1 | 1 |
@@ -95,4 +95,4 @@
 | ClankerNation | 5 | 0 | 0 | 0 | 0 |
 | kolotikwoan | 1 | 0 | 0 | 0 | 0 |
 | outerbase | 1 | 0 | 0 | 0 | 0 |
-| unknown | 0 | 0 | 0 | 169 | 169 |
+| unknown | 0 | 0 | 0 | 171 | 171 |
