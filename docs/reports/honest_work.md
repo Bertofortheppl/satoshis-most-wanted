@@ -4,7 +4,7 @@
 
 ## The Young Gun — freshest clean listing
 
-- **[Disconnect button draws view / UX issues with connected modal](https://github.com/getAlby/bitcoin-connect/issues/131)** — negotiable 🤝, getAlby bounty program, uncontested, first seen 2026-12-11
+- **[Disconnect button draws view / UX issues with connected modal](https://github.com/getAlby/bitcoin-connect/issues/131)** — negotiable 🤝, getAlby bounty program, uncontested, first seen 2026-12-12
 
 ## The wall
 
