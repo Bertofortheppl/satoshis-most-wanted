@@ -71,14 +71,15 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| ClankerNation | 1 | 0 | 0 | 1 | 1 |
+| SecureBananaLabs | 3 | 0 | 0 | 4 | 4 |
 | arakoodev | 3 | 0 | 0 | 1 | 1 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
-| SecureBananaLabs | 3 | 0 | 0 | 4 | 4 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
 | tryabby | 1 | 0 | 0 | 1 | 1 |
 | revertinc | 2 | 0 | 0 | 0 | 0 |
-| UnsafeLabs | 20 | 0 | 0 | 9 | 9 |
+| UnsafeLabs | 19 | 0 | 0 | 8 | 8 |
 | highlight | 3 | 0 | 0 | 0 | 0 |
 | WillSmithTE | 2 | 0 | 0 | 3 | 3 |
 | caley-io | 1 | 0 | 0 | 0 | 0 |
@@ -88,4 +89,4 @@
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
-| unknown | 0 | 0 | 0 | 250 | 250 |
+| unknown | 0 | 0 | 0 | 251 | 251 |
