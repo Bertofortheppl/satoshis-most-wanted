@@ -71,13 +71,13 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
 | tryabby | 1 | 0 | 0 | 1 | 1 |
 | ClankerNation | 10 | 0 | 0 | 1 | 1 |
 | SecureBananaLabs | 5 | 0 | 0 | 4 | 4 |
 | UnsafeLabs | 8 | 0 | 0 | 7 | 7 |
-| javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | revertinc | 2 | 0 | 0 | 0 | 0 |
 | outerbase | 1 | 0 | 0 | 1 | 1 |
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
