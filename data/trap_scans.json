@@ -711,8 +711,8 @@
     "verdict": "CLEAN"
   },
   "mohan-bee/curve": {
-    "checked_at": "2026-11-22T01:20:52Z",
-    "checked_date": "2026-11-22",
+    "checked_at": "2026-12-17T19:52:26Z",
+    "checked_date": "2026-12-17",
     "checked_files": [
       "README.md",
       "issue #10",
