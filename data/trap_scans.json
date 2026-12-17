@@ -376,8 +376,8 @@
     "verdict": "TRAP"
   },
   "WillSmithTE/qdrant-qdrant": {
-    "checked_at": "2026-12-09T20:40:31Z",
-    "checked_date": "2026-12-09",
+    "checked_at": "2026-12-17T05:21:00Z",
+    "checked_date": "2026-12-17",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -385,8 +385,7 @@
       "issue #392",
       "issue #391",
       "issue #390",
-      "issue #389",
-      "issue #388"
+      "issue #389"
     ],
     "rules": [],
     "score": 0,
