@@ -71,6 +71,7 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| madin-ll | 1 | 0 | 0 | 0 | 0 |
 | javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
@@ -89,5 +90,4 @@
 | caley-io | 1 | 0 | 0 | 0 | 0 |
 | lablab-ai | 1 | 0 | 0 | 1 | 1 |
 | BAWES-Universe | 1 | 0 | 0 | 2 | 2 |
-| madin-ll | 1 | 0 | 0 | 0 | 0 |
 | unknown | 0 | 0 | 0 | 266 | 266 |

@@ -10,9 +10,9 @@
 
 | Score | Listing | Purse | Source | Contest | Scars | Repo pushed |
 |---|---|---|---|---|---|---|
-| 42 | [Disconnect button draws view / UX issues with connected modal](https://github.com/getAlby/bitcoin-connect/issues/131) | negotiable 🤝 | getAlby bounty program | clean | — | 2026-10-20 |
-| 42 | [Minor borders/transparency update](https://github.com/getAlby/bitcoin-connect/issues/144) | negotiable 🤝 | getAlby bounty program | clean | — | 2026-10-20 |
-| 42 | [Add Blink Wallet connector](https://github.com/getAlby/bitcoin-connect/issues/114) | negotiable 🤝 | getAlby bounty program | clean | — | 2026-10-20 |
+| 52 | [Disconnect button draws view / UX issues with connected modal](https://github.com/getAlby/bitcoin-connect/issues/131) | negotiable 🤝 | getAlby bounty program | clean | — | 2026-12-16 |
+| 52 | [Minor borders/transparency update](https://github.com/getAlby/bitcoin-connect/issues/144) | negotiable 🤝 | getAlby bounty program | clean | — | 2026-12-16 |
+| 52 | [Add Blink Wallet connector](https://github.com/getAlby/bitcoin-connect/issues/114) | negotiable 🤝 | getAlby bounty program | clean | — | 2026-12-16 |
 
 ## How you actually get paid (per source)
 
