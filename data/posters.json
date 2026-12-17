@@ -31,7 +31,7 @@
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -160,7 +160,7 @@
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -289,7 +289,7 @@
       "dead_attempts": 4,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -418,7 +418,7 @@
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "TRAP",
         "score": 178,
@@ -1321,7 +1321,7 @@
       "dead_attempts": 30,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -2097,7 +2097,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 15,
+      "maintainer_last_reply_age_days": 16,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -2167,7 +2167,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 18,
+      "maintainer_last_reply_age_days": 19,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -2237,7 +2237,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 47,
+      "maintainer_last_reply_age_days": 48,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -2310,104 +2310,104 @@
           "user": "thecosmicskye",
           "title": "Add translate action to note menu",
           "state": "open",
-          "age_days": 176
+          "age_days": 177
         },
         {
           "number": 208,
           "user": "sato820",
           "title": "Add inline note translation",
           "state": "open",
-          "age_days": 168
+          "age_days": 169
         },
         {
           "number": 212,
           "user": "cornerblue",
           "title": "feat: inline note translation with LibreTranslate (closes #206)",
           "state": "open",
-          "age_days": 148
+          "age_days": 149
         },
         {
           "number": 214,
           "user": "indrad3v4",
           "title": "feat: translate notes to user's preferred language (#206)",
           "state": "open",
-          "age_days": 132
+          "age_days": 133
         },
         {
           "number": 221,
           "user": "UniSyncInc2212",
           "title": "feat: translate notes to the user's preferred language (#206)",
           "state": "open",
-          "age_days": 94
+          "age_days": 95
         },
         {
           "number": 222,
           "user": "felladaniel36-hash",
           "title": "#206 Feature: Translate notes to user's preferred language FIXED",
           "state": "open",
-          "age_days": 92
+          "age_days": 93
         },
         {
           "number": 223,
           "user": "albertotranquilli-cmyk",
           "title": "Translate notes to user's preferred language",
           "state": "open",
-          "age_days": 84
+          "age_days": 85
         },
         {
           "number": 224,
           "user": "ehfcnate",
           "title": "feat: translate notes to user's preferred language (#206)",
           "state": "open",
-          "age_days": 79
+          "age_days": 80
         },
         {
           "number": 227,
           "user": "barabiasz",
           "title": "feat: add inline note translation using Apple Translation framework (#206)",
           "state": "open",
-          "age_days": 32
+          "age_days": 33
         },
         {
           "number": 228,
           "user": "alkeke45-cpu",
           "title": "Translate notes to user's preferred language",
           "state": "open",
-          "age_days": 30
+          "age_days": 31
         },
         {
           "number": 229,
           "user": "johnson251718-Agent",
           "title": "feat: Add translate notes feature",
           "state": "open",
-          "age_days": 21
+          "age_days": 22
         },
         {
           "number": 230,
           "user": "tegar07257",
           "title": "Add opt-in note translation (LibreTranslate) \u2014 closes #206",
           "state": "open",
-          "age_days": 19
+          "age_days": 20
         },
         {
           "number": 231,
           "user": "chenxingyu-muse",
           "title": "feat: inline note translation with user-configured LibreTranslate provider (#206",
           "state": "open",
-          "age_days": 9
+          "age_days": 10
         },
         {
           "number": 232,
           "user": "BerryCreativ",
           "title": "Add Translate Note menu action using Apple's on-device Translation",
           "state": "open",
-          "age_days": 9
+          "age_days": 10
         }
       ],
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
+      "maintainer_last_reply_age_days": 3,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -2474,111 +2474,111 @@
           "user": "thecosmicskye",
           "title": "Add Translate Note menu action",
           "state": "open",
-          "age_days": 176
+          "age_days": 177
         },
         {
           "number": 1091,
           "user": "silentpatch-agent",
           "title": "Add native note translation with browser fallback",
           "state": "open",
-          "age_days": 156
+          "age_days": 157
         },
         {
           "number": 1094,
           "user": "ewbd09-svg",
           "title": "Add inline on-device note translation",
           "state": "open",
-          "age_days": 151
+          "age_days": 152
         },
         {
           "number": 1095,
           "user": "cornerblue",
           "title": "feat: hybrid on-device + LibreTranslate note translation (closes #1055)",
           "state": "open",
-          "age_days": 148
+          "age_days": 149
         },
         {
           "number": 1102,
           "user": "indrad3v4",
           "title": "feat: translate notes to user's preferred language (#1055)",
           "state": "open",
-          "age_days": 132
+          "age_days": 133
         },
         {
           "number": 1104,
           "user": "ParsaHajiAshrafi",
           "title": "Add note translation action",
           "state": "open",
-          "age_days": 113
+          "age_days": 114
         },
         {
           "number": 1111,
           "user": "UniSyncInc2212",
           "title": "feat: translate notes to user preferred language (#1055)",
           "state": "open",
-          "age_days": 94
+          "age_days": 95
         },
         {
           "number": 1112,
           "user": "albertotranquilli-cmyk",
           "title": "Translate notes to user's preferred language",
           "state": "open",
-          "age_days": 84
+          "age_days": 85
         },
         {
           "number": 1113,
           "user": "ehfcnate",
           "title": "feat: translate notes to user's preferred language (#1055)",
           "state": "open",
-          "age_days": 79
+          "age_days": 80
         },
         {
           "number": 1118,
           "user": "alkeke45-cpu",
           "title": "Translate notes to user's preferred language",
           "state": "open",
-          "age_days": 30
+          "age_days": 31
         },
         {
           "number": 1120,
           "user": "johnson251718-Agent",
           "title": "feat: Add translate notes feature",
           "state": "open",
-          "age_days": 21
+          "age_days": 22
         },
         {
           "number": 1068,
           "user": "sato820",
           "title": "feat: add inline note translation",
           "state": "open",
-          "age_days": 169
+          "age_days": 170
         },
         {
           "number": 1122,
           "user": "tegar07257",
           "title": "Add opt-in note translation (LibreTranslate) \u2014 closes #1055",
           "state": "open",
-          "age_days": 19
+          "age_days": 20
         },
         {
           "number": 1127,
           "user": "chenxingyu-muse",
           "title": "Add inline note translation with user-configured LibreTranslate provider",
           "state": "open",
-          "age_days": 10
+          "age_days": 11
         },
         {
           "number": 1128,
           "user": "BerryCreativ",
           "title": "Add Translate Note to the note menu (system translation app)",
           "state": "open",
-          "age_days": 9
+          "age_days": 10
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 37,
+      "maintainer_last_reply_age_days": 38,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -2648,167 +2648,167 @@
           "user": "thecosmicskye",
           "title": "Add translate action to note context menu",
           "state": "open",
-          "age_days": 176
+          "age_days": 177
         },
         {
           "number": 204,
           "user": "sato820",
           "title": "feat: add configurable inline note translation",
           "state": "open",
-          "age_days": 169
+          "age_days": 170
         },
         {
           "number": 205,
           "user": "Anthonyushie",
           "title": "Add note translation support",
           "state": "open",
-          "age_days": 169
+          "age_days": 170
         },
         {
           "number": 206,
           "user": "funnywar605",
           "title": "feat: inline note translation with LibreTranslate support",
           "state": "open",
-          "age_days": 163
+          "age_days": 164
         },
         {
           "number": 207,
           "user": "larkinworksagent-dev",
           "title": "Add configurable note translation (settings-driven providers, sanitized content,",
           "state": "open",
-          "age_days": 151
+          "age_days": 152
         },
         {
           "number": 208,
           "user": "cornerblue",
           "title": "feat: configurable inline note translation (closes #133)",
           "state": "open",
-          "age_days": 148
+          "age_days": 149
         },
         {
           "number": 209,
           "user": "iamtherustyone",
           "title": "feat: add configurable note translation",
           "state": "open",
-          "age_days": 148
+          "age_days": 149
         },
         {
           "number": 212,
           "user": "indrad3v4",
           "title": "feat: translate posts to user's preferred language (#133)",
           "state": "open",
-          "age_days": 132
+          "age_days": 133
         },
         {
           "number": 213,
           "user": "paducklightning",
           "title": "Add on-demand translation for posts",
           "state": "open",
-          "age_days": 125
+          "age_days": 126
         },
         {
           "number": 218,
           "user": "ParsaHajiAshrafi",
           "title": "Add note translation action",
           "state": "open",
-          "age_days": 113
+          "age_days": 114
         },
         {
           "number": 221,
           "user": "nonoplzno",
           "title": "Translate posts to the user language",
           "state": "open",
-          "age_days": 110
+          "age_days": 111
         },
         {
           "number": 223,
           "user": "gar-uda",
           "title": "feat: add translate button to notes using LibreTranslate",
           "state": "open",
-          "age_days": 108
+          "age_days": 109
         },
         {
           "number": 226,
           "user": "UniSyncInc2212",
           "title": "feat: fail-closed inline note translation (#133)",
           "state": "open",
-          "age_days": 94
+          "age_days": 95
         },
         {
           "number": 228,
           "user": "Malek-121s",
           "title": "feat: integrate community note translation engine hooks",
           "state": "open",
-          "age_days": 85
+          "age_days": 86
         },
         {
           "number": 229,
           "user": "albertotranquilli-cmyk",
           "title": "Translate post to user language",
           "state": "open",
-          "age_days": 84
+          "age_days": 85
         },
         {
           "number": 231,
           "user": "jounaid-dev",
           "title": "Translate post to user language",
           "state": "open",
-          "age_days": 81
+          "age_days": 82
         },
         {
           "number": 232,
           "user": "ehfcnate",
           "title": "feat: translate notes to user preferred language (#133)",
           "state": "open",
-          "age_days": 79
+          "age_days": 80
         },
         {
           "number": 237,
           "user": "Blackebart",
           "title": "feat: on-device inline note translation (#133)",
           "state": "open",
-          "age_days": 48
+          "age_days": 49
         },
         {
           "number": 238,
           "user": "BigJohn-dev",
           "title": "Add inline note translation",
           "state": "open",
-          "age_days": 36
+          "age_days": 37
         },
         {
           "number": 239,
           "user": "lkmn388-ai",
           "title": "Add inline note translation (#133)",
           "state": "open",
-          "age_days": 35
+          "age_days": 36
         },
         {
           "number": 240,
           "user": "tegar07257",
           "title": "feat: inline note translation via configurable LibreTranslate endpoint (closes #",
           "state": "open",
-          "age_days": 31
+          "age_days": 32
         },
         {
           "number": 241,
           "user": "alkeke45-cpu",
           "title": "Translate post to user language (inline note translation)",
           "state": "open",
-          "age_days": 30
+          "age_days": 31
         },
         {
           "number": 242,
           "user": "iIshigaami",
           "title": "feat: translate post to user language (closes #133)",
           "state": "open",
-          "age_days": 26
+          "age_days": 27
         }
       ],
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
+      "maintainer_last_reply_age_days": 1,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -3107,13 +3107,13 @@
           "user": "JHON12091986",
           "title": "fix: URL-encode prompt_name in get_prompt_template to handle slashes",
           "state": "open",
-          "age_days": 50
+          "age_days": 51
         }
       ],
       "dead_attempts": 10,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 197,
+      "maintainer_last_reply_age_days": 198,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -3145,8 +3145,8 @@
       "bar_fail_reasons": [
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
         "10 prior attempts died unmerged (battle scars, D7)",
-        "last reply 197d ago (> 60d)",
-        "1 open PR but 50d old (> 30d)"
+        "last reply 198d ago (> 60d)",
+        "1 open PR but 51d old (> 30d)"
       ]
     },
     {
@@ -3551,13 +3551,13 @@
           "user": "Chewy-b0t",
           "title": "Mention: autocomplete Nostr people lists",
           "state": "open",
-          "age_days": 264
+          "age_days": 265
         }
       ],
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 110,
+      "maintainer_last_reply_age_days": 111,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -3590,8 +3590,8 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "last reply 110d ago (> 60d)",
-        "1 open PR but 264d old (> 30d)"
+        "last reply 111d ago (> 60d)",
+        "1 open PR but 265d old (> 30d)"
       ]
     },
     {
@@ -3674,13 +3674,13 @@
           "user": "jaronhelianthes",
           "title": "feat: add per-relay toggle to hide posts from followed users",
           "state": "open",
-          "age_days": 352
+          "age_days": 353
         }
       ],
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 30,
+      "maintainer_last_reply_age_days": 31,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -3714,7 +3714,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "1 open PR but 352d old (> 30d)"
+        "1 open PR but 353d old (> 30d)"
       ]
     },
     {
@@ -4209,7 +4209,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 110,
+      "maintainer_last_reply_age_days": 111,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -4243,7 +4243,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "last reply 110d ago (> 60d)"
+        "last reply 111d ago (> 60d)"
       ]
     },
     {
@@ -4280,13 +4280,13 @@
           "user": "Wutche",
           "title": "Threadmobile",
           "state": "open",
-          "age_days": 599
+          "age_days": 600
         }
       ],
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 592,
+      "maintainer_last_reply_age_days": 593,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -4319,8 +4319,8 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "last reply 592d ago (> 60d)",
-        "1 open PR but 599d old (> 30d)"
+        "last reply 593d ago (> 60d)",
+        "1 open PR but 600d old (> 30d)"
       ]
     },
     {
@@ -5243,7 +5243,7 @@
       "dead_attempts": 0,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 771,
+      "maintainer_last_reply_age_days": 772,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -5280,7 +5280,7 @@
       ],
       "bar_fail_reasons": [
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "last reply 771d ago (> 60d)"
+        "last reply 772d ago (> 60d)"
       ]
     },
     {
@@ -5592,13 +5592,13 @@
       "language": "python",
       "repo": "lnbits/lnbits",
       "repo_archived": false,
-      "repo_last_push": "2026-12-16",
+      "repo_last_push": "2026-12-17",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 37,
+      "maintainer_last_reply_age_days": 38,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -5625,7 +5625,7 @@
         "purse 20000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -6171,7 +6171,7 @@
       "dead_attempts": 0,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
+      "maintainer_last_reply_age_days": 1,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6236,7 +6236,7 @@
       "dead_attempts": 0,
       "merged_attempts": 2,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 22,
+      "maintainer_last_reply_age_days": 23,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6303,13 +6303,13 @@
           "user": "Pyiner",
           "title": "fix: don't show 'connected to' on connection error",
           "state": "open",
-          "age_days": 263
+          "age_days": 264
         }
       ],
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 41,
+      "maintainer_last_reply_age_days": 42,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6339,7 +6339,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "1 open PR but 263d old (> 30d)"
+        "1 open PR but 264d old (> 30d)"
       ]
     },
     {
@@ -6373,7 +6373,7 @@
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1339,
+      "maintainer_last_reply_age_days": 1340,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6404,7 +6404,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 1339d ago (> 60d)"
+        "last reply 1340d ago (> 60d)"
       ]
     },
     {
@@ -6438,7 +6438,7 @@
       "dead_attempts": 0,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1349,
+      "maintainer_last_reply_age_days": 1350,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6470,7 +6470,7 @@
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "last reply 1349d ago (> 60d)"
+        "last reply 1350d ago (> 60d)"
       ]
     },
     {
@@ -6568,7 +6568,7 @@
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 122,
+      "maintainer_last_reply_age_days": 123,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6598,7 +6598,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 122d ago (> 60d)"
+        "last reply 123d ago (> 60d)"
       ]
     },
     {
@@ -6634,13 +6634,13 @@
           "user": "volfiros",
           "title": "feat: add screen reader labels for better accessibility",
           "state": "open",
-          "age_days": 1089
+          "age_days": 1090
         }
       ],
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1092,
+      "maintainer_last_reply_age_days": 1093,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6670,8 +6670,8 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 1092d ago (> 60d)",
-        "1 open PR but 1089d old (> 30d)"
+        "last reply 1093d ago (> 60d)",
+        "1 open PR but 1090d old (> 30d)"
       ]
     },
     {
@@ -6705,7 +6705,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 453,
+      "maintainer_last_reply_age_days": 454,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6737,7 +6737,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 453d ago (> 60d)"
+        "last reply 454d ago (> 60d)"
       ]
     },
     {
@@ -6771,7 +6771,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 66,
+      "maintainer_last_reply_age_days": 67,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6802,7 +6802,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 66d ago (> 60d)"
+        "last reply 67d ago (> 60d)"
       ]
     },
     {
@@ -6836,7 +6836,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 122,
+      "maintainer_last_reply_age_days": 123,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6866,7 +6866,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 122d ago (> 60d)"
+        "last reply 123d ago (> 60d)"
       ]
     },
     {
@@ -6900,7 +6900,7 @@
       "dead_attempts": 0,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 122,
+      "maintainer_last_reply_age_days": 123,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -6932,7 +6932,7 @@
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "last reply 122d ago (> 60d)"
+        "last reply 123d ago (> 60d)"
       ]
     },
     {
@@ -6968,13 +6968,13 @@
           "user": "nyxlabs29-cyber",
           "title": "feat: use NIP-47 payment notifications instead of polling when supported",
           "state": "open",
-          "age_days": 47
+          "age_days": 48
         }
       ],
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 47,
+      "maintainer_last_reply_age_days": 48,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7006,7 +7006,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "1 open PR but 47d old (> 30d)"
+        "1 open PR but 48d old (> 30d)"
       ]
     },
     {
@@ -7104,7 +7104,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 939,
+      "maintainer_last_reply_age_days": 940,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7135,7 +7135,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 939d ago (> 60d)"
+        "last reply 940d ago (> 60d)"
       ]
     },
     {
@@ -7171,13 +7171,13 @@
           "user": "nyxlabs29-cyber",
           "title": "feat: add a connection page for Lightning Node Connect",
           "state": "open",
-          "age_days": 47
+          "age_days": 48
         }
       ],
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 47,
+      "maintainer_last_reply_age_days": 48,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7207,7 +7207,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "1 open PR but 47d old (> 30d)"
+        "1 open PR but 48d old (> 30d)"
       ]
     },
     {
@@ -7243,13 +7243,13 @@
           "user": "nyxlabs29-cyber",
           "title": "feat: implement makeInvoice, lookupInvoice and signMessage for LNC connector",
           "state": "open",
-          "age_days": 47
+          "age_days": 48
         }
       ],
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 47,
+      "maintainer_last_reply_age_days": 48,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7279,7 +7279,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "1 open PR but 47d old (> 30d)"
+        "1 open PR but 48d old (> 30d)"
       ]
     },
     {
@@ -7315,13 +7315,13 @@
           "user": "yangToT",
           "title": "fix: move hard-coded SVG classes to icon callers",
           "state": "open",
-          "age_days": 96
+          "age_days": 97
         }
       ],
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 96,
+      "maintainer_last_reply_age_days": 97,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7350,8 +7350,8 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 96d ago (> 60d)",
-        "1 open PR but 96d old (> 30d)"
+        "last reply 97d ago (> 60d)",
+        "1 open PR but 97d old (> 30d)"
       ]
     },
     {
@@ -7385,7 +7385,7 @@
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 276,
+      "maintainer_last_reply_age_days": 277,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7417,7 +7417,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 276d ago (> 60d)"
+        "last reply 277d ago (> 60d)"
       ]
     },
     {
@@ -7520,7 +7520,7 @@
           "user": "krrish-sehgal",
           "title": "add: end-date in recurring payments",
           "state": "open",
-          "age_days": 443
+          "age_days": 444
         }
       ],
       "dead_attempts": 0,
@@ -7559,7 +7559,7 @@
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
         "no responder signal on the thread",
-        "1 open PR but 443d old (> 30d)"
+        "1 open PR but 444d old (> 30d)"
       ]
     },
     {
@@ -7593,7 +7593,7 @@
       "dead_attempts": 0,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 704,
+      "maintainer_last_reply_age_days": 705,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7624,7 +7624,7 @@
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "last reply 704d ago (> 60d)"
+        "last reply 705d ago (> 60d)"
       ]
     },
     {
@@ -7786,7 +7786,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1154,
+      "maintainer_last_reply_age_days": 1155,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7816,7 +7816,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 1154d ago (> 60d)"
+        "last reply 1155d ago (> 60d)"
       ]
     },
     {
@@ -7914,7 +7914,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1167,
+      "maintainer_last_reply_age_days": 1168,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -7947,651 +7947,7 @@
       ],
       "bar_fail_reasons": [
         "negotiated lane with no maintainer engagement (D7)",
-        "last reply 1167d ago (> 60d)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-f16d67207ab6f9de",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
-      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "madin-ll",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "madin-ll/bounty-pipeline-e2e-verify",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 25,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "madin-ll",
-          "title": "Support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 4,
-          "user": "ufo1898",
-          "title": "fix: parse the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 5,
-          "user": "boduanding",
-          "title": "fix: support the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 21
-        },
-        {
-          "number": 7,
-          "user": "wanjongyang-oss",
-          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 21
-        },
-        {
-          "number": 8,
-          "user": "noodluismx",
-          "title": "feat: fix parse_duration to handle days correctly (#1)",
-          "state": "open",
-          "age_days": 21
-        },
-        {
-          "number": 9,
-          "user": "agentcolosseum",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 20
-        },
-        {
-          "number": 10,
-          "user": "braintrust-agent",
-          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
-          "state": "open",
-          "age_days": 20
-        },
-        {
-          "number": 11,
-          "user": "AidenChan2025",
-          "title": "fix: support days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 19
-        },
-        {
-          "number": 12,
-          "user": "L1h7uu",
-          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
-          "state": "open",
-          "age_days": 18
-        },
-        {
-          "number": 13,
-          "user": "zzy35150310",
-          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
-          "state": "open",
-          "age_days": 17
-        },
-        {
-          "number": 14,
-          "user": "ChewyKyoko",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 17
-        },
-        {
-          "number": 15,
-          "user": "rhys-mor",
-          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
-          "state": "open",
-          "age_days": 17
-        },
-        {
-          "number": 17,
-          "user": "Thalassa09",
-          "title": "fix(duration): add missing days (d) unit (closes #1)",
-          "state": "open",
-          "age_days": 15
-        },
-        {
-          "number": 18,
-          "user": "duongtuan6598",
-          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 15
-        },
-        {
-          "number": 19,
-          "user": "Hood2012",
-          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
-          "state": "open",
-          "age_days": 15
-        },
-        {
-          "number": 24,
-          "user": "ggwuat-afk",
-          "title": "Fix parse_duration to support the days (d) unit",
-          "state": "open",
-          "age_days": 12
-        },
-        {
-          "number": 25,
-          "user": "mnn590086-prog",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 12
-        },
-        {
-          "number": 26,
-          "user": "methakon",
-          "title": "fix: add missing days (d) unit to duration parser",
-          "state": "open",
-          "age_days": 11
-        },
-        {
-          "number": 27,
-          "user": "ky8402-rgb",
-          "title": "fix: add support for 'd' (days) unit in parse_duration",
-          "state": "open",
-          "age_days": 10
-        },
-        {
-          "number": 29,
-          "user": "kevenwendel98-prog",
-          "title": "Count day units in parse_duration",
-          "state": "open",
-          "age_days": 8
-        },
-        {
-          "number": 30,
-          "user": "alisayfeddine",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 7
-        },
-        {
-          "number": 32,
-          "user": "tsugoldy-lang",
-          "title": "fix: support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 33,
-          "user": "YASH69uahsg",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 5
-        },
-        {
-          "number": 34,
-          "user": "aoodiakdiro0001-ops",
-          "title": "fix: support the day (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 0
-        },
-        {
-          "number": 35,
-          "user": "SonmezKaysar",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 0
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "madin-ll/bounty-pipeline-e2e-verify",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-10T09:38:54Z",
-        "checked_files": []
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 23d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "contested by 25 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-a5386903d7d2bdaf",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "javelin-anticheat/py-workedtask#4",
-      "title": "[Feature] Add Integrity Verification (Hash of Executable/Script)",
-      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/4",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "javelin-anticheat",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "c++",
-      "repo": "javelin-anticheat/py-workedtask",
-      "repo_archived": false,
-      "repo_last_push": "2025-08-18",
-      "contested_prs": 36,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "giteku",
-          "title": "[Infra] Set Up CI for Anti-Cheat module (Windows build, Python tests)",
-          "state": "open",
-          "age_days": 485
-        },
-        {
-          "number": 6,
-          "user": "Brijeshthummar02",
-          "title": " [Feature] Add Integrity Verification (Hash of Executable/Script)",
-          "state": "open",
-          "age_days": 483
-        },
-        {
-          "number": 7,
-          "user": "Pitrat-wav",
-          "title": "feat: implement SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 296
-        },
-        {
-          "number": 11,
-          "user": "writsop",
-          "title": "feat: SHA-256 self-integrity verification (Python + C++)",
-          "state": "open",
-          "age_days": 290
-        },
-        {
-          "number": 12,
-          "user": "yuliuyi717-ux",
-          "title": "feat: add SHA-256 integrity verification for C++ and Python paths",
-          "state": "open",
-          "age_days": 288
-        },
-        {
-          "number": 14,
-          "user": "promisingcoder",
-          "title": "feat: add SHA-256 integrity verification for C++ and Python (#4)",
-          "state": "open",
-          "age_days": 276
-        },
-        {
-          "number": 18,
-          "user": "SyedHannanMehdi",
-          "title": "fix: [Feature] Add Integrity Verification (Hash of Executable/Scr",
-          "state": "open",
-          "age_days": 262
-        },
-        {
-          "number": 20,
-          "user": "reguorier",
-          "title": "feat: add SHA-256 integrity verification for Python anti-cheat path",
-          "state": "open",
-          "age_days": 249
-        },
-        {
-          "number": 21,
-          "user": "Nigo-ly",
-          "title": "feat: add Python integrity verification with SHA-256",
-          "state": "open",
-          "age_days": 239
-        },
-        {
-          "number": 22,
-          "user": "sigelabriana-sketch",
-          "title": "feat: add Python integrity verification with SHA-256",
-          "state": "open",
-          "age_days": 239
-        },
-        {
-          "number": 23,
-          "user": "artylobos",
-          "title": "feat: add Python implementation with SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 25,
-          "user": "nguyenquockhang1610",
-          "title": "feat: add Python integrity verification (SHA-256)",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 24,
-          "user": "rafael81",
-          "title": "Add baseline anti-cheat guards",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 28,
-          "user": "0xdungki",
-          "title": "Add optional integrity verification",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 29,
-          "user": "sureshchouksey8",
-          "title": "Add Python SHA-256 integrity guard",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 32,
-          "user": "MINBBBIGcode",
-          "title": "feat: add optional integrity verification guards",
-          "state": "open",
-          "age_days": 210
-        },
-        {
-          "number": 33,
-          "user": "NguyenTienDat-GTR",
-          "title": "Add optional integrity verification",
-          "state": "open",
-          "age_days": 210
-        },
-        {
-          "number": 34,
-          "user": "darkredace-codex-0521",
-          "title": "Add optional integrity verification guards",
-          "state": "open",
-          "age_days": 209
-        },
-        {
-          "number": 35,
-          "user": "VexCode24",
-          "title": "Add optional C++ and Python integrity verification",
-          "state": "open",
-          "age_days": 205
-        },
-        {
-          "number": 36,
-          "user": "NightVibes33",
-          "title": "feat: add integrity verification guards",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 37,
-          "user": "misakaAron",
-          "title": "feat: add SHA-256 integrity verification for C++ and Python (fixes #4)",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 38,
-          "user": "romelespana07-create",
-          "title": "Add optional C++ and Python integrity verification",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 39,
-          "user": "attaboy11",
-          "title": "Add baseline anti-cheat monitor",
-          "state": "open",
-          "age_days": 200
-        },
-        {
-          "number": 40,
-          "user": "18166714330cl-maker",
-          "title": "Add SHA-256 self-integrity checks",
-          "state": "open",
-          "age_days": 199
-        },
-        {
-          "number": 41,
-          "user": "kitwongpixel",
-          "title": "Add robust integrity verification guards",
-          "state": "open",
-          "age_days": 198
-        },
-        {
-          "number": 42,
-          "user": "fxpolice1-sketch",
-          "title": "Add Python SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 197
-        },
-        {
-          "number": 45,
-          "user": "pvbang",
-          "title": "feat: add SHA-256 self-integrity verification for Python (#4)",
-          "state": "open",
-          "age_days": 183
-        },
-        {
-          "number": 46,
-          "user": "key1989han",
-          "title": "feat: add Python implementation with SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 157
-        },
-        {
-          "number": 47,
-          "user": "key1989han",
-          "title": "docs: add CONTRIBUTING.md (fixes #4)",
-          "state": "open",
-          "age_days": 156
-        },
-        {
-          "number": 48,
-          "user": "cornerblue",
-          "title": "feat: integrity verification (SHA-256 Python + CRC32 C++) (#4)",
-          "state": "open",
-          "age_days": 149
-        },
-        {
-          "number": 49,
-          "user": "brok-best",
-          "title": "feat: integrity verification (SHA-256 / CRC32) for #4",
-          "state": "open",
-          "age_days": 140
-        },
-        {
-          "number": 50,
-          "user": "Solez-ai",
-          "title": "feat: add robust integrity verification for C++ and Python",
-          "state": "open",
-          "age_days": 139
-        },
-        {
-          "number": 51,
-          "user": "IvanFogel",
-          "title": "Add deterministic C++ and Python integrity verification",
-          "state": "open",
-          "age_days": 128
-        },
-        {
-          "number": 52,
-          "user": "wanieldd",
-          "title": "docs: address issue #4 (fixes #4)",
-          "state": "open",
-          "age_days": 111
-        },
-        {
-          "number": 54,
-          "user": "jialfaro",
-          "title": "feat(integrity): add executable and script integrity verification",
-          "state": "open",
-          "age_days": 102
-        },
-        {
-          "number": 56,
-          "user": "gilmarGNJ",
-          "title": "Add optional SHA-256 script and full-executable CRC32 integrity guards",
-          "state": "open",
-          "age_days": 100
-        }
-      ],
-      "dead_attempts": 8,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 16,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "javelin-anticheat/py-workedtask",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:54Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "8 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 486d ago (> 90d)",
-        "contested by 36 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-8c3a21e18b31eb19",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "getdozer/dozer#1690",
-      "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
-      "url": "https://github.com/getdozer/dozer/issues/1690",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "getdozer",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "getdozer/dozer",
-      "repo_archived": false,
-      "repo_last_push": "2024-06-18",
-      "contested_prs": 4,
-      "contest_detail": [
-        {
-          "number": 2492,
-          "user": "shaowei6",
-          "title": "Add LangChain vector sample",
-          "state": "open",
-          "age_days": 213
-        },
-        {
-          "number": 2508,
-          "user": "wanieldd",
-          "title": "docs: address issue #1690 (fixes #1690)",
-          "state": "open",
-          "age_days": 112
-        },
-        {
-          "number": 2511,
-          "user": "plurzs01",
-          "title": "add langchain vector sample",
-          "state": "open",
-          "age_days": 100
-        },
-        {
-          "number": 2516,
-          "user": "iprasen",
-          "title": "feat: add Dozer + LangChain + Vector RAG banking advisor sample (fixes #1690)",
-          "state": "open",
-          "age_days": 96
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 53,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "getdozer/dozer",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:22Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "SECURITY.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 912d ago (> 90d)",
-        "contested by 4 open PRs (> 1)"
+        "last reply 1168d ago (> 60d)"
       ]
     },
     {
@@ -8627,34 +7983,34 @@
           "user": "Treasure520520",
           "title": "feat(sql): lower IN subqueries into joins",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 2490,
           "user": "Iineman2",
           "title": "feat(sql): lower IN subqueries into joins",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 2494,
           "user": "junn-dev",
           "title": "fix: propagate NULL through IN list evaluation",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 2495,
           "user": "NightVibes33",
           "title": "feat(sql): support IN clauses in streaming SQL",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 3,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -8720,13 +8076,13 @@
           "user": "jefferteleco",
           "title": "feat: Add Jira Service Management Connector",
           "state": "open",
-          "age_days": 301
+          "age_days": 302
         }
       ],
       "dead_attempts": 6,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 272,
+      "maintainer_last_reply_age_days": 273,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -8759,8 +8115,823 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "6 prior attempts died unmerged (battle scars, D7)",
-        "last reply 272d ago (> 60d)",
-        "1 open PR but 301d old (> 30d)"
+        "last reply 273d ago (> 60d)",
+        "1 open PR but 302d old (> 30d)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-d4ab0569644f9ec1",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "PG-AGI/toingg-jarvis#13",
+      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
+      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "PG-AGI",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "PG-AGI/toingg-jarvis",
+      "repo_archived": false,
+      "repo_last_push": "2026-07-02",
+      "contested_prs": 14,
+      "contest_detail": [
+        {
+          "number": 60,
+          "user": "SyntaxHQDEV",
+          "title": "Add cross-platform release packaging",
+          "state": "open",
+          "age_days": 190
+        },
+        {
+          "number": 70,
+          "user": "MoonTree26",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 163
+        },
+        {
+          "number": 72,
+          "user": "JulianaIan2025",
+          "title": "Add verified native installers for Windows, Linux, and macOS",
+          "state": "open",
+          "age_days": 125
+        },
+        {
+          "number": 73,
+          "user": "ESTEBANTRAN",
+          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 117
+        },
+        {
+          "number": 75,
+          "user": "galmousselhassan-arch",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 101
+        },
+        {
+          "number": 84,
+          "user": "Gautham-AI-dev",
+          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
+          "state": "open",
+          "age_days": 81
+        },
+        {
+          "number": 86,
+          "user": "LuckyTurtleLabs",
+          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 64
+        },
+        {
+          "number": 88,
+          "user": "rohitkaswan",
+          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
+          "state": "open",
+          "age_days": 63
+        },
+        {
+          "number": 89,
+          "user": "isaacsamual994-lang",
+          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
+          "state": "open",
+          "age_days": 56
+        },
+        {
+          "number": 92,
+          "user": "khoap1220-hue",
+          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
+          "state": "open",
+          "age_days": 53
+        },
+        {
+          "number": 99,
+          "user": "hornsandhalos619",
+          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
+          "state": "open",
+          "age_days": 52
+        },
+        {
+          "number": 100,
+          "user": "robertlestak",
+          "title": "Add native installers for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 51
+        },
+        {
+          "number": 101,
+          "user": "maxwswann-ops",
+          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 50
+        },
+        {
+          "number": 102,
+          "user": "Kirilka4345",
+          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
+          "state": "open",
+          "age_days": 49
+        }
+      ],
+      "dead_attempts": 18,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "PG-AGI/toingg-jarvis",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:00Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "18 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 168d ago (> 90d)",
+        "contested by 14 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-f16d67207ab6f9de",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
+      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "madin-ll",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "madin-ll/bounty-pipeline-e2e-verify",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-24",
+      "contested_prs": 25,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "madin-ll",
+          "title": "Support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 23
+        },
+        {
+          "number": 4,
+          "user": "ufo1898",
+          "title": "fix: parse the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 23
+        },
+        {
+          "number": 5,
+          "user": "boduanding",
+          "title": "fix: support the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 7,
+          "user": "wanjongyang-oss",
+          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 8,
+          "user": "noodluismx",
+          "title": "feat: fix parse_duration to handle days correctly (#1)",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 9,
+          "user": "agentcolosseum",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 21
+        },
+        {
+          "number": 10,
+          "user": "braintrust-agent",
+          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
+          "state": "open",
+          "age_days": 21
+        },
+        {
+          "number": 11,
+          "user": "AidenChan2025",
+          "title": "fix: support days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 20
+        },
+        {
+          "number": 12,
+          "user": "L1h7uu",
+          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
+          "state": "open",
+          "age_days": 19
+        },
+        {
+          "number": 13,
+          "user": "zzy35150310",
+          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 14,
+          "user": "ChewyKyoko",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 15,
+          "user": "rhys-mor",
+          "title": "fix: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit (#1)",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 17,
+          "user": "Thalassa09",
+          "title": "fix(duration): add missing days (d) unit (closes #1)",
+          "state": "open",
+          "age_days": 16
+        },
+        {
+          "number": 18,
+          "user": "duongtuan6598",
+          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 16
+        },
+        {
+          "number": 19,
+          "user": "Hood2012",
+          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
+          "state": "open",
+          "age_days": 16
+        },
+        {
+          "number": 24,
+          "user": "ggwuat-afk",
+          "title": "Fix parse_duration to support the days (d) unit",
+          "state": "open",
+          "age_days": 13
+        },
+        {
+          "number": 25,
+          "user": "mnn590086-prog",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 13
+        },
+        {
+          "number": 26,
+          "user": "methakon",
+          "title": "fix: add missing days (d) unit to duration parser",
+          "state": "open",
+          "age_days": 12
+        },
+        {
+          "number": 27,
+          "user": "ky8402-rgb",
+          "title": "fix: add support for 'd' (days) unit in parse_duration",
+          "state": "open",
+          "age_days": 11
+        },
+        {
+          "number": 29,
+          "user": "kevenwendel98-prog",
+          "title": "Count day units in parse_duration",
+          "state": "open",
+          "age_days": 9
+        },
+        {
+          "number": 30,
+          "user": "alisayfeddine",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 32,
+          "user": "tsugoldy-lang",
+          "title": "fix: support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 6
+        },
+        {
+          "number": 33,
+          "user": "YASH69uahsg",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 6
+        },
+        {
+          "number": 34,
+          "user": "aoodiakdiro0001-ops",
+          "title": "fix: support the day (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 1
+        },
+        {
+          "number": 35,
+          "user": "SonmezKaysar",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 1
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 1,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "madin-ll/bounty-pipeline-e2e-verify",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-10T09:38:54Z",
+        "checked_files": []
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 23d ago",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "contested by 25 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-a5386903d7d2bdaf",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "javelin-anticheat/py-workedtask#4",
+      "title": "[Feature] Add Integrity Verification (Hash of Executable/Script)",
+      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/4",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "javelin-anticheat",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "c++",
+      "repo": "javelin-anticheat/py-workedtask",
+      "repo_archived": false,
+      "repo_last_push": "2025-08-18",
+      "contested_prs": 36,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "giteku",
+          "title": "[Infra] Set Up CI for Anti-Cheat module (Windows build, Python tests)",
+          "state": "open",
+          "age_days": 486
+        },
+        {
+          "number": 6,
+          "user": "Brijeshthummar02",
+          "title": " [Feature] Add Integrity Verification (Hash of Executable/Script)",
+          "state": "open",
+          "age_days": 484
+        },
+        {
+          "number": 7,
+          "user": "Pitrat-wav",
+          "title": "feat: implement SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 297
+        },
+        {
+          "number": 11,
+          "user": "writsop",
+          "title": "feat: SHA-256 self-integrity verification (Python + C++)",
+          "state": "open",
+          "age_days": 291
+        },
+        {
+          "number": 12,
+          "user": "yuliuyi717-ux",
+          "title": "feat: add SHA-256 integrity verification for C++ and Python paths",
+          "state": "open",
+          "age_days": 289
+        },
+        {
+          "number": 14,
+          "user": "promisingcoder",
+          "title": "feat: add SHA-256 integrity verification for C++ and Python (#4)",
+          "state": "open",
+          "age_days": 277
+        },
+        {
+          "number": 18,
+          "user": "SyedHannanMehdi",
+          "title": "fix: [Feature] Add Integrity Verification (Hash of Executable/Scr",
+          "state": "open",
+          "age_days": 263
+        },
+        {
+          "number": 20,
+          "user": "reguorier",
+          "title": "feat: add SHA-256 integrity verification for Python anti-cheat path",
+          "state": "open",
+          "age_days": 250
+        },
+        {
+          "number": 21,
+          "user": "Nigo-ly",
+          "title": "feat: add Python integrity verification with SHA-256",
+          "state": "open",
+          "age_days": 240
+        },
+        {
+          "number": 22,
+          "user": "sigelabriana-sketch",
+          "title": "feat: add Python integrity verification with SHA-256",
+          "state": "open",
+          "age_days": 240
+        },
+        {
+          "number": 23,
+          "user": "artylobos",
+          "title": "feat: add Python implementation with SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 227
+        },
+        {
+          "number": 25,
+          "user": "nguyenquockhang1610",
+          "title": "feat: add Python integrity verification (SHA-256)",
+          "state": "open",
+          "age_days": 219
+        },
+        {
+          "number": 24,
+          "user": "rafael81",
+          "title": "Add baseline anti-cheat guards",
+          "state": "open",
+          "age_days": 219
+        },
+        {
+          "number": 28,
+          "user": "0xdungki",
+          "title": "Add optional integrity verification",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 29,
+          "user": "sureshchouksey8",
+          "title": "Add Python SHA-256 integrity guard",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 32,
+          "user": "MINBBBIGcode",
+          "title": "feat: add optional integrity verification guards",
+          "state": "open",
+          "age_days": 211
+        },
+        {
+          "number": 33,
+          "user": "NguyenTienDat-GTR",
+          "title": "Add optional integrity verification",
+          "state": "open",
+          "age_days": 211
+        },
+        {
+          "number": 34,
+          "user": "darkredace-codex-0521",
+          "title": "Add optional integrity verification guards",
+          "state": "open",
+          "age_days": 210
+        },
+        {
+          "number": 35,
+          "user": "VexCode24",
+          "title": "Add optional C++ and Python integrity verification",
+          "state": "open",
+          "age_days": 206
+        },
+        {
+          "number": 36,
+          "user": "NightVibes33",
+          "title": "feat: add integrity verification guards",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 37,
+          "user": "misakaAron",
+          "title": "feat: add SHA-256 integrity verification for C++ and Python (fixes #4)",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 38,
+          "user": "romelespana07-create",
+          "title": "Add optional C++ and Python integrity verification",
+          "state": "open",
+          "age_days": 202
+        },
+        {
+          "number": 39,
+          "user": "attaboy11",
+          "title": "Add baseline anti-cheat monitor",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 40,
+          "user": "18166714330cl-maker",
+          "title": "Add SHA-256 self-integrity checks",
+          "state": "open",
+          "age_days": 200
+        },
+        {
+          "number": 41,
+          "user": "kitwongpixel",
+          "title": "Add robust integrity verification guards",
+          "state": "open",
+          "age_days": 199
+        },
+        {
+          "number": 42,
+          "user": "fxpolice1-sketch",
+          "title": "Add Python SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 198
+        },
+        {
+          "number": 45,
+          "user": "pvbang",
+          "title": "feat: add SHA-256 self-integrity verification for Python (#4)",
+          "state": "open",
+          "age_days": 184
+        },
+        {
+          "number": 46,
+          "user": "key1989han",
+          "title": "feat: add Python implementation with SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 158
+        },
+        {
+          "number": 47,
+          "user": "key1989han",
+          "title": "docs: add CONTRIBUTING.md (fixes #4)",
+          "state": "open",
+          "age_days": 157
+        },
+        {
+          "number": 48,
+          "user": "cornerblue",
+          "title": "feat: integrity verification (SHA-256 Python + CRC32 C++) (#4)",
+          "state": "open",
+          "age_days": 150
+        },
+        {
+          "number": 49,
+          "user": "brok-best",
+          "title": "feat: integrity verification (SHA-256 / CRC32) for #4",
+          "state": "open",
+          "age_days": 141
+        },
+        {
+          "number": 50,
+          "user": "Solez-ai",
+          "title": "feat: add robust integrity verification for C++ and Python",
+          "state": "open",
+          "age_days": 140
+        },
+        {
+          "number": 51,
+          "user": "IvanFogel",
+          "title": "Add deterministic C++ and Python integrity verification",
+          "state": "open",
+          "age_days": 129
+        },
+        {
+          "number": 52,
+          "user": "wanieldd",
+          "title": "docs: address issue #4 (fixes #4)",
+          "state": "open",
+          "age_days": 112
+        },
+        {
+          "number": 54,
+          "user": "jialfaro",
+          "title": "feat(integrity): add executable and script integrity verification",
+          "state": "open",
+          "age_days": 103
+        },
+        {
+          "number": 56,
+          "user": "gilmarGNJ",
+          "title": "Add optional SHA-256 script and full-executable CRC32 integrity guards",
+          "state": "open",
+          "age_days": 101
+        }
+      ],
+      "dead_attempts": 8,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 17,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "javelin-anticheat/py-workedtask",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:54Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "8 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 486d ago (> 90d)",
+        "contested by 36 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-8c3a21e18b31eb19",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "getdozer/dozer#1690",
+      "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
+      "url": "https://github.com/getdozer/dozer/issues/1690",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "getdozer",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "getdozer/dozer",
+      "repo_archived": false,
+      "repo_last_push": "2024-06-18",
+      "contested_prs": 4,
+      "contest_detail": [
+        {
+          "number": 2492,
+          "user": "shaowei6",
+          "title": "Add LangChain vector sample",
+          "state": "open",
+          "age_days": 214
+        },
+        {
+          "number": 2508,
+          "user": "wanieldd",
+          "title": "docs: address issue #1690 (fixes #1690)",
+          "state": "open",
+          "age_days": 113
+        },
+        {
+          "number": 2511,
+          "user": "plurzs01",
+          "title": "add langchain vector sample",
+          "state": "open",
+          "age_days": 101
+        },
+        {
+          "number": 2516,
+          "user": "iprasen",
+          "title": "feat: add Dozer + LangChain + Vector RAG banking advisor sample (fixes #1690)",
+          "state": "open",
+          "age_days": 97
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 54,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "getdozer/dozer",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:22Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "SECURITY.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-17",
+      "last_checked": "2026-12-17",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 912d ago (> 90d)",
+        "contested by 4 open PRs (> 1)"
       ]
     },
     {
@@ -8796,55 +8967,55 @@
           "user": "feliciien",
           "title": "feat: Add Vue integration for Abby with feature parity to React",
           "state": "open",
-          "age_days": 930
+          "age_days": 931
         },
         {
           "number": 167,
           "user": "asd55667",
           "title": "feat: add vue integration",
           "state": "open",
-          "age_days": 765
+          "age_days": 766
         },
         {
           "number": 179,
           "user": "godd-ctrl",
           "title": "feat: add Vue integration package",
           "state": "open",
-          "age_days": 226
+          "age_days": 227
         },
         {
           "number": 181,
           "user": "Iineman2",
           "title": "Add Vue integration package",
           "state": "open",
-          "age_days": 219
+          "age_days": 220
         },
         {
           "number": 189,
           "user": "fadhelcarlos",
           "title": "feat: add @tryabby/vue integration (#68)",
           "state": "open",
-          "age_days": 162
+          "age_days": 163
         },
         {
           "number": 190,
           "user": "mini0n-ai",
           "title": "feat(vue): implement @tryabby/vue integration package (#68)",
           "state": "open",
-          "age_days": 102
+          "age_days": 103
         },
         {
           "number": 191,
           "user": "agoratap",
           "title": "feat(vue): add @tryabby/vue integration",
           "state": "open",
-          "age_days": 81
+          "age_days": 82
         }
       ],
       "dead_attempts": 6,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 39,
+      "maintainer_last_reply_age_days": 40,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -8908,90 +9079,90 @@
           "user": "jacksong2049-prog",
           "title": "fix: validate proposal creation input (Closes #1739)",
           "state": "open",
-          "age_days": 199
+          "age_days": 200
         },
         {
           "number": 2750,
           "user": "eddie333016",
           "title": "fix(proposals): validate proposal creation, require estDuration",
           "state": "open",
-          "age_days": 199
+          "age_days": 200
         },
         {
           "number": 3683,
           "user": "ko4lax",
           "title": "fix: require estDuration on proposals",
           "state": "open",
-          "age_days": 197
+          "age_days": 198
         },
         {
           "number": 4853,
           "user": "urielit1313-creator",
           "title": "fix: require estimated duration for proposals",
           "state": "open",
-          "age_days": 194
+          "age_days": 195
         },
         {
           "number": 5698,
           "user": "dallasnetprofu02-design",
           "title": "fix(api): validate proposal payloads",
           "state": "open",
-          "age_days": 191
+          "age_days": 192
         },
         {
           "number": 7799,
           "user": "XananasX7",
           "title": "fix: add Zod validation to proposal creation \u2014 require estimatedDuration",
           "state": "open",
-          "age_days": 182
+          "age_days": 183
         },
         {
           "number": 9157,
           "user": "sureshchouksey8",
           "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
           "state": "open",
-          "age_days": 170
+          "age_days": 171
         },
         {
           "number": 10864,
           "user": "sureshchouksey8",
           "title": "fix: align user ID generation logic with state management store",
           "state": "open",
-          "age_days": 164
+          "age_days": 165
         },
         {
           "number": 12360,
           "user": "armorbreak001",
           "title": "fix(security): prevent admin self-assignment during registration (#1737)",
           "state": "open",
-          "age_days": 102
+          "age_days": 103
         },
         {
           "number": 12363,
           "user": "armorbreak001",
           "title": "fix(validation): add input validation to proposals, messages, notifications (#17",
           "state": "open",
-          "age_days": 102
+          "age_days": 103
         },
         {
           "number": 12699,
           "user": "vandurmedries",
           "title": "Fix #1739: Bug: Proposal creation accepts records missing estimated duration",
           "state": "open",
-          "age_days": 83
+          "age_days": 84
         },
         {
           "number": 14037,
           "user": "interludedsdp-hub",
           "title": "[GLM-5.3] Reject proposals missing or blank estDuration",
           "state": "open",
-          "age_days": 2
+          "age_days": 3
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -9073,111 +9244,111 @@
           "user": "Jorel97",
           "title": "fix: rate limit malformed JSON requests",
           "state": "open",
-          "age_days": 200
+          "age_days": 201
         },
         {
           "number": 2140,
           "user": "erfaninho",
           "title": "Fix rate limiter ordering for malformed JSON",
           "state": "open",
-          "age_days": 200
+          "age_days": 201
         },
         {
           "number": 2612,
           "user": "genesisrevelationinc-debug",
           "title": "[ShanaBoo] Bug: Rate limiter should count malformed JSON before body parsing",
           "state": "open",
-          "age_days": 199
+          "age_days": 200
         },
         {
           "number": 3168,
           "user": "lb1192176991-lab",
           "title": "fix: rate limiter should count malformed JSON before body parsing (fixes #1735)",
           "state": "open",
-          "age_days": 199
+          "age_days": 200
         },
         {
           "number": 3682,
           "user": "ko4lax",
           "title": "fix: count malformed json before parsing",
           "state": "open",
-          "age_days": 197
+          "age_days": 198
         },
         {
           "number": 4560,
           "user": "instalaudi",
           "title": "[JARVIS] Solve issue #1735: Bug: Rate limiter should count malformed JSON before",
           "state": "open",
-          "age_days": 194
+          "age_days": 195
         },
         {
           "number": 7399,
           "user": "XananasX7",
           "title": "fix: rate limiter before body parser; CORS restricted to allowlist; OAuth provid",
           "state": "open",
-          "age_days": 183
+          "age_days": 184
         },
         {
           "number": 7400,
           "user": "XananasX7",
           "title": "fix: comprehensive API hardening \u2014 auth, validation, id injection, CORS, rate li",
           "state": "open",
-          "age_days": 183
+          "age_days": 184
         },
         {
           "number": 7791,
           "user": "XananasX7",
           "title": "fix: restrict CORS to explicit origin allowlist and move rate limiter before bod",
           "state": "open",
-          "age_days": 182
+          "age_days": 183
         },
         {
           "number": 9157,
           "user": "sureshchouksey8",
           "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
           "state": "open",
-          "age_days": 170
+          "age_days": 171
         },
         {
           "number": 9869,
           "user": "sureshchouksey8",
           "title": "Fixes #1735",
           "state": "open",
-          "age_days": 165
+          "age_days": 166
         },
         {
           "number": 10862,
           "user": "sureshchouksey8",
           "title": "fix: resolve rate limiting and admin issues",
           "state": "open",
-          "age_days": 164
+          "age_days": 165
         },
         {
           "number": 12316,
           "user": "Nitish-1303",
           "title": "fix(api): apply rate limiter before JSON body parsing",
           "state": "open",
-          "age_days": 107
+          "age_days": 108
         },
         {
           "number": 12359,
           "user": "armorbreak001",
           "title": "fix(security): move rate limiter before body parser to count malformed requests ",
           "state": "open",
-          "age_days": 102
+          "age_days": 103
         },
         {
           "number": 14036,
           "user": "interludedsdp-hub",
           "title": "[GLM-5.3] Count malformed JSON in rate limiter before body parsing",
           "state": "open",
-          "age_days": 2
+          "age_days": 3
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -9259,132 +9430,132 @@
           "user": "AI26king",
           "title": "Add original security console pixel art",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 92,
           "user": "komyunghan",
           "title": "Add retro terminal hacker pixel art [closes #80]",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 93,
           "user": "jianmosier",
           "title": "Add audit vault pixel art",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 105,
           "user": "Adamchaua",
           "title": "Add original pixel art",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 107,
           "user": "cupcakesandcodes",
           "title": "feat: add original 64x64 banana coder pixel art (closes #80)",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 108,
           "user": "nviettrieu1995",
           "title": "Bounty Submission: Cyberpunk Hacker Pixel Art (#80)",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 111,
           "user": "dzkjdxhbgog",
           "title": "feat: add banana bug sentinel pixel art",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 120,
           "user": "jamilahmadzai",
           "title": "Add audit radio tower pixel art",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 122,
           "user": "Caspia-n",
           "title": "Add pixel art: Moonrise over Mountains (64x64)",
           "state": "open",
-          "age_days": 213
+          "age_days": 214
         },
         {
           "number": 131,
           "user": "LZG3530606141",
           "title": "\ud83c\udfa8 Pixel Art: Happy Farm Landscape (Issue #80)",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 136,
           "user": "nexicturbo",
           "title": "Add release capsule checksum pixel art",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 138,
           "user": "freshtemp-labs",
           "title": "feat: Add retro space scene pixel art (#80)",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 146,
           "user": "WuMingDa-10",
           "title": "Pixel Art: Cute Robot - A friendly robot character",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 149,
           "user": "JeremyZeng77",
           "title": "Add escrow beacon pixel art",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 150,
           "user": "liujun2586",
           "title": "feat: Cyberpunk Owl Pixel Art (128x128)",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 152,
           "user": "yucben",
           "title": "Pixel Art: CyberNeko - Cyberpunk Cat (#80)",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 167,
           "user": "piaopiao78",
           "title": "Add pixel art: Retro freelance coder workspace",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         },
         {
           "number": 168,
           "user": "AkbarDevop",
           "title": "[OpenAI Codex] Add red-team microscope pixel art",
           "state": "open",
-          "age_days": 212
+          "age_days": 213
         }
       ],
       "dead_attempts": 15,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 210,
+      "maintainer_last_reply_age_days": 211,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -9430,7 +9601,7 @@
         "no sats purse (negotiable/unknown)",
         "15 prior attempts died unmerged (battle scars, D7)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "last reply 210d ago (> 60d)",
+        "last reply 211d ago (> 60d)",
         "contested by 18 open PRs (> 1)"
       ]
     },
@@ -9467,111 +9638,111 @@
           "user": "giaphutran12",
           "title": "Add low-hanging-fruit issue automation",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 756,
           "user": "Mickey123123",
           "title": "Add recursive low-hanging-fruit issue scout",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 758,
           "user": "Mickey123123",
           "title": "Fix production JWT secret fallback",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 765,
           "user": "yokuisiti",
           "title": "fix: validate EVM wallet address format in faucet endpoint (bounty #743)",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 771,
           "user": "adliebe",
           "title": "fix: keep registration token subject aligned",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 780,
           "user": "szw9999",
           "title": "fix(api): validate job budget range",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 784,
           "user": "iccccccccccccc",
           "title": "fix: validate refresh tokens before reissuing access",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 788,
           "user": "jtc268",
           "title": "Fix review rating validation",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 791,
           "user": "adliebe",
           "title": "fix: validate message creation payloads",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 794,
           "user": "Lucas-FManager",
           "title": "Validate proposal creation payloads",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 801,
           "user": "Lucas-FManager",
           "title": "Validate notification creation payloads",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 803,
           "user": "Lucas-FManager",
           "title": "Validate user creation payloads",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 804,
           "user": "crowniteto",
           "title": "fix(auth): add role-based access control for admin routes",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 805,
           "user": "crowniteto",
           "title": "fix(jobs): add budgetMax >= budgetMin cross-field validation",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         },
         {
           "number": 806,
           "user": "crowniteto",
           "title": "fix(auth): remove admin from register schema \u2014 prevent privilege escalation",
           "state": "open",
-          "age_days": 203
+          "age_days": 204
         }
       ],
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 203,
+      "maintainer_last_reply_age_days": 204,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -9617,7 +9788,7 @@
         "no sats purse (negotiable/unknown)",
         "5 prior attempts died unmerged (battle scars, D7)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "last reply 203d ago (> 60d)",
+        "last reply 204d ago (> 60d)",
         "contested by 15 open PRs (> 1)"
       ]
     },
@@ -9654,111 +9825,111 @@
           "user": "maoshuorz",
           "title": "feat: add Workday ATS integration",
           "state": "open",
-          "age_days": 284
+          "age_days": 285
         },
         {
           "number": 661,
           "user": "Aduersarius",
           "title": "feat: add Workday ATS integration",
           "state": "open",
-          "age_days": 100
+          "age_days": 101
         },
         {
           "number": 662,
           "user": "iprasen",
           "title": "feat: add Workday ATS integration",
           "state": "open",
-          "age_days": 96
+          "age_days": 97
         },
         {
           "number": 666,
           "user": "projectcarbonfiber",
           "title": "feat: add Workday ATS integration",
           "state": "open",
-          "age_days": 86
+          "age_days": 87
         },
         {
           "number": 668,
           "user": "Ahmed5754",
           "title": "feat: add Workday ATS integration",
           "state": "open",
-          "age_days": 78
+          "age_days": 79
         },
         {
           "number": 674,
           "user": "sonofkratos92",
           "title": "feat(ats): add Workday connection and OAuth credential support",
           "state": "open",
-          "age_days": 50
+          "age_days": 51
         },
         {
           "number": 675,
           "user": "heroking777",
           "title": "feat: add Workday ATS integration",
           "state": "open",
-          "age_days": 50
+          "age_days": 51
         },
         {
           "number": 676,
           "user": "kazuyaroz",
           "title": "feat(ats): add Workday integration [REVER-48]",
           "state": "open",
-          "age_days": 50
+          "age_days": 51
         },
         {
           "number": 687,
           "user": "mau16ro",
           "title": "fix: solution for #372 ([REVER-48] Workday Integration)",
           "state": "open",
-          "age_days": 41
+          "age_days": 42
         },
         {
           "number": 690,
           "user": "khuxaiphi-stack",
           "title": "feat(ats): add Workday unified ATS integration (#372)",
           "state": "open",
-          "age_days": 40
+          "age_days": 41
         },
         {
           "number": 694,
           "user": "ossamartinaaron09-ui",
           "title": "feat(ats): add Workable and Workday adapters (#551, #372)",
           "state": "open",
-          "age_days": 39
+          "age_days": 40
         },
         {
           "number": 703,
           "user": "satoshinakamoto666666",
           "title": "feat(ats): add Workday REST v1 integration, OAuth2 token handler & unified mappe",
           "state": "open",
-          "age_days": 35
+          "age_days": 36
         },
         {
           "number": 706,
           "user": "hussain-alsaibai",
           "title": "feat(ats): wire Workday into the ATS services and OAuth flow",
           "state": "open",
-          "age_days": 32
+          "age_days": 33
         },
         {
           "number": 711,
           "user": "y1149435315",
           "title": "feat(ats): [REVER-48] add Workday ATS integration",
           "state": "open",
-          "age_days": 18
+          "age_days": 19
         },
         {
           "number": 713,
           "user": "apdoi90",
           "title": "feat: Workday Integration",
           "state": "open",
-          "age_days": 18
+          "age_days": 19
         }
       ],
       "dead_attempts": 9,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -9823,118 +9994,118 @@
           "user": "Myc911",
           "title": "feat: add ReplicationPlugin for inbound data synchronization",
           "state": "open",
-          "age_days": 237
+          "age_days": 238
         },
         {
           "number": 149,
           "user": "tunguz",
           "title": "Add CSV import coverage",
           "state": "open",
-          "age_days": 219
+          "age_days": 220
         },
         {
           "number": 150,
           "user": "INDICUMA",
           "title": "Fix schema-aware RLS policy coverage",
           "state": "open",
-          "age_days": 219
+          "age_days": 220
         },
         {
           "number": 151,
           "user": "Mykidzou",
           "title": "test: cover cache bypass and fallback paths",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 152,
           "user": "bigtechtheory",
           "title": "test: add CSV import route coverage",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 153,
           "user": "Iineman2",
           "title": "test: expand operation coverage",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 154,
           "user": "kanjk0olb0y-a11y",
           "title": "test: cover worker entrypoint",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 156,
           "user": "joshpi-1345",
           "title": "test: cover handler request edges",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 157,
           "user": "hieunt170746",
           "title": "test: cover allowlist query checks",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 158,
           "user": "hieunt170746",
           "title": "test: cover CSV import route",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 159,
           "user": "ScryUser",
           "title": "test: cover durable object request and alarm paths",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 160,
           "user": "hieunt170746",
           "title": "test: cover JSON import edge cases",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 161,
           "user": "akamabu",
           "title": "test: add CSV import route coverage",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 162,
           "user": "kingzzoov-ctrl",
           "title": "test: cover plugin registry beforeQuery chaining",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 163,
           "user": "kaziiza",
           "title": "test: cover SQL dump import edge cases",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 164,
           "user": "obmakesomething",
           "title": "test: cover LiteREST primary key and request edge cases",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 1,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 217,
+      "maintainer_last_reply_age_days": 218,
       "trap": {
         "verdict": "CAUTION",
         "score": 15,
@@ -9971,7 +10142,7 @@
         "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
         "trap verdict CAUTION (wall requires CLEAN)",
         "repo last push 178d ago (> 90d)",
-        "last reply 217d ago (> 60d)",
+        "last reply 218d ago (> 60d)",
         "contested by 16 open PRs (> 1)"
       ]
     },
@@ -10008,111 +10179,111 @@
           "user": "ziexess",
           "title": "Add QCon to the conference data tracker",
           "state": "open",
-          "age_days": 1324
+          "age_days": 1325
         },
         {
           "number": 288,
           "user": "vinfinity7",
           "title": "Added QCon to the conference data tracker ",
           "state": "open",
-          "age_days": 1020
+          "age_days": 1021
         },
         {
           "number": 295,
           "user": "vegapunk9527",
           "title": "Add QCon conference data",
           "state": "open",
-          "age_days": 219
+          "age_days": 220
         },
         {
           "number": 299,
           "user": "JYZ-LESLIE",
           "title": "Add CodeMash, QCon, and Scala Days conference entries",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 300,
           "user": "nguyenquockhang1610",
           "title": "data: add QCon to conference tracker",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 319,
           "user": "ayskobtw-lil",
           "title": "Add QCon conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 320,
           "user": "lukaIvanic",
           "title": "Add QCon conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 323,
           "user": "anoxb",
           "title": "Add QCon and Scala Days conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 326,
           "user": "wealthgameplan",
           "title": "Add QCon conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 327,
           "user": "arthurgervais",
           "title": "Add CodeMash, QCon, and Scala Days conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 329,
           "user": "Souvikdeb2612",
           "title": "Add QCon conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 332,
           "user": "AmanKishore",
           "title": "Add CodeMash, QCon, and Scala Days conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 333,
           "user": "artrmkr",
           "title": "Add Scala Days conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 335,
           "user": "artrmkr",
           "title": "Add QCon conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 337,
           "user": "junbuilds96",
           "title": "Add QCon to conference data tracker",
           "state": "open",
-          "age_days": 208
+          "age_days": 209
         }
       ],
       "dead_attempts": 12,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 53,
+      "maintainer_last_reply_age_days": 54,
       "trap": {
         "verdict": "CAUTION",
         "score": 15,
@@ -10185,98 +10356,98 @@
           "user": "vinfinity7",
           "title": "codemash details added",
           "state": "open",
-          "age_days": 1020
+          "age_days": 1021
         },
         {
           "number": 293,
           "user": "akay41024",
           "title": "fix/10 codemash details add to the dataset #10",
           "state": "open",
-          "age_days": 868
+          "age_days": 869
         },
         {
           "number": 294,
           "user": "vegapunk9527",
           "title": "Add CodeMash conference data",
           "state": "open",
-          "age_days": 219
+          "age_days": 220
         },
         {
           "number": 298,
           "user": "SlaVKsVolks",
           "title": "Add CodeMash to conference data",
           "state": "open",
-          "age_days": 219
+          "age_days": 220
         },
         {
           "number": 299,
           "user": "JYZ-LESLIE",
           "title": "Add CodeMash, QCon, and Scala Days conference entries",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 301,
           "user": "nguyenquockhang1610",
           "title": "data: add CodeMash and ScalaDays",
           "state": "open",
-          "age_days": 218
+          "age_days": 219
         },
         {
           "number": 302,
           "user": "haocyan0723-code",
           "title": "Add CodeMash conference data",
           "state": "open",
-          "age_days": 216
+          "age_days": 217
         },
         {
           "number": 318,
           "user": "ayskobtw-lil",
           "title": "Add CodeMash conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 324,
           "user": "lukaIvanic",
           "title": "Add CodeMash conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 327,
           "user": "arthurgervais",
           "title": "Add CodeMash, QCon, and Scala Days conference data",
           "state": "open",
-          "age_days": 210
+          "age_days": 211
         },
         {
           "number": 332,
           "user": "AmanKishore",
           "title": "Add CodeMash, QCon, and Scala Days conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 333,
           "user": "artrmkr",
           "title": "Add Scala Days conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 334,
           "user": "artrmkr",
           "title": "Add CodeMash conference data",
           "state": "open",
-          "age_days": 209
+          "age_days": 210
         },
         {
           "number": 336,
           "user": "junbuilds96",
           "title": "Add CodeMash to conference data tracker",
           "state": "open",
-          "age_days": 208
+          "age_days": 209
         }
       ],
       "dead_attempts": 11,
@@ -10632,177 +10803,6 @@
         "trap verdict CAUTION (wall requires CLEAN)",
         "last reply 202d ago (> 60d)",
         "contested by 9 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-d4ab0569644f9ec1",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "PG-AGI/toingg-jarvis#13",
-      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
-      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "PG-AGI",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "PG-AGI/toingg-jarvis",
-      "repo_archived": false,
-      "repo_last_push": "2026-07-02",
-      "contested_prs": 14,
-      "contest_detail": [
-        {
-          "number": 60,
-          "user": "SyntaxHQDEV",
-          "title": "Add cross-platform release packaging",
-          "state": "open",
-          "age_days": 190
-        },
-        {
-          "number": 70,
-          "user": "MoonTree26",
-          "title": "Add cross-platform packaging workflow",
-          "state": "open",
-          "age_days": 163
-        },
-        {
-          "number": 72,
-          "user": "JulianaIan2025",
-          "title": "Add verified native installers for Windows, Linux, and macOS",
-          "state": "open",
-          "age_days": 125
-        },
-        {
-          "number": 73,
-          "user": "ESTEBANTRAN",
-          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 117
-        },
-        {
-          "number": 75,
-          "user": "galmousselhassan-arch",
-          "title": "Add cross-platform packaging workflow",
-          "state": "open",
-          "age_days": 101
-        },
-        {
-          "number": 84,
-          "user": "Gautham-AI-dev",
-          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
-          "state": "open",
-          "age_days": 81
-        },
-        {
-          "number": 86,
-          "user": "LuckyTurtleLabs",
-          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 64
-        },
-        {
-          "number": 88,
-          "user": "rohitkaswan",
-          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
-          "state": "open",
-          "age_days": 63
-        },
-        {
-          "number": 89,
-          "user": "isaacsamual994-lang",
-          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
-          "state": "open",
-          "age_days": 56
-        },
-        {
-          "number": 92,
-          "user": "khoap1220-hue",
-          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
-          "state": "open",
-          "age_days": 53
-        },
-        {
-          "number": 99,
-          "user": "hornsandhalos619",
-          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
-          "state": "open",
-          "age_days": 52
-        },
-        {
-          "number": 100,
-          "user": "robertlestak",
-          "title": "Add native installers for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 51
-        },
-        {
-          "number": 101,
-          "user": "maxwswann-ops",
-          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 50
-        },
-        {
-          "number": 102,
-          "user": "Kirilka4345",
-          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
-          "state": "open",
-          "age_days": 49
-        }
-      ],
-      "dead_attempts": 18,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 3,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "PG-AGI/toingg-jarvis",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:00Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-17",
-      "last_checked": "2026-12-17",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "18 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 168d ago (> 90d)",
-        "contested by 14 open PRs (> 1)"
       ]
     },
     {

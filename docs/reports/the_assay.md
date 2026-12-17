@@ -71,10 +71,11 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
-| madin-ll | 1 | 0 | 0 | 0 | 0 |
-| javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
+| PG-AGI | 1 | 0 | 0 | 0 | 0 |
+| madin-ll | 1 | 0 | 0 | 0 | 0 |
+| javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | tryabby | 1 | 0 | 0 | 1 | 1 |
 | ClankerNation | 10 | 0 | 0 | 1 | 1 |
 | SecureBananaLabs | 5 | 0 | 0 | 4 | 4 |
@@ -84,7 +85,6 @@
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | arakoodev | 3 | 0 | 0 | 1 | 1 |
-| PG-AGI | 1 | 0 | 0 | 0 | 0 |
 | highlight | 3 | 0 | 0 | 0 | 0 |
 | WillSmithTE | 2 | 0 | 0 | 3 | 3 |
 | caley-io | 1 | 0 | 0 | 0 | 0 |
