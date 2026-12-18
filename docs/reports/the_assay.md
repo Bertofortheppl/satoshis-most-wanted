@@ -71,10 +71,10 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
 | SecureBananaLabs | 5 | 0 | 0 | 4 | 4 |
-| javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | UnsafeLabs | 7 | 0 | 0 | 6 | 6 |
 | mohan-bee | 1 | 0 | 0 | 1 | 1 |
 | tryabby | 1 | 0 | 0 | 1 | 1 |

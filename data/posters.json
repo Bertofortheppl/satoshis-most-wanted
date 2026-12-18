@@ -1321,7 +1321,7 @@
       "dead_attempts": 30,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
+      "maintainer_last_reply_age_days": 3,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -5509,7 +5509,7 @@
       "language": "python",
       "repo": "lnbits/lnbits",
       "repo_archived": false,
-      "repo_last_push": "2026-12-17",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -5542,7 +5542,7 @@
         "purse 20000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -6284,7 +6284,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -6315,7 +6315,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 14d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6349,7 +6349,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6380,7 +6380,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 14d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6543,7 +6543,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -6582,7 +6582,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 14d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -6616,7 +6616,7 @@
       "language": "go",
       "repo": "getAlby/hub",
       "repo_archived": false,
-      "repo_last_push": "2026-12-15",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6648,7 +6648,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6682,7 +6682,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6713,7 +6713,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 14d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6811,7 +6811,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6842,7 +6842,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 14d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7015,7 +7015,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -7046,7 +7046,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 14d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7296,7 +7296,7 @@
       "language": "go",
       "repo": "getAlby/hub",
       "repo_archived": false,
-      "repo_last_push": "2026-12-15",
+      "repo_last_push": "2026-12-18",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -7328,7 +7328,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7868,540 +7868,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-8c3a21e18b31eb19",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "getdozer/dozer#1690",
-      "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
-      "url": "https://github.com/getdozer/dozer/issues/1690",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "getdozer",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "rust",
-      "repo": "getdozer/dozer",
-      "repo_archived": false,
-      "repo_last_push": "2024-06-18",
-      "contested_prs": 4,
-      "contest_detail": [
-        {
-          "number": 2492,
-          "user": "shaowei6",
-          "title": "Add LangChain vector sample",
-          "state": "open",
-          "age_days": 215
-        },
-        {
-          "number": 2508,
-          "user": "wanieldd",
-          "title": "docs: address issue #1690 (fixes #1690)",
-          "state": "open",
-          "age_days": 114
-        },
-        {
-          "number": 2511,
-          "user": "plurzs01",
-          "title": "add langchain vector sample",
-          "state": "open",
-          "age_days": 102
-        },
-        {
-          "number": 2516,
-          "user": "iprasen",
-          "title": "feat: add Dozer + LangChain + Vector RAG banking advisor sample (fixes #1690)",
-          "state": "open",
-          "age_days": 98
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 55,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "getdozer/dozer",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:22Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "SECURITY.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-18",
-      "last_checked": "2026-12-18",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 913d ago (> 90d)",
-        "contested by 4 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-6ba66333394cbdf2",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "onyx-dot-app/onyx#2281",
-      "title": "Jira Service Management Connector",
-      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "onyx-dot-app",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "onyx-dot-app/onyx",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-18",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 8557,
-          "user": "jefferteleco",
-          "title": "feat: Add Jira Service Management Connector",
-          "state": "open",
-          "age_days": 303
-        }
-      ],
-      "dead_attempts": 6,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 274,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "onyx-dot-app/onyx",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:04Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "CLAUDE.md",
-          "SECURITY.md",
-          "issue #19585",
-          "issue #19583"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-18",
-      "last_checked": "2026-12-18",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 0d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "last reply 274d ago (> 60d)",
-        "1 open PR but 303d old (> 30d)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-1c159542e0681801",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "SecureBananaLabs/bug-bounty#1735",
-      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "SecureBananaLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "SecureBananaLabs/bug-bounty",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-30",
-      "contested_prs": 16,
-      "contest_detail": [
-        {
-          "number": 2073,
-          "user": "Jorel97",
-          "title": "fix: rate limit malformed JSON requests",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 2140,
-          "user": "erfaninho",
-          "title": "Fix rate limiter ordering for malformed JSON",
-          "state": "open",
-          "age_days": 202
-        },
-        {
-          "number": 2612,
-          "user": "genesisrevelationinc-debug",
-          "title": "[ShanaBoo] Bug: Rate limiter should count malformed JSON before body parsing",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 3168,
-          "user": "lb1192176991-lab",
-          "title": "fix: rate limiter should count malformed JSON before body parsing (fixes #1735)",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 3682,
-          "user": "ko4lax",
-          "title": "fix: count malformed json before parsing",
-          "state": "open",
-          "age_days": 199
-        },
-        {
-          "number": 4560,
-          "user": "instalaudi",
-          "title": "[JARVIS] Solve issue #1735: Bug: Rate limiter should count malformed JSON before",
-          "state": "open",
-          "age_days": 196
-        },
-        {
-          "number": 7399,
-          "user": "XananasX7",
-          "title": "fix: rate limiter before body parser; CORS restricted to allowlist; OAuth provid",
-          "state": "open",
-          "age_days": 185
-        },
-        {
-          "number": 7400,
-          "user": "XananasX7",
-          "title": "fix: comprehensive API hardening \u2014 auth, validation, id injection, CORS, rate li",
-          "state": "open",
-          "age_days": 185
-        },
-        {
-          "number": 7791,
-          "user": "XananasX7",
-          "title": "fix: restrict CORS to explicit origin allowlist and move rate limiter before bod",
-          "state": "open",
-          "age_days": 184
-        },
-        {
-          "number": 9157,
-          "user": "sureshchouksey8",
-          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
-          "state": "open",
-          "age_days": 172
-        },
-        {
-          "number": 9869,
-          "user": "sureshchouksey8",
-          "title": "Fixes #1735",
-          "state": "open",
-          "age_days": 167
-        },
-        {
-          "number": 10862,
-          "user": "sureshchouksey8",
-          "title": "fix: resolve rate limiting and admin issues",
-          "state": "open",
-          "age_days": 166
-        },
-        {
-          "number": 12316,
-          "user": "Nitish-1303",
-          "title": "fix(api): apply rate limiter before JSON body parsing",
-          "state": "open",
-          "age_days": 109
-        },
-        {
-          "number": 12359,
-          "user": "armorbreak001",
-          "title": "fix(security): move rate limiter before body parser to count malformed requests ",
-          "state": "open",
-          "age_days": 104
-        },
-        {
-          "number": 14036,
-          "user": "interludedsdp-hub",
-          "title": "[GLM-5.3] Count malformed JSON in rate limiter before body parsing",
-          "state": "open",
-          "age_days": 4
-        },
-        {
-          "number": 14041,
-          "user": "nvhuynh21-debug",
-          "title": "Fix #1735: Fix Rate Limiter and Malformed JSON Handling in Express API",
-          "state": "open",
-          "age_days": 0
-        }
-      ],
-      "dead_attempts": 2,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
-      "trap": {
-        "verdict": "SUSPICIOUS",
-        "score": 30,
-        "rules": [
-          {
-            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "SecureBananaLabs/bug-bounty",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:08Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "issue #14033"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-18",
-      "last_checked": "2026-12-18",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 18d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "contested by 16 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-d819a243c378a826",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "SecureBananaLabs/bug-bounty#1739",
-      "title": "Bug: Proposal creation accepts records missing estimated duration",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "SecureBananaLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "SecureBananaLabs/bug-bounty",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-30",
-      "contested_prs": 13,
-      "contest_detail": [
-        {
-          "number": 2580,
-          "user": "jacksong2049-prog",
-          "title": "fix: validate proposal creation input (Closes #1739)",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 2750,
-          "user": "eddie333016",
-          "title": "fix(proposals): validate proposal creation, require estDuration",
-          "state": "open",
-          "age_days": 201
-        },
-        {
-          "number": 3683,
-          "user": "ko4lax",
-          "title": "fix: require estDuration on proposals",
-          "state": "open",
-          "age_days": 199
-        },
-        {
-          "number": 4853,
-          "user": "urielit1313-creator",
-          "title": "fix: require estimated duration for proposals",
-          "state": "open",
-          "age_days": 196
-        },
-        {
-          "number": 5698,
-          "user": "dallasnetprofu02-design",
-          "title": "fix(api): validate proposal payloads",
-          "state": "open",
-          "age_days": 193
-        },
-        {
-          "number": 7799,
-          "user": "XananasX7",
-          "title": "fix: add Zod validation to proposal creation \u2014 require estimatedDuration",
-          "state": "open",
-          "age_days": 184
-        },
-        {
-          "number": 9157,
-          "user": "sureshchouksey8",
-          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
-          "state": "open",
-          "age_days": 172
-        },
-        {
-          "number": 10864,
-          "user": "sureshchouksey8",
-          "title": "fix: align user ID generation logic with state management store",
-          "state": "open",
-          "age_days": 166
-        },
-        {
-          "number": 12360,
-          "user": "armorbreak001",
-          "title": "fix(security): prevent admin self-assignment during registration (#1737)",
-          "state": "open",
-          "age_days": 104
-        },
-        {
-          "number": 12363,
-          "user": "armorbreak001",
-          "title": "fix(validation): add input validation to proposals, messages, notifications (#17",
-          "state": "open",
-          "age_days": 104
-        },
-        {
-          "number": 12699,
-          "user": "vandurmedries",
-          "title": "Fix #1739: Bug: Proposal creation accepts records missing estimated duration",
-          "state": "open",
-          "age_days": 85
-        },
-        {
-          "number": 14037,
-          "user": "interludedsdp-hub",
-          "title": "[GLM-5.3] Reject proposals missing or blank estDuration",
-          "state": "open",
-          "age_days": 4
-        },
-        {
-          "number": 14040,
-          "user": "nvhuynh21-debug",
-          "title": "Fix proposal creation accepting records missing estimated duration for issue #17",
-          "state": "open",
-          "age_days": 0
-        }
-      ],
-      "dead_attempts": 2,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
-      "trap": {
-        "verdict": "SUSPICIOUS",
-        "score": 30,
-        "rules": [
-          {
-            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "SecureBananaLabs/bug-bounty",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:08Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "issue #14033"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-18",
-      "last_checked": "2026-12-18",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 18d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "contested by 13 open PRs (> 1)"
-      ]
-    },
-    {
       "id": "bounty_sweep-a5386903d7d2bdaf",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -8714,6 +8180,526 @@
         "8 prior attempts died unmerged (battle scars, D7)",
         "repo last push 487d ago (> 90d)",
         "contested by 36 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-8c3a21e18b31eb19",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "getdozer/dozer#1690",
+      "title": "Sample: Dozer + LLM + Vector database + Langchain sample",
+      "url": "https://github.com/getdozer/dozer/issues/1690",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "getdozer",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "rust",
+      "repo": "getdozer/dozer",
+      "repo_archived": false,
+      "repo_last_push": "2024-06-18",
+      "contested_prs": 4,
+      "contest_detail": [
+        {
+          "number": 2492,
+          "user": "shaowei6",
+          "title": "Add LangChain vector sample",
+          "state": "open",
+          "age_days": 215
+        },
+        {
+          "number": 2508,
+          "user": "wanieldd",
+          "title": "docs: address issue #1690 (fixes #1690)",
+          "state": "open",
+          "age_days": 114
+        },
+        {
+          "number": 2511,
+          "user": "plurzs01",
+          "title": "add langchain vector sample",
+          "state": "open",
+          "age_days": 102
+        },
+        {
+          "number": 2516,
+          "user": "iprasen",
+          "title": "feat: add Dozer + LangChain + Vector RAG banking advisor sample (fixes #1690)",
+          "state": "open",
+          "age_days": 98
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 55,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "getdozer/dozer",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:22Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "SECURITY.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 913d ago (> 90d)",
+        "contested by 4 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-6ba66333394cbdf2",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "onyx-dot-app/onyx#2281",
+      "title": "Jira Service Management Connector",
+      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "onyx-dot-app",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "onyx-dot-app/onyx",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-18",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 8557,
+          "user": "jefferteleco",
+          "title": "feat: Add Jira Service Management Connector",
+          "state": "open",
+          "age_days": 303
+        }
+      ],
+      "dead_attempts": 6,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 274,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "onyx-dot-app/onyx",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:04Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "SECURITY.md",
+          "issue #19585",
+          "issue #19583"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 0d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "6 prior attempts died unmerged (battle scars, D7)",
+        "last reply 274d ago (> 60d)",
+        "1 open PR but 303d old (> 30d)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-1c159542e0681801",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "SecureBananaLabs/bug-bounty#1735",
+      "title": "Bug: Rate limiter should count malformed JSON before body parsing",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1735",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "SecureBananaLabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "SecureBananaLabs/bug-bounty",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 15,
+      "contest_detail": [
+        {
+          "number": 2073,
+          "user": "Jorel97",
+          "title": "fix: rate limit malformed JSON requests",
+          "state": "open",
+          "age_days": 202
+        },
+        {
+          "number": 2140,
+          "user": "erfaninho",
+          "title": "Fix rate limiter ordering for malformed JSON",
+          "state": "open",
+          "age_days": 202
+        },
+        {
+          "number": 2612,
+          "user": "genesisrevelationinc-debug",
+          "title": "[ShanaBoo] Bug: Rate limiter should count malformed JSON before body parsing",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 3168,
+          "user": "lb1192176991-lab",
+          "title": "fix: rate limiter should count malformed JSON before body parsing (fixes #1735)",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 3682,
+          "user": "ko4lax",
+          "title": "fix: count malformed json before parsing",
+          "state": "open",
+          "age_days": 199
+        },
+        {
+          "number": 4560,
+          "user": "instalaudi",
+          "title": "[JARVIS] Solve issue #1735: Bug: Rate limiter should count malformed JSON before",
+          "state": "open",
+          "age_days": 196
+        },
+        {
+          "number": 7399,
+          "user": "XananasX7",
+          "title": "fix: rate limiter before body parser; CORS restricted to allowlist; OAuth provid",
+          "state": "open",
+          "age_days": 185
+        },
+        {
+          "number": 7400,
+          "user": "XananasX7",
+          "title": "fix: comprehensive API hardening \u2014 auth, validation, id injection, CORS, rate li",
+          "state": "open",
+          "age_days": 185
+        },
+        {
+          "number": 7791,
+          "user": "XananasX7",
+          "title": "fix: restrict CORS to explicit origin allowlist and move rate limiter before bod",
+          "state": "open",
+          "age_days": 184
+        },
+        {
+          "number": 9157,
+          "user": "sureshchouksey8",
+          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
+          "state": "open",
+          "age_days": 172
+        },
+        {
+          "number": 9869,
+          "user": "sureshchouksey8",
+          "title": "Fixes #1735",
+          "state": "open",
+          "age_days": 167
+        },
+        {
+          "number": 10862,
+          "user": "sureshchouksey8",
+          "title": "fix: resolve rate limiting and admin issues",
+          "state": "open",
+          "age_days": 166
+        },
+        {
+          "number": 12316,
+          "user": "Nitish-1303",
+          "title": "fix(api): apply rate limiter before JSON body parsing",
+          "state": "open",
+          "age_days": 109
+        },
+        {
+          "number": 12359,
+          "user": "armorbreak001",
+          "title": "fix(security): move rate limiter before body parser to count malformed requests ",
+          "state": "open",
+          "age_days": 104
+        },
+        {
+          "number": 14036,
+          "user": "interludedsdp-hub",
+          "title": "[GLM-5.3] Count malformed JSON in rate limiter before body parsing",
+          "state": "open",
+          "age_days": 4
+        }
+      ],
+      "dead_attempts": 2,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 3,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "SecureBananaLabs/bug-bounty",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:08Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "issue #14033"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 18d ago",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)",
+        "contested by 15 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-d819a243c378a826",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "SecureBananaLabs/bug-bounty#1739",
+      "title": "Bug: Proposal creation accepts records missing estimated duration",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/1739",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "SecureBananaLabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "SecureBananaLabs/bug-bounty",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 12,
+      "contest_detail": [
+        {
+          "number": 2580,
+          "user": "jacksong2049-prog",
+          "title": "fix: validate proposal creation input (Closes #1739)",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 2750,
+          "user": "eddie333016",
+          "title": "fix(proposals): validate proposal creation, require estDuration",
+          "state": "open",
+          "age_days": 201
+        },
+        {
+          "number": 3683,
+          "user": "ko4lax",
+          "title": "fix: require estDuration on proposals",
+          "state": "open",
+          "age_days": 199
+        },
+        {
+          "number": 4853,
+          "user": "urielit1313-creator",
+          "title": "fix: require estimated duration for proposals",
+          "state": "open",
+          "age_days": 196
+        },
+        {
+          "number": 5698,
+          "user": "dallasnetprofu02-design",
+          "title": "fix(api): validate proposal payloads",
+          "state": "open",
+          "age_days": 193
+        },
+        {
+          "number": 7799,
+          "user": "XananasX7",
+          "title": "fix: add Zod validation to proposal creation \u2014 require estimatedDuration",
+          "state": "open",
+          "age_days": 184
+        },
+        {
+          "number": 9157,
+          "user": "sureshchouksey8",
+          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
+          "state": "open",
+          "age_days": 172
+        },
+        {
+          "number": 10864,
+          "user": "sureshchouksey8",
+          "title": "fix: align user ID generation logic with state management store",
+          "state": "open",
+          "age_days": 166
+        },
+        {
+          "number": 12360,
+          "user": "armorbreak001",
+          "title": "fix(security): prevent admin self-assignment during registration (#1737)",
+          "state": "open",
+          "age_days": 104
+        },
+        {
+          "number": 12363,
+          "user": "armorbreak001",
+          "title": "fix(validation): add input validation to proposals, messages, notifications (#17",
+          "state": "open",
+          "age_days": 104
+        },
+        {
+          "number": 12699,
+          "user": "vandurmedries",
+          "title": "Fix #1739: Bug: Proposal creation accepts records missing estimated duration",
+          "state": "open",
+          "age_days": 85
+        },
+        {
+          "number": 14037,
+          "user": "interludedsdp-hub",
+          "title": "[GLM-5.3] Reject proposals missing or blank estDuration",
+          "state": "open",
+          "age_days": 4
+        }
+      ],
+      "dead_attempts": 2,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 3,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "SecureBananaLabs/bug-bounty",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:08Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "issue #14033"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-18",
+      "last_checked": "2026-12-18",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 18d ago",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)",
+        "contested by 12 open PRs (> 1)"
       ]
     },
     {
