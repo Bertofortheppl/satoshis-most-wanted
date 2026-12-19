@@ -1321,7 +1321,7 @@
       "dead_attempts": 30,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 4,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -2822,7 +2822,7 @@
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -3696,7 +3696,7 @@
       "dead_attempts": 0,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 33,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -8237,7 +8237,7 @@
       "dead_attempts": 1,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 10,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
