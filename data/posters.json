@@ -7970,6 +7970,235 @@
       ]
     },
     {
+      "id": "bounty_sweep-f16d67207ab6f9de",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
+      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "madin-ll",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "madin-ll/bounty-pipeline-e2e-verify",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-24",
+      "contested_prs": 24,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "madin-ll",
+          "title": "Support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 25
+        },
+        {
+          "number": 4,
+          "user": "ufo1898",
+          "title": "fix: parse the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 25
+        },
+        {
+          "number": 5,
+          "user": "boduanding",
+          "title": "fix: support the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 24
+        },
+        {
+          "number": 7,
+          "user": "wanjongyang-oss",
+          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 24
+        },
+        {
+          "number": 8,
+          "user": "noodluismx",
+          "title": "feat: fix parse_duration to handle days correctly (#1)",
+          "state": "open",
+          "age_days": 24
+        },
+        {
+          "number": 9,
+          "user": "agentcolosseum",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 23
+        },
+        {
+          "number": 10,
+          "user": "braintrust-agent",
+          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
+          "state": "open",
+          "age_days": 23
+        },
+        {
+          "number": 11,
+          "user": "AidenChan2025",
+          "title": "fix: support days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 12,
+          "user": "L1h7uu",
+          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
+          "state": "open",
+          "age_days": 21
+        },
+        {
+          "number": 13,
+          "user": "zzy35150310",
+          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
+          "state": "open",
+          "age_days": 20
+        },
+        {
+          "number": 14,
+          "user": "ChewyKyoko",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 20
+        },
+        {
+          "number": 17,
+          "user": "Thalassa09",
+          "title": "fix(duration): add missing days (d) unit (closes #1)",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 18,
+          "user": "duongtuan6598",
+          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 19,
+          "user": "Hood2012",
+          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 24,
+          "user": "ggwuat-afk",
+          "title": "Fix parse_duration to support the days (d) unit",
+          "state": "open",
+          "age_days": 15
+        },
+        {
+          "number": 25,
+          "user": "mnn590086-prog",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 15
+        },
+        {
+          "number": 26,
+          "user": "methakon",
+          "title": "fix: add missing days (d) unit to duration parser",
+          "state": "open",
+          "age_days": 14
+        },
+        {
+          "number": 27,
+          "user": "ky8402-rgb",
+          "title": "fix: add support for 'd' (days) unit in parse_duration",
+          "state": "open",
+          "age_days": 13
+        },
+        {
+          "number": 29,
+          "user": "kevenwendel98-prog",
+          "title": "Count day units in parse_duration",
+          "state": "open",
+          "age_days": 11
+        },
+        {
+          "number": 30,
+          "user": "alisayfeddine",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 10
+        },
+        {
+          "number": 32,
+          "user": "tsugoldy-lang",
+          "title": "fix: support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 33,
+          "user": "YASH69uahsg",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 34,
+          "user": "aoodiakdiro0001-ops",
+          "title": "fix: support the day (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 3
+        },
+        {
+          "number": 35,
+          "user": "SonmezKaysar",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 3
+        }
+      ],
+      "dead_attempts": 4,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "madin-ll/bounty-pipeline-e2e-verify",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-18T00:20:59Z",
+        "checked_files": []
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-19",
+      "last_checked": "2026-12-19",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 25d ago",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "4 prior attempts died unmerged (battle scars, D7)",
+        "contested by 24 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-6ba66333394cbdf2",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -9395,235 +9624,6 @@
         "trap verdict CAUTION (wall requires CLEAN)",
         "repo last push 170d ago (> 90d)",
         "contested by 14 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-f16d67207ab6f9de",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
-      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "madin-ll",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "madin-ll/bounty-pipeline-e2e-verify",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 24,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "madin-ll",
-          "title": "Support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 25
-        },
-        {
-          "number": 4,
-          "user": "ufo1898",
-          "title": "fix: parse the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 25
-        },
-        {
-          "number": 5,
-          "user": "boduanding",
-          "title": "fix: support the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 24
-        },
-        {
-          "number": 7,
-          "user": "wanjongyang-oss",
-          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 24
-        },
-        {
-          "number": 8,
-          "user": "noodluismx",
-          "title": "feat: fix parse_duration to handle days correctly (#1)",
-          "state": "open",
-          "age_days": 24
-        },
-        {
-          "number": 9,
-          "user": "agentcolosseum",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 23
-        },
-        {
-          "number": 10,
-          "user": "braintrust-agent",
-          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
-          "state": "open",
-          "age_days": 23
-        },
-        {
-          "number": 11,
-          "user": "AidenChan2025",
-          "title": "fix: support days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 12,
-          "user": "L1h7uu",
-          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
-          "state": "open",
-          "age_days": 21
-        },
-        {
-          "number": 13,
-          "user": "zzy35150310",
-          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
-          "state": "open",
-          "age_days": 20
-        },
-        {
-          "number": 14,
-          "user": "ChewyKyoko",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 20
-        },
-        {
-          "number": 17,
-          "user": "Thalassa09",
-          "title": "fix(duration): add missing days (d) unit (closes #1)",
-          "state": "open",
-          "age_days": 18
-        },
-        {
-          "number": 18,
-          "user": "duongtuan6598",
-          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 18
-        },
-        {
-          "number": 19,
-          "user": "Hood2012",
-          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
-          "state": "open",
-          "age_days": 18
-        },
-        {
-          "number": 24,
-          "user": "ggwuat-afk",
-          "title": "Fix parse_duration to support the days (d) unit",
-          "state": "open",
-          "age_days": 15
-        },
-        {
-          "number": 25,
-          "user": "mnn590086-prog",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 15
-        },
-        {
-          "number": 26,
-          "user": "methakon",
-          "title": "fix: add missing days (d) unit to duration parser",
-          "state": "open",
-          "age_days": 14
-        },
-        {
-          "number": 27,
-          "user": "ky8402-rgb",
-          "title": "fix: add support for 'd' (days) unit in parse_duration",
-          "state": "open",
-          "age_days": 13
-        },
-        {
-          "number": 29,
-          "user": "kevenwendel98-prog",
-          "title": "Count day units in parse_duration",
-          "state": "open",
-          "age_days": 11
-        },
-        {
-          "number": 30,
-          "user": "alisayfeddine",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 10
-        },
-        {
-          "number": 32,
-          "user": "tsugoldy-lang",
-          "title": "fix: support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 8
-        },
-        {
-          "number": 33,
-          "user": "YASH69uahsg",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 8
-        },
-        {
-          "number": 34,
-          "user": "aoodiakdiro0001-ops",
-          "title": "fix: support the day (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 3
-        },
-        {
-          "number": 35,
-          "user": "SonmezKaysar",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 3
-        }
-      ],
-      "dead_attempts": 4,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 3,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "madin-ll/bounty-pipeline-e2e-verify",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-18T00:20:59Z",
-        "checked_files": []
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-19",
-      "last_checked": "2026-12-19",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 25d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "4 prior attempts died unmerged (battle scars, D7)",
-        "contested by 24 open PRs (> 1)"
       ]
     },
     {
@@ -12114,7 +12114,7 @@
         },
         {
           "number": 1102,
-          "user": "nghoang1288",
+          "user": "illusion1208",
           "title": "feat: add comprehensive tutorial for Vectara Chat (Fixes #462)",
           "state": "open",
           "age_days": 49
@@ -12592,7 +12592,7 @@
         },
         {
           "number": 2544,
-          "user": "nghoang1288",
+          "user": "illusion1208",
           "title": "fix: enable SQL UDFs implemented in WebAssembly (Fixes #1653)",
           "state": "open",
           "age_days": 48
