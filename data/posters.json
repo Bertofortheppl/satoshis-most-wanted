@@ -8071,7 +8071,7 @@
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 12,
+      "contested_prs": 13,
       "contest_detail": [
         {
           "number": 2580,
@@ -8156,12 +8156,19 @@
           "title": "[GLM-5.3] Reject proposals missing or blank estDuration",
           "state": "open",
           "age_days": 6
+        },
+        {
+          "number": 14044,
+          "user": "worldflyingct",
+          "title": "[worldflyingct] Bug: Proposal creation accepts records missing estimated duratio",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 5,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -8207,7 +8214,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "contested by 12 open PRs (> 1)"
+        "contested by 13 open PRs (> 1)"
       ]
     },
     {
@@ -8236,7 +8243,7 @@
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 15,
+      "contested_prs": 16,
       "contest_detail": [
         {
           "number": 2073,
@@ -8342,12 +8349,19 @@
           "title": "[GLM-5.3] Count malformed JSON in rate limiter before body parsing",
           "state": "open",
           "age_days": 6
+        },
+        {
+          "number": 14042,
+          "user": "worldflyingct",
+          "title": "[worldflyingct] Bug: Rate limiter should count malformed JSON before body parsin",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 2,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 5,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -8393,7 +8407,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "contested by 15 open PRs (> 1)"
+        "contested by 16 open PRs (> 1)"
       ]
     },
     {
@@ -9723,7 +9737,7 @@
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 18,
+      "contested_prs": 17,
       "contest_detail": [
         {
           "number": 85,
@@ -9831,13 +9845,6 @@
           "age_days": 216
         },
         {
-          "number": 152,
-          "user": "yucben",
-          "title": "Pixel Art: CyberNeko - Cyberpunk Cat (#80)",
-          "state": "open",
-          "age_days": 216
-        },
-        {
           "number": 167,
           "user": "piaopiao78",
           "title": "Add pixel art: Retro freelance coder workspace",
@@ -9852,7 +9859,7 @@
           "age_days": 216
         }
       ],
-      "dead_attempts": 15,
+      "dead_attempts": 16,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 214,
@@ -9899,10 +9906,10 @@
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "15 prior attempts died unmerged (battle scars, D7)",
+        "16 prior attempts died unmerged (battle scars, D7)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
         "last reply 214d ago (> 60d)",
-        "contested by 18 open PRs (> 1)"
+        "contested by 17 open PRs (> 1)"
       ]
     },
     {
@@ -12525,7 +12532,7 @@
       "repo": "getdozer/dozer",
       "repo_archived": false,
       "repo_last_push": "2024-06-18",
-      "contested_prs": 15,
+      "contested_prs": 16,
       "contest_detail": [
         {
           "number": 1654,
@@ -12631,6 +12638,13 @@
           "title": "feat(sql): support bounded numeric WebAssembly UDFs",
           "state": "open",
           "age_days": 16
+        },
+        {
+          "number": 2574,
+          "user": "xgbtxy",
+          "title": "fix: WASM UDF support (Closes #1653)",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 4,
@@ -12666,7 +12680,7 @@
         "no sats purse (negotiable/unknown)",
         "4 prior attempts died unmerged (battle scars, D7)",
         "repo last push 915d ago (> 90d)",
-        "contested by 15 open PRs (> 1)"
+        "contested by 16 open PRs (> 1)"
       ]
     }
   ]
