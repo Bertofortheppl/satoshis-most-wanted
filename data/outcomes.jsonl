@@ -743,3 +743,4 @@
 {"ts": "2026-12-18T21:47:46Z", "id": "bounty_sweep-db8ddf1e01a109fb", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
 {"ts": "2026-12-18T21:47:46Z", "id": "bounty_sweep-3d928d6e7cb137cf", "event": "status", "from": "open", "to": "expired", "source": "bounty_sweep"}
 {"ts": "2026-12-21T14:52:40Z", "id": "bounty_sweep-3f30f0ba411db901", "event": "first_seen", "to": "open", "source": "bounty_sweep"}
+{"ts": "2026-12-21T22:40:10Z", "id": "bounty_sweep-fdee9f176e98b29d", "event": "first_seen", "to": "open", "source": "bounty_sweep"}

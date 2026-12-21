@@ -71,6 +71,8 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| arakoodev | 3 | 0 | 0 | 1 | 1 |
+| Bu1ldTh3Futur3 | 1 | 0 | 0 | 1 | 1 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
 | outerbase | 1 | 0 | 0 | 1 | 1 |
 | SecureBananaLabs | 5 | 0 | 0 | 5 | 5 |
@@ -86,9 +88,8 @@
 | revertinc | 2 | 0 | 0 | 0 | 0 |
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
-| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | WillSmithTE | 2 | 0 | 0 | 3 | 3 |
 | caley-io | 1 | 0 | 0 | 0 | 0 |
 | lablab-ai | 1 | 0 | 0 | 1 | 1 |
 | BAWES-Universe | 1 | 0 | 0 | 2 | 2 |
-| unknown | 0 | 0 | 0 | 265 | 265 |
+| unknown | 0 | 0 | 0 | 264 | 264 |

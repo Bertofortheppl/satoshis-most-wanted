@@ -7970,6 +7970,456 @@
       ]
     },
     {
+      "id": "bounty_sweep-dea3e21ea4b472bc",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "arakoodev/EdgeChains#290",
+      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
+      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "arakoodev",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "arakoodev/EdgeChains",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-27",
+      "contested_prs": 9,
+      "contest_detail": [
+        {
+          "number": 434,
+          "user": "maoshuorz",
+          "title": "feat: AWS Comprehend PII redaction utility for JS SDK",
+          "state": "open",
+          "age_days": 289
+        },
+        {
+          "number": 444,
+          "user": "juandirahelia-a11y",
+          "title": "feat: implement AWS Comprehend PII redaction utility #290",
+          "state": "open",
+          "age_days": 263
+        },
+        {
+          "number": 448,
+          "user": "alihani714",
+          "title": "feat: add AWS Comprehend PII redaction utility",
+          "state": "open",
+          "age_days": 255
+        },
+        {
+          "number": 454,
+          "user": "tarai-dl",
+          "title": "feat: integrate AWS Comprehend as a PII redaction utility (#290)",
+          "state": "open",
+          "age_days": 248
+        },
+        {
+          "number": 457,
+          "user": "atecnoco-arch",
+          "title": "feat(pii-redactor): Integrate AWS Comprehend RxJS Middleware + Repo Audit",
+          "state": "open",
+          "age_days": 245
+        },
+        {
+          "number": 459,
+          "user": "l8888888",
+          "title": "feat: AWS Comprehend PII redaction integration (#290)",
+          "state": "open",
+          "age_days": 244
+        },
+        {
+          "number": 461,
+          "user": "Pearltechie",
+          "title": "feat: integrate AWS Comprehend as a chainable PII redactor ",
+          "state": "open",
+          "age_days": 242
+        },
+        {
+          "number": 465,
+          "user": "alceops",
+          "title": "Add AWS Comprehend PII redaction utility",
+          "state": "open",
+          "age_days": 240
+        },
+        {
+          "number": 474,
+          "user": "apollo-jpg",
+          "title": "feat(js): add AWS Comprehend prompt redactor",
+          "state": "open",
+          "age_days": 224
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 206,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "arakoodev/EdgeChains",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:33:55Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 24d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "last reply 206d ago (> 60d)",
+        "contested by 9 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-fdee9f176e98b29d",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "Bu1ldTh3Futur3/bounty-hunter-test#1",
+      "title": "Fix formatCurrency and parseCurrency bugs",
+      "url": "https://github.com/Bu1ldTh3Futur3/bounty-hunter-test/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "Bu1ldTh3Futur3",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "Bu1ldTh3Futur3/bounty-hunter-test",
+      "repo_archived": false,
+      "repo_last_push": "2026-03-30",
+      "contested_prs": 35,
+      "contest_detail": [
+        {
+          "number": 2,
+          "user": "SyedHannanMehdi",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 266
+        },
+        {
+          "number": 3,
+          "user": "Bu1ldTh3Futur3",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 266
+        },
+        {
+          "number": 4,
+          "user": "makaiachildress-web",
+          "title": "fix: Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 266
+        },
+        {
+          "number": 7,
+          "user": "ripgtxgt",
+          "title": "fix: Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 266
+        },
+        {
+          "number": 10,
+          "user": "Bu1ldTh3Futur3",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 266
+        },
+        {
+          "number": 11,
+          "user": "clawctrl1",
+          "title": "fix: formatCurrency negative numbers & 2 decimal places; parseCurrency multi-cur",
+          "state": "open",
+          "age_days": 265
+        },
+        {
+          "number": 12,
+          "user": "sayanget",
+          "title": "fix: robust currency formatting and cross-symbol parsing",
+          "state": "open",
+          "age_days": 265
+        },
+        {
+          "number": 13,
+          "user": "kipra19821810-cloud",
+          "title": "fix: currency formatting bugs - negatives, decimals, and symbol parsing",
+          "state": "open",
+          "age_days": 264
+        },
+        {
+          "number": 14,
+          "user": "ElromEvedElElyon",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 264
+        },
+        {
+          "number": 16,
+          "user": "PurdueDM",
+          "title": "fix: formatCurrency negative numbers, decimal places + parseCurrency multi-symbo",
+          "state": "open",
+          "age_days": 263
+        },
+        {
+          "number": 18,
+          "user": "CrashyCrash",
+          "title": "fix: Fix formatCurrency and parseCurrency bugs (#1)",
+          "state": "open",
+          "age_days": 263
+        },
+        {
+          "number": 19,
+          "user": "saulgoodman14ai",
+          "title": "fix: formatCurrency negative numbers, 2 decimal places; parseCurrency multi-symb",
+          "state": "open",
+          "age_days": 262
+        },
+        {
+          "number": 20,
+          "user": "shaidshark",
+          "title": "fix: handle negative numbers, 2 decimal places, multi-currency parsing",
+          "state": "open",
+          "age_days": 262
+        },
+        {
+          "number": 23,
+          "user": "dinnar1407-code",
+          "title": "fix: formatCurrency & parseCurrency bugs (#1)",
+          "state": "open",
+          "age_days": 260
+        },
+        {
+          "number": 24,
+          "user": "TeapoyY",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 260
+        },
+        {
+          "number": 26,
+          "user": "wocaoac-cpu",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 259
+        },
+        {
+          "number": 29,
+          "user": "neosmith1",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 255
+        },
+        {
+          "number": 34,
+          "user": "Mohye24k",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 252
+        },
+        {
+          "number": 35,
+          "user": "xyaz1313",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 252
+        },
+        {
+          "number": 36,
+          "user": "QuinnClaw",
+          "title": "fix: formatCurrency negative numbers, decimal places, and parseCurrency multi-cu",
+          "state": "open",
+          "age_days": 252
+        },
+        {
+          "number": 37,
+          "user": "armorbreak001",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 251
+        },
+        {
+          "number": 39,
+          "user": "xyaz1313",
+          "title": "Fix formatCurrency and parseCurrency bugs (#1)",
+          "state": "open",
+          "age_days": 251
+        },
+        {
+          "number": 40,
+          "user": "GusFromSpace",
+          "title": "fix: Fix formatCurrency and parseCurrency bugs (#1)",
+          "state": "open",
+          "age_days": 250
+        },
+        {
+          "number": 43,
+          "user": "TeapoyY",
+          "title": "fix: formatCurrency and parseCurrency bugs (Bounty #1)",
+          "state": "open",
+          "age_days": 249
+        },
+        {
+          "number": 44,
+          "user": "tarai-dl",
+          "title": "fix: #1 formatCurrency negative numbers, decimal places, and parseCurrency multi",
+          "state": "open",
+          "age_days": 249
+        },
+        {
+          "number": 45,
+          "user": "xyaz1313",
+          "title": "Fix formatCurrency and parseCurrency bugs (#1)",
+          "state": "open",
+          "age_days": 248
+        },
+        {
+          "number": 47,
+          "user": "tarai-dl",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 248
+        },
+        {
+          "number": 48,
+          "user": "tarai-dl",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 246
+        },
+        {
+          "number": 49,
+          "user": "tarai-dl",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 245
+        },
+        {
+          "number": 53,
+          "user": "Wong789",
+          "title": "fix: currency formatting and parsing bugs",
+          "state": "open",
+          "age_days": 245
+        },
+        {
+          "number": 54,
+          "user": "sayanget",
+          "title": "Fix: Currency formatting negative numbers and decimal precision",
+          "state": "open",
+          "age_days": 244
+        },
+        {
+          "number": 57,
+          "user": "Nigo-ly",
+          "title": "fix: formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 244
+        },
+        {
+          "number": 58,
+          "user": "Lumantis",
+          "title": "fix: formatCurrency negative numbers, decimal places, parseCurrency multi-curren",
+          "state": "open",
+          "age_days": 244
+        },
+        {
+          "number": 59,
+          "user": "zayaanmottiar-dev",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 243
+        },
+        {
+          "number": 60,
+          "user": "YPC0813",
+          "title": "Fix formatCurrency and parseCurrency bugs",
+          "state": "open",
+          "age_days": 242
+        }
+      ],
+      "dead_attempts": 10,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 203,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
+            "evidence": "0 of the last 29 closed pull requests were merged (all closed unmerged)",
+            "source": "repo metadata"
+          }
+        ],
+        "target": "Bu1ldTh3Futur3/bounty-hunter-test",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-21T22:40:10Z",
+        "checked_files": []
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "10 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 266d ago (> 90d)",
+        "last reply 203d ago (> 60d)",
+        "contested by 35 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-f16d67207ab6f9de",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11155,141 +11605,6 @@
         "repo last push 512d ago (> 90d)",
         "last reply 69d ago (> 60d)",
         "contested by 16 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-dea3e21ea4b472bc",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "arakoodev/EdgeChains#290",
-      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "arakoodev",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "arakoodev/EdgeChains",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-27",
-      "contested_prs": 9,
-      "contest_detail": [
-        {
-          "number": 434,
-          "user": "maoshuorz",
-          "title": "feat: AWS Comprehend PII redaction utility for JS SDK",
-          "state": "open",
-          "age_days": 289
-        },
-        {
-          "number": 444,
-          "user": "juandirahelia-a11y",
-          "title": "feat: implement AWS Comprehend PII redaction utility #290",
-          "state": "open",
-          "age_days": 263
-        },
-        {
-          "number": 448,
-          "user": "alihani714",
-          "title": "feat: add AWS Comprehend PII redaction utility",
-          "state": "open",
-          "age_days": 255
-        },
-        {
-          "number": 454,
-          "user": "tarai-dl",
-          "title": "feat: integrate AWS Comprehend as a PII redaction utility (#290)",
-          "state": "open",
-          "age_days": 248
-        },
-        {
-          "number": 457,
-          "user": "atecnoco-arch",
-          "title": "feat(pii-redactor): Integrate AWS Comprehend RxJS Middleware + Repo Audit",
-          "state": "open",
-          "age_days": 245
-        },
-        {
-          "number": 459,
-          "user": "l8888888",
-          "title": "feat: AWS Comprehend PII redaction integration (#290)",
-          "state": "open",
-          "age_days": 244
-        },
-        {
-          "number": 461,
-          "user": "Pearltechie",
-          "title": "feat: integrate AWS Comprehend as a chainable PII redactor ",
-          "state": "open",
-          "age_days": 242
-        },
-        {
-          "number": 465,
-          "user": "alceops",
-          "title": "Add AWS Comprehend PII redaction utility",
-          "state": "open",
-          "age_days": 240
-        },
-        {
-          "number": 474,
-          "user": "apollo-jpg",
-          "title": "feat(js): add AWS Comprehend prompt redactor",
-          "state": "open",
-          "age_days": 224
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 206,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "arakoodev/EdgeChains",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:33:55Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 24d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "last reply 206d ago (> 60d)",
-        "contested by 9 open PRs (> 1)"
       ]
     },
     {
