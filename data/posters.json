@@ -2822,7 +2822,7 @@
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -3558,7 +3558,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-16",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -3602,7 +3602,7 @@
         "purse 10200 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 5d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -3682,7 +3682,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-16",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -3726,7 +3726,7 @@
         "purse 2000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 5d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],
@@ -4220,7 +4220,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-16",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -4256,7 +4256,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 5d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -4290,7 +4290,7 @@
       "language": "typescript",
       "repo": "CodyTseng/jumble",
       "repo_archived": false,
-      "repo_last_push": "2026-12-16",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -4334,7 +4334,7 @@
         "purse 3000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 5d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -5611,7 +5611,7 @@
       "language": "python",
       "repo": "lnbits/lnbits",
       "repo_archived": false,
-      "repo_last_push": "2026-12-18",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -5646,7 +5646,7 @@
         "purse 20000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -6720,7 +6720,7 @@
       "language": "go",
       "repo": "getAlby/hub",
       "repo_archived": false,
-      "repo_last_push": "2026-12-18",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6751,7 +6751,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7399,7 +7399,7 @@
       "language": "go",
       "repo": "getAlby/hub",
       "repo_archived": false,
-      "repo_last_push": "2026-12-18",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -7430,7 +7430,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -8196,6 +8196,572 @@
         "no sats purse (negotiable/unknown)",
         "4 prior attempts died unmerged (battle scars, D7)",
         "contested by 24 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-f4da48e055db3f2f",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "outerbase/starbasedb#71",
+      "title": "Improve test coverage with Vitest",
+      "url": "https://github.com/outerbase/starbasedb/issues/71",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "outerbase",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "outerbase/starbasedb",
+      "repo_archived": false,
+      "repo_last_push": "2026-06-22",
+      "contested_prs": 16,
+      "contest_detail": [
+        {
+          "number": 135,
+          "user": "Myc911",
+          "title": "feat: add ReplicationPlugin for inbound data synchronization",
+          "state": "open",
+          "age_days": 242
+        },
+        {
+          "number": 149,
+          "user": "tunguz",
+          "title": "Add CSV import coverage",
+          "state": "open",
+          "age_days": 224
+        },
+        {
+          "number": 150,
+          "user": "INDICUMA",
+          "title": "Fix schema-aware RLS policy coverage",
+          "state": "open",
+          "age_days": 224
+        },
+        {
+          "number": 151,
+          "user": "Mykidzou",
+          "title": "test: cover cache bypass and fallback paths",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 152,
+          "user": "bigtechtheory",
+          "title": "test: add CSV import route coverage",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 153,
+          "user": "Iineman2",
+          "title": "test: expand operation coverage",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 154,
+          "user": "kanjk0olb0y-a11y",
+          "title": "test: cover worker entrypoint",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 156,
+          "user": "joshpi-1345",
+          "title": "test: cover handler request edges",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 157,
+          "user": "hieunt170746",
+          "title": "test: cover allowlist query checks",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 158,
+          "user": "hieunt170746",
+          "title": "test: cover CSV import route",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 159,
+          "user": "ScryUser",
+          "title": "test: cover durable object request and alarm paths",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 160,
+          "user": "hieunt170746",
+          "title": "test: cover JSON import edge cases",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 161,
+          "user": "akamabu",
+          "title": "test: add CSV import route coverage",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 162,
+          "user": "kingzzoov-ctrl",
+          "title": "test: cover plugin registry beforeQuery chaining",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 163,
+          "user": "kaziiza",
+          "title": "test: cover SQL dump import edge cases",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 164,
+          "user": "obmakesomething",
+          "title": "test: cover LiteREST primary key and request edge cases",
+          "state": "open",
+          "age_days": 223
+        }
+      ],
+      "dead_attempts": 2,
+      "merged_attempts": 1,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 222,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "outerbase/starbasedb",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-15T12:05:54Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 182d ago (> 90d)",
+        "last reply 222d ago (> 60d)",
+        "contested by 16 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-3f30f0ba411db901",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "SecureBananaLabs/bug-bounty#76",
+      "title": "Technical Poem Generation and Content Creation",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/76",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "SecureBananaLabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "SecureBananaLabs/bug-bounty",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 14,
+      "contest_detail": [
+        {
+          "number": 88,
+          "user": "AI26king",
+          "title": "Add original technical poem",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 91,
+          "user": "komyunghan",
+          "title": "Add security-research poem in terza rima [closes #76]",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 94,
+          "user": "jianmosier",
+          "title": "Add original technical poem",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 104,
+          "user": "Adamchaua",
+          "title": "Add original project poem",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 117,
+          "user": "dzkjdxhbgog",
+          "title": "feat: add original technical poem for issue 76",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 132,
+          "user": "LZG3530606141",
+          "title": "\ud83d\udcdc Poem: Code and Soil (Issue #76)",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 133,
+          "user": "growthstudioworks",
+          "title": "Add handshake protocol poem",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 137,
+          "user": "nexicturbo",
+          "title": "Add release room poem",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 139,
+          "user": "freshtemp-labs",
+          "title": "feat: Add poem - The Architect's Loom (#76)",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 147,
+          "user": "WuMingDa-10",
+          "title": "Technical Poem: The Digital Symphony",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 148,
+          "user": "JeremyZeng77",
+          "title": "Add original technical poem",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 151,
+          "user": "liujun2586",
+          "title": "feat: Technical Poem - Silicon Dreams",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 159,
+          "user": "Yang122333",
+          "title": "Add differential tide poem",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 162,
+          "user": "piaopiao78",
+          "title": "Add technical poem for FreelanceFlow project",
+          "state": "open",
+          "age_days": 217
+        }
+      ],
+      "dead_attempts": 17,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 215,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "SecureBananaLabs/bug-bounty",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:08Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "issue #14033"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 21d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "17 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)",
+        "last reply 215d ago (> 60d)",
+        "contested by 14 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-2817f9ebfa2d1462",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "SecureBananaLabs/bug-bounty#80",
+      "title": "Pixel Art Creation with high Creative Thinking",
+      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "SecureBananaLabs",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "SecureBananaLabs/bug-bounty",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-30",
+      "contested_prs": 17,
+      "contest_detail": [
+        {
+          "number": 85,
+          "user": "AI26king",
+          "title": "Add original security console pixel art",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 92,
+          "user": "komyunghan",
+          "title": "Add retro terminal hacker pixel art [closes #80]",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 93,
+          "user": "jianmosier",
+          "title": "Add audit vault pixel art",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 105,
+          "user": "Adamchaua",
+          "title": "Add original pixel art",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 107,
+          "user": "cupcakesandcodes",
+          "title": "feat: add original 64x64 banana coder pixel art (closes #80)",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 108,
+          "user": "nviettrieu1995",
+          "title": "Bounty Submission: Cyberpunk Hacker Pixel Art (#80)",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 111,
+          "user": "dzkjdxhbgog",
+          "title": "feat: add banana bug sentinel pixel art",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 120,
+          "user": "jamilahmadzai",
+          "title": "Add audit radio tower pixel art",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 122,
+          "user": "Caspia-n",
+          "title": "Add pixel art: Moonrise over Mountains (64x64)",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 131,
+          "user": "LZG3530606141",
+          "title": "\ud83c\udfa8 Pixel Art: Happy Farm Landscape (Issue #80)",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 136,
+          "user": "nexicturbo",
+          "title": "Add release capsule checksum pixel art",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 138,
+          "user": "freshtemp-labs",
+          "title": "feat: Add retro space scene pixel art (#80)",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 146,
+          "user": "WuMingDa-10",
+          "title": "Pixel Art: Cute Robot - A friendly robot character",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 149,
+          "user": "JeremyZeng77",
+          "title": "Add escrow beacon pixel art",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 150,
+          "user": "liujun2586",
+          "title": "feat: Cyberpunk Owl Pixel Art (128x128)",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 167,
+          "user": "piaopiao78",
+          "title": "Add pixel art: Retro freelance coder workspace",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 168,
+          "user": "AkbarDevop",
+          "title": "[OpenAI Codex] Add red-team microscope pixel art",
+          "state": "open",
+          "age_days": 217
+        }
+      ],
+      "dead_attempts": 16,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 215,
+      "trap": {
+        "verdict": "SUSPICIOUS",
+        "score": 30,
+        "rules": [
+          {
+            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
+            "rule": "VOLUME_NO_RECEPTION",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "Huge PR volume, almost no audience",
+            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
+          },
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "SecureBananaLabs/bug-bounty",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-14T13:34:08Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "issue #14033"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 21d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "16 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict SUSPICIOUS (wall requires CLEAN)",
+        "last reply 215d ago (> 60d)",
+        "contested by 17 open PRs (> 1)"
       ]
     },
     {
@@ -9712,207 +10278,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-2817f9ebfa2d1462",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "SecureBananaLabs/bug-bounty#80",
-      "title": "Pixel Art Creation with high Creative Thinking",
-      "url": "https://github.com/SecureBananaLabs/bug-bounty/issues/80",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "SecureBananaLabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "SecureBananaLabs/bug-bounty",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-30",
-      "contested_prs": 17,
-      "contest_detail": [
-        {
-          "number": 85,
-          "user": "AI26king",
-          "title": "Add original security console pixel art",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 92,
-          "user": "komyunghan",
-          "title": "Add retro terminal hacker pixel art [closes #80]",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 93,
-          "user": "jianmosier",
-          "title": "Add audit vault pixel art",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 105,
-          "user": "Adamchaua",
-          "title": "Add original pixel art",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 107,
-          "user": "cupcakesandcodes",
-          "title": "feat: add original 64x64 banana coder pixel art (closes #80)",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 108,
-          "user": "nviettrieu1995",
-          "title": "Bounty Submission: Cyberpunk Hacker Pixel Art (#80)",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 111,
-          "user": "dzkjdxhbgog",
-          "title": "feat: add banana bug sentinel pixel art",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 120,
-          "user": "jamilahmadzai",
-          "title": "Add audit radio tower pixel art",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 122,
-          "user": "Caspia-n",
-          "title": "Add pixel art: Moonrise over Mountains (64x64)",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 131,
-          "user": "LZG3530606141",
-          "title": "\ud83c\udfa8 Pixel Art: Happy Farm Landscape (Issue #80)",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 136,
-          "user": "nexicturbo",
-          "title": "Add release capsule checksum pixel art",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 138,
-          "user": "freshtemp-labs",
-          "title": "feat: Add retro space scene pixel art (#80)",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 146,
-          "user": "WuMingDa-10",
-          "title": "Pixel Art: Cute Robot - A friendly robot character",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 149,
-          "user": "JeremyZeng77",
-          "title": "Add escrow beacon pixel art",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 150,
-          "user": "liujun2586",
-          "title": "feat: Cyberpunk Owl Pixel Art (128x128)",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 167,
-          "user": "piaopiao78",
-          "title": "Add pixel art: Retro freelance coder workspace",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 168,
-          "user": "AkbarDevop",
-          "title": "[OpenAI Codex] Add red-team microscope pixel art",
-          "state": "open",
-          "age_days": 217
-        }
-      ],
-      "dead_attempts": 16,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 215,
-      "trap": {
-        "verdict": "SUSPICIOUS",
-        "score": 30,
-        "rules": [
-          {
-            "evidence": "14,037 PRs / 346 stars / 0 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "14,037 PR numbers issued against 346 stars (40.6:1). Real projects attract readers roughly in proportion to contributors."
-          },
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "SecureBananaLabs/bug-bounty",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-14T13:34:08Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "issue #14033"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 21d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "16 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "last reply 215d ago (> 60d)",
-        "contested by 17 open PRs (> 1)"
-      ]
-    },
-    {
       "id": "bounty_sweep-2d7e4e0b5675db4b",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -10266,191 +10631,6 @@
         "9 prior attempts died unmerged (battle scars, D7)",
         "repo last push 623d ago (> 90d)",
         "contested by 15 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-f4da48e055db3f2f",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "outerbase/starbasedb#71",
-      "title": "Improve test coverage with Vitest",
-      "url": "https://github.com/outerbase/starbasedb/issues/71",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "outerbase",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "outerbase/starbasedb",
-      "repo_archived": false,
-      "repo_last_push": "2026-06-22",
-      "contested_prs": 16,
-      "contest_detail": [
-        {
-          "number": 135,
-          "user": "Myc911",
-          "title": "feat: add ReplicationPlugin for inbound data synchronization",
-          "state": "open",
-          "age_days": 242
-        },
-        {
-          "number": 149,
-          "user": "tunguz",
-          "title": "Add CSV import coverage",
-          "state": "open",
-          "age_days": 224
-        },
-        {
-          "number": 150,
-          "user": "INDICUMA",
-          "title": "Fix schema-aware RLS policy coverage",
-          "state": "open",
-          "age_days": 224
-        },
-        {
-          "number": 151,
-          "user": "Mykidzou",
-          "title": "test: cover cache bypass and fallback paths",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 152,
-          "user": "bigtechtheory",
-          "title": "test: add CSV import route coverage",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 153,
-          "user": "Iineman2",
-          "title": "test: expand operation coverage",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 154,
-          "user": "kanjk0olb0y-a11y",
-          "title": "test: cover worker entrypoint",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 156,
-          "user": "joshpi-1345",
-          "title": "test: cover handler request edges",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 157,
-          "user": "hieunt170746",
-          "title": "test: cover allowlist query checks",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 158,
-          "user": "hieunt170746",
-          "title": "test: cover CSV import route",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 159,
-          "user": "ScryUser",
-          "title": "test: cover durable object request and alarm paths",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 160,
-          "user": "hieunt170746",
-          "title": "test: cover JSON import edge cases",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 161,
-          "user": "akamabu",
-          "title": "test: add CSV import route coverage",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 162,
-          "user": "kingzzoov-ctrl",
-          "title": "test: cover plugin registry beforeQuery chaining",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 163,
-          "user": "kaziiza",
-          "title": "test: cover SQL dump import edge cases",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 164,
-          "user": "obmakesomething",
-          "title": "test: cover LiteREST primary key and request edge cases",
-          "state": "open",
-          "age_days": 223
-        }
-      ],
-      "dead_attempts": 2,
-      "merged_attempts": 1,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 222,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "outerbase/starbasedb",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-15T12:05:54Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-21",
-      "last_checked": "2026-12-21",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 182d ago (> 90d)",
-        "last reply 222d ago (> 60d)",
-        "contested by 16 open PRs (> 1)"
       ]
     },
     {
@@ -12236,7 +12416,7 @@
       "language": "typescript",
       "repo": "BAWES-Universe/workadventure-universe",
       "repo_archived": false,
-      "repo_last_push": "2026-12-20",
+      "repo_last_push": "2026-12-21",
       "contested_prs": 7,
       "contest_detail": [
         {
@@ -12324,7 +12504,7 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "rewarder ok/unknown"
       ],

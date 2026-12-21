@@ -72,8 +72,9 @@
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
+| outerbase | 1 | 0 | 0 | 1 | 1 |
+| SecureBananaLabs | 5 | 0 | 0 | 5 | 5 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
-| SecureBananaLabs | 4 | 0 | 0 | 3 | 3 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | UnsafeLabs | 8 | 0 | 0 | 10 | 10 |
 | javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
@@ -83,7 +84,6 @@
 | PG-AGI | 1 | 0 | 0 | 0 | 0 |
 | ClankerNation | 10 | 0 | 0 | 1 | 1 |
 | revertinc | 2 | 0 | 0 | 0 | 0 |
-| outerbase | 1 | 0 | 0 | 1 | 1 |
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | arakoodev | 3 | 0 | 0 | 1 | 1 |
@@ -91,4 +91,4 @@
 | caley-io | 1 | 0 | 0 | 0 | 0 |
 | lablab-ai | 1 | 0 | 0 | 1 | 1 |
 | BAWES-Universe | 1 | 0 | 0 | 2 | 2 |
-| unknown | 0 | 0 | 0 | 267 | 267 |
+| unknown | 0 | 0 | 0 | 265 | 265 |
