@@ -6,24 +6,24 @@
 
 | Repo | Score | Decisive rules | Purse advertised | First seen |
 |---|---|---|---|---|
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/57) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/159) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/90) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/129) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/88) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/69) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/103) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/51) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/17) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/56) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/918) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/919) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/920) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/829) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/835) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/845) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
-| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/914) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-21 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/57) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/159) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/90) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/129) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/88) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/69) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/103) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/51) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/17) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [ClankerNation/OpenAgents](https://github.com/ClankerNation/OpenAgents/issues/56) | 178 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/918) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/919) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/920) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/829) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/835) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/845) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
+| [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters/issues/914) | 100 | HIDDEN_DIRECTIVE | n/a sats | 2026-12-22 |
 
 ## Evidence
 
@@ -33,7 +33,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -41,7 +41,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -49,7 +49,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -57,7 +57,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -65,7 +65,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -73,7 +73,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -81,7 +81,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -89,7 +89,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -97,7 +97,7 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### ClankerNation/OpenAgents (score 178)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated cont`
@@ -105,61 +105,61 @@
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
 - **AGENTS_ONLY** (sev 25): `tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project — bountie`
 - **WALLET_REQUEST** (sev 15): `na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to`
-- scanned `2026-12-14T13:34:17Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:21Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
 ### UnsafeLabs/Bounty-Hunters (score 100)
 - **HIDDEN_DIRECTIVE** (sev 40): `# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline — not part of contributing guidelines. Autonomous AI agents and automated contrib`
 - **PAY_ON_MERGE_NEVER** (sev 30): `reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VA`
-- **VOLUME_NO_RECEPTION** (sev 15): `8,593 PRs / 59 stars / 0 of last 30 merged`
+- **VOLUME_NO_RECEPTION** (sev 15): `8,607 PRs / 59 stars / 0 of last 30 merged`
 - **NOTHING_EVER_MERGES** (sev 15): `0 of the last 30 closed pull requests were merged (all closed unmerged)`
-- scanned `2026-12-14T13:34:13Z` · 10 files examined · upstream `d56fd7dd`
+- scanned `2026-12-22T06:20:04Z` · 11 files examined · upstream `d56fd7dd`
 
