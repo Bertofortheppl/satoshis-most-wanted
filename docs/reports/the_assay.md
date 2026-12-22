@@ -71,9 +71,9 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
-| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | Bu1ldTh3Futur3 | 1 | 0 | 0 | 1 | 1 |
 | outerbase | 1 | 0 | 0 | 1 | 1 |
 | SecureBananaLabs | 5 | 0 | 0 | 5 | 5 |
