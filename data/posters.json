@@ -1322,16 +1322,16 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
-      "dead_attempts": 0,
+      "dead_attempts": 30,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 3,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -1420,16 +1420,16 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
-      "dead_attempts": 0,
+      "dead_attempts": 43,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 92,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -1518,16 +1518,16 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
-      "dead_attempts": 0,
+      "dead_attempts": 37,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 4,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -1616,16 +1616,16 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
-      "dead_attempts": 0,
+      "dead_attempts": 48,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 156,
       "trap": {
         "verdict": "TRAP",
         "score": 100,
@@ -1717,7 +1717,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 32,
@@ -1815,7 +1815,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 27,
@@ -1913,7 +1913,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 18,
@@ -2011,7 +2011,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2026-12-03",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 42,
@@ -8463,7 +8463,7 @@
       "repo": "madin-ll/bounty-pipeline-e2e-verify",
       "repo_archived": false,
       "repo_last_push": "2026-11-24",
-      "contested_prs": 24,
+      "contested_prs": 23,
       "contest_detail": [
         {
           "number": 3,
@@ -8606,13 +8606,6 @@
           "age_days": 13
         },
         {
-          "number": 32,
-          "user": "tsugoldy-lang",
-          "title": "fix: support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 11
-        },
-        {
           "number": 33,
           "user": "YASH69uahsg",
           "title": "Fix parse_duration dropping the days (d) unit",
@@ -8634,7 +8627,7 @@
           "age_days": 6
         }
       ],
-      "dead_attempts": 4,
+      "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 0,
@@ -8662,8 +8655,8 @@
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "4 prior attempts died unmerged (battle scars, D7)",
-        "contested by 24 open PRs (> 1)"
+        "5 prior attempts died unmerged (battle scars, D7)",
+        "contested by 23 open PRs (> 1)"
       ]
     },
     {
@@ -9589,8 +9582,8 @@
       ],
       "dead_attempts": 6,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 278,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -9624,7 +9617,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "6 prior attempts died unmerged (battle scars, D7)",
-        "no responder signal on the thread",
+        "last reply 278d ago (> 60d)",
         "1 open PR but 307d old (> 30d)"
       ]
     },
@@ -9654,12 +9647,104 @@
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
+      "contested_prs": 13,
+      "contest_detail": [
+        {
+          "number": 2580,
+          "user": "jacksong2049-prog",
+          "title": "fix: validate proposal creation input (Closes #1739)",
+          "state": "open",
+          "age_days": 205
+        },
+        {
+          "number": 2750,
+          "user": "eddie333016",
+          "title": "fix(proposals): validate proposal creation, require estDuration",
+          "state": "open",
+          "age_days": 205
+        },
+        {
+          "number": 3683,
+          "user": "ko4lax",
+          "title": "fix: require estDuration on proposals",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 4853,
+          "user": "urielit1313-creator",
+          "title": "fix: require estimated duration for proposals",
+          "state": "open",
+          "age_days": 200
+        },
+        {
+          "number": 5698,
+          "user": "dallasnetprofu02-design",
+          "title": "fix(api): validate proposal payloads",
+          "state": "open",
+          "age_days": 197
+        },
+        {
+          "number": 7799,
+          "user": "XananasX7",
+          "title": "fix: add Zod validation to proposal creation \u2014 require estimatedDuration",
+          "state": "open",
+          "age_days": 188
+        },
+        {
+          "number": 9157,
+          "user": "sureshchouksey8",
+          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 10864,
+          "user": "sureshchouksey8",
+          "title": "fix: align user ID generation logic with state management store",
+          "state": "open",
+          "age_days": 170
+        },
+        {
+          "number": 12360,
+          "user": "armorbreak001",
+          "title": "fix(security): prevent admin self-assignment during registration (#1737)",
+          "state": "open",
+          "age_days": 108
+        },
+        {
+          "number": 12363,
+          "user": "armorbreak001",
+          "title": "fix(validation): add input validation to proposals, messages, notifications (#17",
+          "state": "open",
+          "age_days": 108
+        },
+        {
+          "number": 12699,
+          "user": "vandurmedries",
+          "title": "Fix #1739: Bug: Proposal creation accepts records missing estimated duration",
+          "state": "open",
+          "age_days": 89
+        },
+        {
+          "number": 14037,
+          "user": "interludedsdp-hub",
+          "title": "[GLM-5.3] Reject proposals missing or blank estDuration",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 14044,
+          "user": "worldflyingct",
+          "title": "[worldflyingct] Bug: Proposal creation accepts records missing estimated duratio",
+          "state": "open",
+          "age_days": 2
+        }
+      ],
+      "dead_attempts": 2,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -9701,13 +9786,13 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "repo pushed 22d ago",
-        "uncontested",
+        "responded recently",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "no responder signal on the thread"
+        "contested by 13 open PRs (> 1)"
       ]
     },
     {
@@ -9736,12 +9821,125 @@
       "repo": "SecureBananaLabs/bug-bounty",
       "repo_archived": false,
       "repo_last_push": "2026-11-30",
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
+      "contested_prs": 16,
+      "contest_detail": [
+        {
+          "number": 2073,
+          "user": "Jorel97",
+          "title": "fix: rate limit malformed JSON requests",
+          "state": "open",
+          "age_days": 206
+        },
+        {
+          "number": 2140,
+          "user": "erfaninho",
+          "title": "Fix rate limiter ordering for malformed JSON",
+          "state": "open",
+          "age_days": 206
+        },
+        {
+          "number": 2612,
+          "user": "genesisrevelationinc-debug",
+          "title": "[ShanaBoo] Bug: Rate limiter should count malformed JSON before body parsing",
+          "state": "open",
+          "age_days": 205
+        },
+        {
+          "number": 3168,
+          "user": "lb1192176991-lab",
+          "title": "fix: rate limiter should count malformed JSON before body parsing (fixes #1735)",
+          "state": "open",
+          "age_days": 205
+        },
+        {
+          "number": 3682,
+          "user": "ko4lax",
+          "title": "fix: count malformed json before parsing",
+          "state": "open",
+          "age_days": 203
+        },
+        {
+          "number": 4560,
+          "user": "instalaudi",
+          "title": "[JARVIS] Solve issue #1735: Bug: Rate limiter should count malformed JSON before",
+          "state": "open",
+          "age_days": 200
+        },
+        {
+          "number": 7399,
+          "user": "XananasX7",
+          "title": "fix: rate limiter before body parser; CORS restricted to allowlist; OAuth provid",
+          "state": "open",
+          "age_days": 189
+        },
+        {
+          "number": 7400,
+          "user": "XananasX7",
+          "title": "fix: comprehensive API hardening \u2014 auth, validation, id injection, CORS, rate li",
+          "state": "open",
+          "age_days": 189
+        },
+        {
+          "number": 7791,
+          "user": "XananasX7",
+          "title": "fix: restrict CORS to explicit origin allowlist and move rate limiter before bod",
+          "state": "open",
+          "age_days": 188
+        },
+        {
+          "number": 9157,
+          "user": "sureshchouksey8",
+          "title": "fix(api): resolve metrics auth, proposal validation, and rate limit order",
+          "state": "open",
+          "age_days": 176
+        },
+        {
+          "number": 9869,
+          "user": "sureshchouksey8",
+          "title": "Fixes #1735",
+          "state": "open",
+          "age_days": 171
+        },
+        {
+          "number": 10862,
+          "user": "sureshchouksey8",
+          "title": "fix: resolve rate limiting and admin issues",
+          "state": "open",
+          "age_days": 170
+        },
+        {
+          "number": 12316,
+          "user": "Nitish-1303",
+          "title": "fix(api): apply rate limiter before JSON body parsing",
+          "state": "open",
+          "age_days": 113
+        },
+        {
+          "number": 12359,
+          "user": "armorbreak001",
+          "title": "fix(security): move rate limiter before body parser to count malformed requests ",
+          "state": "open",
+          "age_days": 108
+        },
+        {
+          "number": 14036,
+          "user": "interludedsdp-hub",
+          "title": "[GLM-5.3] Count malformed JSON in rate limiter before body parsing",
+          "state": "open",
+          "age_days": 8
+        },
+        {
+          "number": 14042,
+          "user": "worldflyingct",
+          "title": "[worldflyingct] Bug: Rate limiter should count malformed JSON before body parsin",
+          "state": "open",
+          "age_days": 2
+        }
+      ],
+      "dead_attempts": 2,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "SUSPICIOUS",
         "score": 30,
@@ -9783,13 +9981,13 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "repo pushed 22d ago",
-        "uncontested",
+        "responded recently",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "trap verdict SUSPICIOUS (wall requires CLEAN)",
-        "no responder signal on the thread"
+        "contested by 16 open PRs (> 1)"
       ]
     },
     {
@@ -9814,16 +10012,45 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "rust",
       "repo": "getdozer/dozer",
       "repo_archived": false,
-      "repo_last_push": null,
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
-      "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "repo_last_push": "2024-06-18",
+      "contested_prs": 4,
+      "contest_detail": [
+        {
+          "number": 2489,
+          "user": "Treasure520520",
+          "title": "feat(sql): lower IN subqueries into joins",
+          "state": "open",
+          "age_days": 224
+        },
+        {
+          "number": 2490,
+          "user": "Iineman2",
+          "title": "feat(sql): lower IN subqueries into joins",
+          "state": "open",
+          "age_days": 224
+        },
+        {
+          "number": 2494,
+          "user": "junn-dev",
+          "title": "fix: propagate NULL through IN list evaluation",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 2495,
+          "user": "NightVibes33",
+          "title": "feat(sql): support IN clauses in streaming SQL",
+          "state": "open",
+          "age_days": 216
+        }
+      ],
+      "dead_attempts": 2,
+      "merged_attempts": 1,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 2,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -9846,13 +10073,14 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "uncontested",
+        "responded recently",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "repo freshness unknown",
-        "no responder signal on the thread"
+        "1 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
+        "repo last push 917d ago (> 90d)",
+        "contested by 4 open PRs (> 1)"
       ]
     },
     {
@@ -9877,16 +10105,24 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "rust",
       "repo": "getdozer/dozer",
       "repo_archived": false,
-      "repo_last_push": null,
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
+      "repo_last_push": "2024-06-18",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 2503,
+          "user": "natemiller23",
+          "title": "Fix #1631: Create an Introductory Video for Dozer",
+          "state": "open",
+          "age_days": 175
+        }
+      ],
+      "dead_attempts": 1,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 3,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -9909,13 +10145,13 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "uncontested",
+        "responded recently",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "repo freshness unknown",
-        "no responder signal on the thread"
+        "repo last push 917d ago (> 90d)",
+        "1 open PR but 175d old (> 30d)"
       ]
     },
     {
@@ -9940,16 +10176,45 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "unknown",
+      "language": "rust",
       "repo": "getdozer/dozer",
       "repo_archived": false,
-      "repo_last_push": null,
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
+      "repo_last_push": "2024-06-18",
+      "contested_prs": 4,
+      "contest_detail": [
+        {
+          "number": 2492,
+          "user": "shaowei6",
+          "title": "Add LangChain vector sample",
+          "state": "open",
+          "age_days": 219
+        },
+        {
+          "number": 2508,
+          "user": "wanieldd",
+          "title": "docs: address issue #1690 (fixes #1690)",
+          "state": "open",
+          "age_days": 118
+        },
+        {
+          "number": 2511,
+          "user": "plurzs01",
+          "title": "add langchain vector sample",
+          "state": "open",
+          "age_days": 106
+        },
+        {
+          "number": 2516,
+          "user": "iprasen",
+          "title": "feat: add Dozer + LangChain + Vector RAG banking advisor sample (fixes #1690)",
+          "state": "open",
+          "age_days": 102
+        }
+      ],
+      "dead_attempts": 3,
       "merged_attempts": 0,
-      "maintainer_responded": false,
-      "maintainer_last_reply_age_days": null,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 59,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -9972,13 +10237,14 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "uncontested",
+        "responded recently",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "repo freshness unknown",
-        "no responder signal on the thread"
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 917d ago (> 90d)",
+        "contested by 4 open PRs (> 1)"
       ]
     },
     {
@@ -10006,10 +10272,32 @@
       "language": "javascript",
       "repo": "mohan-bee/curve",
       "repo_archived": false,
-      "repo_last_push": null,
-      "contested_prs": 0,
-      "contest_detail": [],
-      "dead_attempts": 0,
+      "repo_last_push": "2025-11-26",
+      "contested_prs": 3,
+      "contest_detail": [
+        {
+          "number": 12,
+          "user": "SyedHannanMehdi",
+          "title": "fix: UI refactor",
+          "state": "open",
+          "age_days": 268
+        },
+        {
+          "number": 14,
+          "user": "BinkyTwin",
+          "title": "Refactor Curve frontend UI",
+          "state": "open",
+          "age_days": 215
+        },
+        {
+          "number": 17,
+          "user": "satoshinakamoto666666",
+          "title": "feat(ui): responsive UI refactor across landing, auth, navbar, topic discovery, ",
+          "state": "open",
+          "age_days": 41
+        }
+      ],
+      "dead_attempts": 3,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 5,
@@ -10038,12 +10326,13 @@
       "bar_pass_reasons": [
         "trap scan CLEAN",
         "responded recently",
-        "uncontested",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "repo freshness unknown"
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 391d ago (> 90d)",
+        "contested by 3 open PRs (> 1)"
       ]
     },
     {
@@ -12763,7 +13052,7 @@
       "language": "rust",
       "repo": "getdozer/dozer",
       "repo_archived": false,
-      "repo_last_push": null,
+      "repo_last_push": "2024-06-18",
       "contested_prs": 16,
       "contest_detail": [
         {
@@ -12911,7 +13200,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "4 prior attempts died unmerged (battle scars, D7)",
-        "repo freshness unknown",
+        "repo last push 917d ago (> 90d)",
         "contested by 16 open PRs (> 1)"
       ]
     }
