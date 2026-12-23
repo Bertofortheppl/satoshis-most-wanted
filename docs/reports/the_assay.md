@@ -71,6 +71,8 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| PG-AGI | 1 | 0 | 0 | 0 | 0 |
+| speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
 | arakoodev | 3 | 0 | 0 | 1 | 1 |
 | javelin-anticheat | 1 | 0 | 0 | 0 | 0 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
@@ -83,13 +85,10 @@
 | mohan-bee | 1 | 0 | 0 | 1 | 1 |
 | tryabby | 1 | 0 | 0 | 1 | 1 |
 | highlight | 3 | 0 | 0 | 0 | 0 |
-| PG-AGI | 1 | 0 | 0 | 0 | 0 |
 | ClankerNation | 10 | 0 | 0 | 1 | 1 |
 | revertinc | 2 | 0 | 0 | 0 | 0 |
-| speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | WillSmithTE | 2 | 0 | 0 | 3 | 3 |
 | caley-io | 1 | 0 | 0 | 0 | 0 |
 | lablab-ai | 1 | 0 | 0 | 1 | 1 |
-| BAWES-Universe | 1 | 0 | 0 | 2 | 2 |
-| unknown | 0 | 0 | 0 | 264 | 264 |
+| unknown | 0 | 0 | 0 | 267 | 267 |

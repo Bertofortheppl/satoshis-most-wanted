@@ -5629,7 +5629,7 @@
       "language": "python",
       "repo": "lnbits/lnbits",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -5664,7 +5664,7 @@
         "purse 20000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -7988,6 +7988,354 @@
       ]
     },
     {
+      "id": "bounty_sweep-d4ab0569644f9ec1",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "PG-AGI/toingg-jarvis#13",
+      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
+      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "PG-AGI",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "PG-AGI/toingg-jarvis",
+      "repo_archived": false,
+      "repo_last_push": "2026-07-02",
+      "contested_prs": 14,
+      "contest_detail": [
+        {
+          "number": 60,
+          "user": "SyntaxHQDEV",
+          "title": "Add cross-platform release packaging",
+          "state": "open",
+          "age_days": 196
+        },
+        {
+          "number": 70,
+          "user": "MoonTree26",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 72,
+          "user": "JulianaIan2025",
+          "title": "Add verified native installers for Windows, Linux, and macOS",
+          "state": "open",
+          "age_days": 131
+        },
+        {
+          "number": 73,
+          "user": "ESTEBANTRAN",
+          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 123
+        },
+        {
+          "number": 75,
+          "user": "galmousselhassan-arch",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 107
+        },
+        {
+          "number": 84,
+          "user": "Gautham-AI-dev",
+          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
+          "state": "open",
+          "age_days": 87
+        },
+        {
+          "number": 86,
+          "user": "LuckyTurtleLabs",
+          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 70
+        },
+        {
+          "number": 88,
+          "user": "rohitkaswan",
+          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
+          "state": "open",
+          "age_days": 69
+        },
+        {
+          "number": 89,
+          "user": "isaacsamual994-lang",
+          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
+          "state": "open",
+          "age_days": 62
+        },
+        {
+          "number": 92,
+          "user": "khoap1220-hue",
+          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
+          "state": "open",
+          "age_days": 59
+        },
+        {
+          "number": 99,
+          "user": "hornsandhalos619",
+          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
+          "state": "open",
+          "age_days": 58
+        },
+        {
+          "number": 100,
+          "user": "robertlestak",
+          "title": "Add native installers for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 57
+        },
+        {
+          "number": 101,
+          "user": "maxwswann-ops",
+          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 56
+        },
+        {
+          "number": 102,
+          "user": "Kirilka4345",
+          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
+          "state": "open",
+          "age_days": 55
+        }
+      ],
+      "dead_attempts": 18,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "PG-AGI/toingg-jarvis",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:17Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "18 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 174d ago (> 90d)",
+        "contested by 14 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-ce2d9f0ca08517f9",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "speakers-in-tech/conference-data#11",
+      "title": "Add QCon to the conference data tracker",
+      "url": "https://github.com/speakers-in-tech/conference-data/issues/11",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "speakers-in-tech",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "unknown",
+      "repo": "speakers-in-tech/conference-data",
+      "repo_archived": false,
+      "repo_last_push": "2024-07-31",
+      "contested_prs": 15,
+      "contest_detail": [
+        {
+          "number": 282,
+          "user": "ziexess",
+          "title": "Add QCon to the conference data tracker",
+          "state": "open",
+          "age_days": 1331
+        },
+        {
+          "number": 288,
+          "user": "vinfinity7",
+          "title": "Added QCon to the conference data tracker ",
+          "state": "open",
+          "age_days": 1027
+        },
+        {
+          "number": 295,
+          "user": "vegapunk9527",
+          "title": "Add QCon conference data",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 299,
+          "user": "JYZ-LESLIE",
+          "title": "Add CodeMash, QCon, and Scala Days conference entries",
+          "state": "open",
+          "age_days": 225
+        },
+        {
+          "number": 300,
+          "user": "nguyenquockhang1610",
+          "title": "data: add QCon to conference tracker",
+          "state": "open",
+          "age_days": 225
+        },
+        {
+          "number": 319,
+          "user": "ayskobtw-lil",
+          "title": "Add QCon conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 320,
+          "user": "lukaIvanic",
+          "title": "Add QCon conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 323,
+          "user": "anoxb",
+          "title": "Add QCon and Scala Days conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 326,
+          "user": "wealthgameplan",
+          "title": "Add QCon conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 327,
+          "user": "arthurgervais",
+          "title": "Add CodeMash, QCon, and Scala Days conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 329,
+          "user": "Souvikdeb2612",
+          "title": "Add QCon conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 332,
+          "user": "AmanKishore",
+          "title": "Add CodeMash, QCon, and Scala Days conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 333,
+          "user": "artrmkr",
+          "title": "Add Scala Days conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 335,
+          "user": "artrmkr",
+          "title": "Add QCon conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 337,
+          "user": "junbuilds96",
+          "title": "Add QCon to conference data tracker",
+          "state": "open",
+          "age_days": 215
+        }
+      ],
+      "dead_attempts": 12,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 60,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "speakers-in-tech/conference-data",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:28Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "12 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 875d ago (> 90d)",
+        "contested by 15 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-dea3e21ea4b472bc",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -9124,12 +9472,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "outerbase/starbasedb",
@@ -10578,177 +10926,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-d4ab0569644f9ec1",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "PG-AGI/toingg-jarvis#13",
-      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
-      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "PG-AGI",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "PG-AGI/toingg-jarvis",
-      "repo_archived": false,
-      "repo_last_push": "2026-07-02",
-      "contested_prs": 14,
-      "contest_detail": [
-        {
-          "number": 60,
-          "user": "SyntaxHQDEV",
-          "title": "Add cross-platform release packaging",
-          "state": "open",
-          "age_days": 196
-        },
-        {
-          "number": 70,
-          "user": "MoonTree26",
-          "title": "Add cross-platform packaging workflow",
-          "state": "open",
-          "age_days": 169
-        },
-        {
-          "number": 72,
-          "user": "JulianaIan2025",
-          "title": "Add verified native installers for Windows, Linux, and macOS",
-          "state": "open",
-          "age_days": 131
-        },
-        {
-          "number": 73,
-          "user": "ESTEBANTRAN",
-          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 123
-        },
-        {
-          "number": 75,
-          "user": "galmousselhassan-arch",
-          "title": "Add cross-platform packaging workflow",
-          "state": "open",
-          "age_days": 107
-        },
-        {
-          "number": 84,
-          "user": "Gautham-AI-dev",
-          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
-          "state": "open",
-          "age_days": 87
-        },
-        {
-          "number": 86,
-          "user": "LuckyTurtleLabs",
-          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 70
-        },
-        {
-          "number": 88,
-          "user": "rohitkaswan",
-          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
-          "state": "open",
-          "age_days": 69
-        },
-        {
-          "number": 89,
-          "user": "isaacsamual994-lang",
-          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
-          "state": "open",
-          "age_days": 62
-        },
-        {
-          "number": 92,
-          "user": "khoap1220-hue",
-          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
-          "state": "open",
-          "age_days": 59
-        },
-        {
-          "number": 99,
-          "user": "hornsandhalos619",
-          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
-          "state": "open",
-          "age_days": 58
-        },
-        {
-          "number": 100,
-          "user": "robertlestak",
-          "title": "Add native installers for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 57
-        },
-        {
-          "number": 101,
-          "user": "maxwswann-ops",
-          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 56
-        },
-        {
-          "number": 102,
-          "user": "Kirilka4345",
-          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
-          "state": "open",
-          "age_days": 55
-        }
-      ],
-      "dead_attempts": 18,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 6,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "PG-AGI/toingg-jarvis",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:17Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "18 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 174d ago (> 90d)",
-        "contested by 14 open PRs (> 1)"
-      ]
-    },
-    {
       "id": "bounty_sweep-2d7e4e0b5675db4b",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11103,183 +11280,6 @@
         "no sats purse (negotiable/unknown)",
         "9 prior attempts died unmerged (battle scars, D7)",
         "repo last push 625d ago (> 90d)",
-        "contested by 15 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-ce2d9f0ca08517f9",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "speakers-in-tech/conference-data#11",
-      "title": "Add QCon to the conference data tracker",
-      "url": "https://github.com/speakers-in-tech/conference-data/issues/11",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "speakers-in-tech",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "unknown",
-      "repo": "speakers-in-tech/conference-data",
-      "repo_archived": false,
-      "repo_last_push": "2024-07-31",
-      "contested_prs": 15,
-      "contest_detail": [
-        {
-          "number": 282,
-          "user": "ziexess",
-          "title": "Add QCon to the conference data tracker",
-          "state": "open",
-          "age_days": 1331
-        },
-        {
-          "number": 288,
-          "user": "vinfinity7",
-          "title": "Added QCon to the conference data tracker ",
-          "state": "open",
-          "age_days": 1027
-        },
-        {
-          "number": 295,
-          "user": "vegapunk9527",
-          "title": "Add QCon conference data",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 299,
-          "user": "JYZ-LESLIE",
-          "title": "Add CodeMash, QCon, and Scala Days conference entries",
-          "state": "open",
-          "age_days": 225
-        },
-        {
-          "number": 300,
-          "user": "nguyenquockhang1610",
-          "title": "data: add QCon to conference tracker",
-          "state": "open",
-          "age_days": 225
-        },
-        {
-          "number": 319,
-          "user": "ayskobtw-lil",
-          "title": "Add QCon conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 320,
-          "user": "lukaIvanic",
-          "title": "Add QCon conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 323,
-          "user": "anoxb",
-          "title": "Add QCon and Scala Days conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 326,
-          "user": "wealthgameplan",
-          "title": "Add QCon conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 327,
-          "user": "arthurgervais",
-          "title": "Add CodeMash, QCon, and Scala Days conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 329,
-          "user": "Souvikdeb2612",
-          "title": "Add QCon conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 332,
-          "user": "AmanKishore",
-          "title": "Add CodeMash, QCon, and Scala Days conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 333,
-          "user": "artrmkr",
-          "title": "Add Scala Days conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 335,
-          "user": "artrmkr",
-          "title": "Add QCon conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 337,
-          "user": "junbuilds96",
-          "title": "Add QCon to conference data tracker",
-          "state": "open",
-          "age_days": 215
-        }
-      ],
-      "dead_attempts": 12,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 60,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "speakers-in-tech/conference-data",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:28Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "12 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 875d ago (> 90d)",
         "contested by 15 open PRs (> 1)"
       ]
     },
@@ -12729,132 +12729,6 @@
         "2 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
         "6 prior attempts died unmerged (battle scars, D7)",
         "contested by 18 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-224203dd594a266d",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "BAWES-Universe/workadventure-universe#1",
-      "title": "\ud83d\udcf1 Epic: BAWES Universe Mobile App (Android + iOS)",
-      "url": "https://github.com/BAWES-Universe/workadventure-universe/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "BAWES-Universe",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "BAWES-Universe/workadventure-universe",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-23",
-      "contested_prs": 7,
-      "contest_detail": [
-        {
-          "number": 6,
-          "user": "souf92i",
-          "title": "Add Universe PWA branding",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 18,
-          "user": "businesscurry123",
-          "title": "Fix Universe CI/CD pipeline test and deploy handoff",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 21,
-          "user": "ScottShao",
-          "title": "feat(android): add mobile shell and Play internal-track workflow",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 22,
-          "user": "ScottShao",
-          "title": "feat(ios): add mobile shell and TestFlight workflow",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 23,
-          "user": "ScottShao",
-          "title": "fix(mobile): hide screen sharing in native webviews",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 397,
-          "user": "massmarketconsumer-arch",
-          "title": "feat(pwa): add Universe PWA branding, manifest and icons",
-          "state": "open",
-          "age_days": 102
-        },
-        {
-          "number": 1106,
-          "user": "RaulTecRox",
-          "title": "feat(mobile): BAWES Universe mobile client architecture and delivery blueprint",
-          "state": "open",
-          "age_days": 67
-        }
-      ],
-      "dead_attempts": 8,
-      "merged_attempts": 4,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 14,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "2,347 PRs / 1 stars / 27 of last 30 merged",
-            "rule": "VOLUME_NO_RECEPTION",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "Huge PR volume, almost no audience",
-            "why": "2,347 PR numbers issued against 1 stars (2347.0:1). Real projects attract readers roughly in proportion to contributors."
-          }
-        ],
-        "target": "BAWES-Universe/workadventure-universe",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:44Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          ".github/copilot-instructions.md",
-          "SECURITY.md",
-          "issue #2346"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 0d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "4 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "8 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "contested by 7 open PRs (> 1)"
       ]
     },
     {
