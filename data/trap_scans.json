@@ -778,8 +778,8 @@
     "verdict": "CLEAN"
   },
   "outerbase/starbasedb": {
-    "checked_at": "2026-12-15T12:05:54Z",
-    "checked_date": "2026-12-15",
+    "checked_at": "2026-12-23T05:44:48Z",
+    "checked_date": "2026-12-23",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md"
