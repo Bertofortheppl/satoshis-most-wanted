@@ -6406,7 +6406,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -6437,7 +6437,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6471,7 +6471,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6502,7 +6502,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6665,7 +6665,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -6704,7 +6704,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -6803,7 +6803,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6834,7 +6834,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6932,7 +6932,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6963,7 +6963,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7136,7 +7136,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-22",
+      "repo_last_push": "2026-12-23",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -7167,7 +7167,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7988,16 +7988,16 @@
       ]
     },
     {
-      "id": "bounty_sweep-d4ab0569644f9ec1",
+      "id": "bounty_sweep-ba311ccebe490ba5",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "PG-AGI/toingg-jarvis#13",
-      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
-      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
+      "external_id": "flydelabs/flyde#112",
+      "title": "Broken imports after moving files",
+      "url": "https://github.com/flydelabs/flyde/issues/112",
       "kind": "unranked",
       "sats": null,
       "escrow": null,
-      "rewarder": "PG-AGI",
+      "rewarder": "flydelabs",
       "claim_mechanics": {
         "steps": [
           "Wild listings: terms are whatever the issue says \u2014 read every",
@@ -8009,115 +8009,257 @@
         "negotiated": false,
         "paying_schedule": false
       },
-      "language": "python",
-      "repo": "PG-AGI/toingg-jarvis",
+      "language": "typescript",
+      "repo": "flydelabs/flyde",
       "repo_archived": false,
-      "repo_last_push": "2026-07-02",
-      "contested_prs": 14,
+      "repo_last_push": "2025-07-27",
+      "contested_prs": 16,
       "contest_detail": [
         {
-          "number": 60,
-          "user": "SyntaxHQDEV",
-          "title": "Add cross-platform release packaging",
+          "number": 256,
+          "user": "maoshuorz",
+          "title": "fix: update import paths when .flyde files are moved or renamed",
           "state": "open",
-          "age_days": 196
+          "age_days": 291
         },
         {
-          "number": 70,
-          "user": "MoonTree26",
-          "title": "Add cross-platform packaging workflow",
+          "number": 259,
+          "user": "abisheik687",
+          "title": "Fix moved flow relative import resolution",
           "state": "open",
-          "age_days": 169
+          "age_days": 231
         },
         {
-          "number": 72,
-          "user": "JulianaIan2025",
-          "title": "Add verified native installers for Windows, Linux, and macOS",
+          "number": 260,
+          "user": "nexiumbiz-debug",
+          "title": "Keep Flyde imports working after file moves",
           "state": "open",
-          "age_days": 131
+          "age_days": 228
         },
         {
-          "number": 73,
-          "user": "ESTEBANTRAN",
-          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
+          "number": 261,
+          "user": "prashanthnimmagadda",
+          "title": "fix: resolve moved visual node imports",
           "state": "open",
-          "age_days": 123
+          "age_days": 227
         },
         {
-          "number": 75,
-          "user": "galmousselhassan-arch",
-          "title": "Add cross-platform packaging workflow",
+          "number": 263,
+          "user": "ldthang0612",
+          "title": "fix(vscode): update Flyde imports after file moves",
+          "state": "open",
+          "age_days": 224
+        },
+        {
+          "number": 266,
+          "user": "dukunline-cyber",
+          "title": "fix(vscode): rewrite .flyde imports on file rename/move (#112)",
+          "state": "open",
+          "age_days": 221
+        },
+        {
+          "number": 267,
+          "user": "nam157",
+          "title": "fix(vscode): keep Flyde imports working after file moves",
+          "state": "open",
+          "age_days": 218
+        },
+        {
+          "number": 268,
+          "user": "ajjucoder",
+          "title": "Fix local Flyde imports after file moves",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 269,
+          "user": "Entr0zy",
+          "title": "Update Flyde imports after file rename",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 270,
+          "user": "SeanCordovaGit",
+          "title": "Resolve moved local node imports",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 271,
+          "user": "Catnap7",
+          "title": "Fix moved local Flyde imports",
+          "state": "open",
+          "age_days": 215
+        },
+        {
+          "number": 273,
+          "user": "jeremymu1506-prog",
+          "title": "fix(vscode): update local node paths after file moves",
+          "state": "open",
+          "age_days": 134
+        },
+        {
+          "number": 274,
+          "user": "MyTH-zyxeon",
+          "title": "fix: preserve flow references across VS Code file moves",
           "state": "open",
           "age_days": 107
         },
         {
-          "number": 84,
-          "user": "Gautham-AI-dev",
-          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
+          "number": 275,
+          "user": "andrewscar34-ux",
+          "title": "fix(vscode): update Flyde imports when files move",
           "state": "open",
-          "age_days": 87
+          "age_days": 107
         },
         {
-          "number": 86,
-          "user": "LuckyTurtleLabs",
-          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
+          "number": 276,
+          "user": "JoaquinBatser",
+          "title": "Update local flow imports before VS Code file and folder moves",
           "state": "open",
-          "age_days": 70
+          "age_days": 107
         },
         {
-          "number": 88,
-          "user": "rohitkaswan",
-          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
+          "number": 277,
+          "user": "BreakYukino",
+          "title": "Preserve local flow imports when files or folders move in VS Code",
           "state": "open",
-          "age_days": 69
-        },
-        {
-          "number": 89,
-          "user": "isaacsamual994-lang",
-          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
-          "state": "open",
-          "age_days": 62
-        },
-        {
-          "number": 92,
-          "user": "khoap1220-hue",
-          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
-          "state": "open",
-          "age_days": 59
-        },
-        {
-          "number": 99,
-          "user": "hornsandhalos619",
-          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
-          "state": "open",
-          "age_days": 58
-        },
-        {
-          "number": 100,
-          "user": "robertlestak",
-          "title": "Add native installers for Windows, Linux and macOS",
-          "state": "open",
-          "age_days": 57
-        },
-        {
-          "number": 101,
-          "user": "maxwswann-ops",
-          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
-          "state": "open",
-          "age_days": 56
-        },
-        {
-          "number": 102,
-          "user": "Kirilka4345",
-          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
-          "state": "open",
-          "age_days": 55
+          "age_days": 106
         }
       ],
-      "dead_attempts": 18,
+      "dead_attempts": 3,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 0,
+      "maintainer_last_reply_age_days": 71,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "flydelabs/flyde",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:32Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "CLAUDE.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "3 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 514d ago (> 90d)",
+        "last reply 71d ago (> 60d)",
+        "contested by 16 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-dea3e21ea4b472bc",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "arakoodev/EdgeChains#290",
+      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
+      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "arakoodev",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "arakoodev/EdgeChains",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-27",
+      "contested_prs": 9,
+      "contest_detail": [
+        {
+          "number": 434,
+          "user": "maoshuorz",
+          "title": "feat: AWS Comprehend PII redaction utility for JS SDK",
+          "state": "open",
+          "age_days": 291
+        },
+        {
+          "number": 444,
+          "user": "juandirahelia-a11y",
+          "title": "feat: implement AWS Comprehend PII redaction utility #290",
+          "state": "open",
+          "age_days": 265
+        },
+        {
+          "number": 448,
+          "user": "alihani714",
+          "title": "feat: add AWS Comprehend PII redaction utility",
+          "state": "open",
+          "age_days": 257
+        },
+        {
+          "number": 454,
+          "user": "tarai-dl",
+          "title": "feat: integrate AWS Comprehend as a PII redaction utility (#290)",
+          "state": "open",
+          "age_days": 250
+        },
+        {
+          "number": 457,
+          "user": "atecnoco-arch",
+          "title": "feat(pii-redactor): Integrate AWS Comprehend RxJS Middleware + Repo Audit",
+          "state": "open",
+          "age_days": 247
+        },
+        {
+          "number": 459,
+          "user": "l8888888",
+          "title": "feat: AWS Comprehend PII redaction integration (#290)",
+          "state": "open",
+          "age_days": 246
+        },
+        {
+          "number": 461,
+          "user": "Pearltechie",
+          "title": "feat: integrate AWS Comprehend as a chainable PII redactor ",
+          "state": "open",
+          "age_days": 244
+        },
+        {
+          "number": 465,
+          "user": "alceops",
+          "title": "Add AWS Comprehend PII redaction utility",
+          "state": "open",
+          "age_days": 242
+        },
+        {
+          "number": 474,
+          "user": "apollo-jpg",
+          "title": "feat(js): add AWS Comprehend prompt redactor",
+          "state": "open",
+          "age_days": 226
+        }
+      ],
+      "dead_attempts": 3,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 208,
       "trap": {
         "verdict": "CAUTION",
         "score": 15,
@@ -8131,11 +8273,10 @@
             "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
-        "target": "PG-AGI/toingg-jarvis",
+        "target": "arakoodev/EdgeChains",
         "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:17Z",
+        "checked_at": "2026-12-22T06:19:49Z",
         "checked_files": [
-          "CONTRIBUTING.md",
           "README.md"
         ]
       },
@@ -8147,15 +8288,15 @@
       "schema_version": 1,
       "door": "tracked",
       "bar_pass_reasons": [
-        "responded recently",
+        "repo pushed 26d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "18 prior attempts died unmerged (battle scars, D7)",
+        "3 prior attempts died unmerged (battle scars, D7)",
         "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 174d ago (> 90d)",
-        "contested by 14 open PRs (> 1)"
+        "last reply 208d ago (> 60d)",
+        "contested by 9 open PRs (> 1)"
       ]
     },
     {
@@ -8336,12 +8477,182 @@
       ]
     },
     {
-      "id": "bounty_sweep-dea3e21ea4b472bc",
+      "id": "bounty_sweep-deebe910a484505f",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "arakoodev/EdgeChains#290",
-      "title": "BOUNTY: integrate AWS Comprehend as a utility to redact data",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/290",
+      "external_id": "speakers-in-tech/conference-data#10",
+      "title": "Add CodeMash to the conference data tracker",
+      "url": "https://github.com/speakers-in-tech/conference-data/issues/10",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "speakers-in-tech",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "unknown",
+      "repo": "speakers-in-tech/conference-data",
+      "repo_archived": false,
+      "repo_last_push": "2024-07-31",
+      "contested_prs": 14,
+      "contest_detail": [
+        {
+          "number": 289,
+          "user": "vinfinity7",
+          "title": "codemash details added",
+          "state": "open",
+          "age_days": 1027
+        },
+        {
+          "number": 293,
+          "user": "akay41024",
+          "title": "fix/10 codemash details add to the dataset #10",
+          "state": "open",
+          "age_days": 875
+        },
+        {
+          "number": 294,
+          "user": "vegapunk9527",
+          "title": "Add CodeMash conference data",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 298,
+          "user": "SlaVKsVolks",
+          "title": "Add CodeMash to conference data",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 299,
+          "user": "JYZ-LESLIE",
+          "title": "Add CodeMash, QCon, and Scala Days conference entries",
+          "state": "open",
+          "age_days": 225
+        },
+        {
+          "number": 301,
+          "user": "nguyenquockhang1610",
+          "title": "data: add CodeMash and ScalaDays",
+          "state": "open",
+          "age_days": 225
+        },
+        {
+          "number": 302,
+          "user": "haocyan0723-code",
+          "title": "Add CodeMash conference data",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 318,
+          "user": "ayskobtw-lil",
+          "title": "Add CodeMash conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 324,
+          "user": "lukaIvanic",
+          "title": "Add CodeMash conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 327,
+          "user": "arthurgervais",
+          "title": "Add CodeMash, QCon, and Scala Days conference data",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 332,
+          "user": "AmanKishore",
+          "title": "Add CodeMash, QCon, and Scala Days conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 333,
+          "user": "artrmkr",
+          "title": "Add Scala Days conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 334,
+          "user": "artrmkr",
+          "title": "Add CodeMash conference data",
+          "state": "open",
+          "age_days": 216
+        },
+        {
+          "number": 336,
+          "user": "junbuilds96",
+          "title": "Add CodeMash to conference data tracker",
+          "state": "open",
+          "age_days": 215
+        }
+      ],
+      "dead_attempts": 11,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 93,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "speakers-in-tech/conference-data",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:28Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "11 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 875d ago (> 90d)",
+        "last reply 93d ago (> 60d)",
+        "contested by 14 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-a0cb8a161eab08b6",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "arakoodev/EdgeChains#273",
+      "title": "BOUNTY: add support for qdrant vector database in javascript sdk",
+      "url": "https://github.com/arakoodev/EdgeChains/issues/273",
       "kind": "unranked",
       "sats": null,
       "escrow": null,
@@ -8361,68 +8672,329 @@
       "repo": "arakoodev/EdgeChains",
       "repo_archived": false,
       "repo_last_push": "2026-11-27",
-      "contested_prs": 9,
+      "contested_prs": 14,
       "contest_detail": [
         {
-          "number": 434,
+          "number": 420,
+          "user": "Somnath-Mishra",
+          "title": "BOUNTY #273: add support for qdrant vector database in javascript sdk",
+          "state": "open",
+          "age_days": 720
+        },
+        {
+          "number": 433,
           "user": "maoshuorz",
-          "title": "feat: AWS Comprehend PII redaction utility for JS SDK",
+          "title": "feat(vector-db): add Qdrant vector database support",
           "state": "open",
           "age_days": 291
         },
         {
-          "number": 444,
-          "user": "juandirahelia-a11y",
-          "title": "feat: implement AWS Comprehend PII redaction utility #290",
-          "state": "open",
-          "age_days": 265
-        },
-        {
-          "number": 448,
-          "user": "alihani714",
-          "title": "feat: add AWS Comprehend PII redaction utility",
-          "state": "open",
-          "age_days": 257
-        },
-        {
-          "number": 454,
+          "number": 456,
           "user": "tarai-dl",
-          "title": "feat: integrate AWS Comprehend as a PII redaction utility (#290)",
+          "title": "feat: add Qdrant vector database client for JavaScript SDK (#273)",
           "state": "open",
-          "age_days": 250
+          "age_days": 248
         },
         {
-          "number": 457,
-          "user": "atecnoco-arch",
-          "title": "feat(pii-redactor): Integrate AWS Comprehend RxJS Middleware + Repo Audit",
+          "number": 463,
+          "user": "alceops",
+          "title": "Add Qdrant vector database client",
           "state": "open",
-          "age_days": 247
+          "age_days": 243
         },
         {
-          "number": 459,
+          "number": 464,
+          "user": "moluscorichman-oss",
+          "title": "feat: add Qdrant vector database client",
+          "state": "open",
+          "age_days": 243
+        },
+        {
+          "number": 469,
+          "user": "frankyueng12",
+          "title": "Add Qdrant support to vector-db package",
+          "state": "open",
+          "age_days": 229
+        },
+        {
+          "number": 470,
+          "user": "mySebbe",
+          "title": "Add Qdrant REST support to vector-db SDK",
+          "state": "open",
+          "age_days": 227
+        },
+        {
+          "number": 472,
+          "user": "jchatelet",
+          "title": "Add Qdrant vector database support",
+          "state": "open",
+          "age_days": 227
+        },
+        {
+          "number": 473,
+          "user": "apollo-jpg",
+          "title": "feat(js): add qdrant vector database client",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 478,
+          "user": "Recoveredd",
+          "title": "Add Qdrant vector database support",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 479,
+          "user": "HunterCML",
+          "title": "Add Qdrant vector database client",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 484,
+          "user": "milesfeldstein",
+          "title": "Add Qdrant vector database client",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 485,
+          "user": "FlyawayDL",
+          "title": "Add Qdrant vector database client",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 488,
+          "user": "richboyneedcash",
+          "title": "Add Qdrant vector database support",
+          "state": "open",
+          "age_days": 225
+        }
+      ],
+      "dead_attempts": 4,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 206,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "arakoodev/EdgeChains",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:19:49Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "repo pushed 26d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "4 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "last reply 206d ago (> 60d)",
+        "contested by 14 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-560400be06557283",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "tryabby/abby#68",
+      "title": "Vue Integration",
+      "url": "https://github.com/tryabby/abby/issues/68",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "tryabby",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "tryabby/abby",
+      "repo_archived": false,
+      "repo_last_push": "2025-07-24",
+      "contested_prs": 7,
+      "contest_detail": [
+        {
+          "number": 141,
+          "user": "feliciien",
+          "title": "feat: Add Vue integration for Abby with feature parity to React",
+          "state": "open",
+          "age_days": 937
+        },
+        {
+          "number": 167,
+          "user": "asd55667",
+          "title": "feat: add vue integration",
+          "state": "open",
+          "age_days": 772
+        },
+        {
+          "number": 179,
+          "user": "godd-ctrl",
+          "title": "feat: add Vue integration package",
+          "state": "open",
+          "age_days": 233
+        },
+        {
+          "number": 181,
+          "user": "Iineman2",
+          "title": "Add Vue integration package",
+          "state": "open",
+          "age_days": 226
+        },
+        {
+          "number": 189,
+          "user": "fadhelcarlos",
+          "title": "feat: add @tryabby/vue integration (#68)",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 190,
+          "user": "mini0n-ai",
+          "title": "feat(vue): implement @tryabby/vue integration package (#68)",
+          "state": "open",
+          "age_days": 109
+        },
+        {
+          "number": 191,
+          "user": "agoratap",
+          "title": "feat(vue): add @tryabby/vue integration",
+          "state": "open",
+          "age_days": 88
+        }
+      ],
+      "dead_attempts": 6,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 46,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "tryabby/abby",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:08Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "6 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 517d ago (> 90d)",
+        "contested by 7 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-96b6e127c6a6387c",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "arakoodev/EdgeChains#279",
+      "title": "BOUNTY: add support for Google Palm2 API in javascript/typescript",
+      "url": "https://github.com/arakoodev/EdgeChains/issues/279",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "arakoodev",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "javascript",
+      "repo": "arakoodev/EdgeChains",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-27",
+      "contested_prs": 6,
+      "contest_detail": [
+        {
+          "number": 432,
+          "user": "Myopes",
+          "title": "feat: add Palm2/Gemini API support (#279)",
+          "state": "open",
+          "age_days": 292
+        },
+        {
+          "number": 435,
+          "user": "maoshuorz",
+          "title": "feat: complete Gemini API support with types, tests, and jsonnet example",
+          "state": "open",
+          "age_days": 291
+        },
+        {
+          "number": 451,
+          "user": "Samir-atra",
+          "title": "feat: add Google PaLM 2 (Bison) API support #279",
+          "state": "open",
+          "age_days": 253
+        },
+        {
+          "number": 460,
           "user": "l8888888",
-          "title": "feat: AWS Comprehend PII redaction integration (#290)",
+          "title": "Add Palm2-compatible Google AI provider",
           "state": "open",
           "age_days": 246
         },
         {
-          "number": 461,
-          "user": "Pearltechie",
-          "title": "feat: integrate AWS Comprehend as a chainable PII redactor ",
-          "state": "open",
-          "age_days": 244
-        },
-        {
-          "number": 465,
+          "number": 466,
           "user": "alceops",
-          "title": "Add AWS Comprehend PII redaction utility",
+          "title": "Add Google PaLM2 API support",
           "state": "open",
           "age_days": 242
         },
         {
-          "number": 474,
+          "number": 475,
           "user": "apollo-jpg",
-          "title": "feat(js): add AWS Comprehend prompt redactor",
+          "title": "feat(js): add Google PaLM2 API client",
           "state": "open",
           "age_days": 226
         }
@@ -8430,7 +9002,7 @@
       "dead_attempts": 3,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 208,
+      "maintainer_last_reply_age_days": 71,
       "trap": {
         "verdict": "CAUTION",
         "score": 15,
@@ -8466,8 +9038,478 @@
         "no sats purse (negotiable/unknown)",
         "3 prior attempts died unmerged (battle scars, D7)",
         "trap verdict CAUTION (wall requires CLEAN)",
-        "last reply 208d ago (> 60d)",
-        "contested by 9 open PRs (> 1)"
+        "last reply 71d ago (> 60d)",
+        "contested by 6 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-6ba66333394cbdf2",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "onyx-dot-app/onyx#2281",
+      "title": "Jira Service Management Connector",
+      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "onyx-dot-app",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "onyx-dot-app/onyx",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-23",
+      "contested_prs": 1,
+      "contest_detail": [
+        {
+          "number": 8557,
+          "user": "jefferteleco",
+          "title": "feat: Add Jira Service Management Connector",
+          "state": "open",
+          "age_days": 308
+        }
+      ],
+      "dead_attempts": 6,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 279,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "onyx-dot-app/onyx",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:19:56Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "AGENTS.md",
+          "CLAUDE.md",
+          "SECURITY.md",
+          "issue #20172",
+          "issue #20171",
+          "issue #20170"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 0d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "6 prior attempts died unmerged (battle scars, D7)",
+        "last reply 279d ago (> 60d)",
+        "1 open PR but 308d old (> 30d)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-f16d67207ab6f9de",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
+      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "madin-ll",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "madin-ll/bounty-pipeline-e2e-verify",
+      "repo_archived": false,
+      "repo_last_push": "2026-11-24",
+      "contested_prs": 23,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "madin-ll",
+          "title": "Support days (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 29
+        },
+        {
+          "number": 4,
+          "user": "ufo1898",
+          "title": "fix: parse the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 29
+        },
+        {
+          "number": 5,
+          "user": "boduanding",
+          "title": "fix: support the 'd' (day) unit in parse_duration",
+          "state": "open",
+          "age_days": 28
+        },
+        {
+          "number": 7,
+          "user": "wanjongyang-oss",
+          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 28
+        },
+        {
+          "number": 8,
+          "user": "noodluismx",
+          "title": "feat: fix parse_duration to handle days correctly (#1)",
+          "state": "open",
+          "age_days": 28
+        },
+        {
+          "number": 9,
+          "user": "agentcolosseum",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 27
+        },
+        {
+          "number": 10,
+          "user": "braintrust-agent",
+          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
+          "state": "open",
+          "age_days": 27
+        },
+        {
+          "number": 11,
+          "user": "AidenChan2025",
+          "title": "fix: support days (d) unit in parse_duration (#1)",
+          "state": "open",
+          "age_days": 26
+        },
+        {
+          "number": 12,
+          "user": "L1h7uu",
+          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
+          "state": "open",
+          "age_days": 25
+        },
+        {
+          "number": 13,
+          "user": "zzy35150310",
+          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
+          "state": "open",
+          "age_days": 24
+        },
+        {
+          "number": 14,
+          "user": "ChewyKyoko",
+          "title": "fix: support days in duration parsing",
+          "state": "open",
+          "age_days": 24
+        },
+        {
+          "number": 17,
+          "user": "Thalassa09",
+          "title": "fix(duration): add missing days (d) unit (closes #1)",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 18,
+          "user": "duongtuan6598",
+          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 19,
+          "user": "Hood2012",
+          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
+          "state": "open",
+          "age_days": 22
+        },
+        {
+          "number": 24,
+          "user": "ggwuat-afk",
+          "title": "Fix parse_duration to support the days (d) unit",
+          "state": "open",
+          "age_days": 19
+        },
+        {
+          "number": 25,
+          "user": "mnn590086-prog",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 19
+        },
+        {
+          "number": 26,
+          "user": "methakon",
+          "title": "fix: add missing days (d) unit to duration parser",
+          "state": "open",
+          "age_days": 18
+        },
+        {
+          "number": 27,
+          "user": "ky8402-rgb",
+          "title": "fix: add support for 'd' (days) unit in parse_duration",
+          "state": "open",
+          "age_days": 17
+        },
+        {
+          "number": 29,
+          "user": "kevenwendel98-prog",
+          "title": "Count day units in parse_duration",
+          "state": "open",
+          "age_days": 15
+        },
+        {
+          "number": 30,
+          "user": "alisayfeddine",
+          "title": "fix: parse_duration drops the days (d) unit",
+          "state": "open",
+          "age_days": 14
+        },
+        {
+          "number": 33,
+          "user": "YASH69uahsg",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 12
+        },
+        {
+          "number": 34,
+          "user": "aoodiakdiro0001-ops",
+          "title": "fix: support the day (d) unit in parse_duration",
+          "state": "open",
+          "age_days": 7
+        },
+        {
+          "number": 35,
+          "user": "SonmezKaysar",
+          "title": "Fix parse_duration dropping the days (d) unit",
+          "state": "open",
+          "age_days": 7
+        }
+      ],
+      "dead_attempts": 5,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "madin-ll/bounty-pipeline-e2e-verify",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-18T00:20:59Z",
+        "checked_files": []
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 29d ago",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "5 prior attempts died unmerged (battle scars, D7)",
+        "contested by 23 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-d4ab0569644f9ec1",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "PG-AGI/toingg-jarvis#13",
+      "title": "[Feature]:  Cross-platform packaging and native installers for Windows, Linux, and macOS",
+      "url": "https://github.com/PG-AGI/toingg-jarvis/issues/13",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "PG-AGI",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "python",
+      "repo": "PG-AGI/toingg-jarvis",
+      "repo_archived": false,
+      "repo_last_push": "2026-07-02",
+      "contested_prs": 14,
+      "contest_detail": [
+        {
+          "number": 60,
+          "user": "SyntaxHQDEV",
+          "title": "Add cross-platform release packaging",
+          "state": "open",
+          "age_days": 196
+        },
+        {
+          "number": 70,
+          "user": "MoonTree26",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 72,
+          "user": "JulianaIan2025",
+          "title": "Add verified native installers for Windows, Linux, and macOS",
+          "state": "open",
+          "age_days": 131
+        },
+        {
+          "number": 73,
+          "user": "ESTEBANTRAN",
+          "title": "feat: add native packaging pipelines for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 123
+        },
+        {
+          "number": 75,
+          "user": "galmousselhassan-arch",
+          "title": "Add cross-platform packaging workflow",
+          "state": "open",
+          "age_days": 107
+        },
+        {
+          "number": 84,
+          "user": "Gautham-AI-dev",
+          "title": "feat(packaging): Windows installer slice (PyInstaller + Inno + GHA) for #13",
+          "state": "open",
+          "age_days": 87
+        },
+        {
+          "number": 86,
+          "user": "LuckyTurtleLabs",
+          "title": "[Feature]:  Cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 70
+        },
+        {
+          "number": 88,
+          "user": "rohitkaswan",
+          "title": "Fix #13: [Feature]:  Cross-platform packaging and native installers f",
+          "state": "open",
+          "age_days": 69
+        },
+        {
+          "number": 89,
+          "user": "isaacsamual994-lang",
+          "title": "feat(packaging): native Windows/Linux/macOS installers with CI (#13)",
+          "state": "open",
+          "age_days": 62
+        },
+        {
+          "number": 92,
+          "user": "khoap1220-hue",
+          "title": "feat(installers): add cross-platform native installers (.exe, .deb, .dmg) and re",
+          "state": "open",
+          "age_days": 59
+        },
+        {
+          "number": 99,
+          "user": "hornsandhalos619",
+          "title": "feat(packaging): add cross-platform build scripts, native installers, and CI rel",
+          "state": "open",
+          "age_days": 58
+        },
+        {
+          "number": 100,
+          "user": "robertlestak",
+          "title": "Add native installers for Windows, Linux and macOS",
+          "state": "open",
+          "age_days": 57
+        },
+        {
+          "number": 101,
+          "user": "maxwswann-ops",
+          "title": "feat(installers): add cross-platform packaging and native installers for Windows",
+          "state": "open",
+          "age_days": 56
+        },
+        {
+          "number": 102,
+          "user": "Kirilka4345",
+          "title": "feat(packaging): add cross-platform PyInstaller builder, native manifests, and t",
+          "state": "open",
+          "age_days": 55
+        }
+      ],
+      "dead_attempts": 18,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CAUTION",
+        "score": 15,
+        "rules": [
+          {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
+            "rule": "NOTHING_EVER_MERGES",
+            "severity": 15,
+            "source": "repo metadata",
+            "title": "No recently-closed pull request was merged",
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
+          }
+        ],
+        "target": "PG-AGI/toingg-jarvis",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:17Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "18 prior attempts died unmerged (battle scars, D7)",
+        "trap verdict CAUTION (wall requires CLEAN)",
+        "repo last push 174d ago (> 90d)",
+        "contested by 14 open PRs (> 1)"
       ]
     },
     {
@@ -8783,228 +9825,6 @@
         "8 prior attempts died unmerged (battle scars, D7)",
         "repo last push 492d ago (> 90d)",
         "contested by 36 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-f16d67207ab6f9de",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "madin-ll/bounty-pipeline-e2e-verify#1",
-      "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-      "url": "https://github.com/madin-ll/bounty-pipeline-e2e-verify/issues/1",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "madin-ll",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "madin-ll/bounty-pipeline-e2e-verify",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-24",
-      "contested_prs": 23,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "madin-ll",
-          "title": "Support days (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 29
-        },
-        {
-          "number": 4,
-          "user": "ufo1898",
-          "title": "fix: parse the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 29
-        },
-        {
-          "number": 5,
-          "user": "boduanding",
-          "title": "fix: support the 'd' (day) unit in parse_duration",
-          "state": "open",
-          "age_days": 28
-        },
-        {
-          "number": 7,
-          "user": "wanjongyang-oss",
-          "title": "Fix #1: \ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 28
-        },
-        {
-          "number": 8,
-          "user": "noodluismx",
-          "title": "feat: fix parse_duration to handle days correctly (#1)",
-          "state": "open",
-          "age_days": 28
-        },
-        {
-          "number": 9,
-          "user": "agentcolosseum",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 27
-        },
-        {
-          "number": 10,
-          "user": "braintrust-agent",
-          "title": "fix: Add a new entry for the 'd' unit in the _UNITS dictionary and update the te",
-          "state": "open",
-          "age_days": 27
-        },
-        {
-          "number": 11,
-          "user": "AidenChan2025",
-          "title": "fix: support days (d) unit in parse_duration (#1)",
-          "state": "open",
-          "age_days": 26
-        },
-        {
-          "number": 12,
-          "user": "L1h7uu",
-          "title": "fix: resolve #1 ([madin-ll/bounty-pipeline-e2e-verify#1] \ud83d\udc8e Bounty $50: parse_dur",
-          "state": "open",
-          "age_days": 25
-        },
-        {
-          "number": 13,
-          "user": "zzy35150310",
-          "title": "fix: parse_duration \u652f\u6301 d\uff08\u5929\uff09\u5355\u4f4d",
-          "state": "open",
-          "age_days": 24
-        },
-        {
-          "number": 14,
-          "user": "ChewyKyoko",
-          "title": "fix: support days in duration parsing",
-          "state": "open",
-          "age_days": 24
-        },
-        {
-          "number": 17,
-          "user": "Thalassa09",
-          "title": "fix(duration): add missing days (d) unit (closes #1)",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 18,
-          "user": "duongtuan6598",
-          "title": "\ud83d\udc8e Bounty $50: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 19,
-          "user": "Hood2012",
-          "title": "fix(duration_utils): add missing days ('d') unit to _UNITS",
-          "state": "open",
-          "age_days": 22
-        },
-        {
-          "number": 24,
-          "user": "ggwuat-afk",
-          "title": "Fix parse_duration to support the days (d) unit",
-          "state": "open",
-          "age_days": 19
-        },
-        {
-          "number": 25,
-          "user": "mnn590086-prog",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 19
-        },
-        {
-          "number": 26,
-          "user": "methakon",
-          "title": "fix: add missing days (d) unit to duration parser",
-          "state": "open",
-          "age_days": 18
-        },
-        {
-          "number": 27,
-          "user": "ky8402-rgb",
-          "title": "fix: add support for 'd' (days) unit in parse_duration",
-          "state": "open",
-          "age_days": 17
-        },
-        {
-          "number": 29,
-          "user": "kevenwendel98-prog",
-          "title": "Count day units in parse_duration",
-          "state": "open",
-          "age_days": 15
-        },
-        {
-          "number": 30,
-          "user": "alisayfeddine",
-          "title": "fix: parse_duration drops the days (d) unit",
-          "state": "open",
-          "age_days": 14
-        },
-        {
-          "number": 33,
-          "user": "YASH69uahsg",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 12
-        },
-        {
-          "number": 34,
-          "user": "aoodiakdiro0001-ops",
-          "title": "fix: support the day (d) unit in parse_duration",
-          "state": "open",
-          "age_days": 7
-        },
-        {
-          "number": 35,
-          "user": "SonmezKaysar",
-          "title": "Fix parse_duration dropping the days (d) unit",
-          "state": "open",
-          "age_days": 7
-        }
-      ],
-      "dead_attempts": 5,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 1,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "madin-ll/bounty-pipeline-e2e-verify",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-18T00:20:59Z",
-        "checked_files": []
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 29d ago",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "5 prior attempts died unmerged (battle scars, D7)",
-        "contested by 23 open PRs (> 1)"
       ]
     },
     {
@@ -9893,83 +10713,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-6ba66333394cbdf2",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "onyx-dot-app/onyx#2281",
-      "title": "Jira Service Management Connector",
-      "url": "https://github.com/onyx-dot-app/onyx/issues/2281",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "onyx-dot-app",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "python",
-      "repo": "onyx-dot-app/onyx",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-23",
-      "contested_prs": 1,
-      "contest_detail": [
-        {
-          "number": 8557,
-          "user": "jefferteleco",
-          "title": "feat: Add Jira Service Management Connector",
-          "state": "open",
-          "age_days": 308
-        }
-      ],
-      "dead_attempts": 6,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 279,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "onyx-dot-app/onyx",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:19:56Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "AGENTS.md",
-          "CLAUDE.md",
-          "SECURITY.md",
-          "issue #20172",
-          "issue #20171",
-          "issue #20170"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 0d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "last reply 279d ago (> 60d)",
-        "1 open PR but 308d old (> 30d)"
-      ]
-    },
-    {
       "id": "bounty_sweep-d819a243c378a826",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -10684,118 +11427,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-560400be06557283",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "tryabby/abby#68",
-      "title": "Vue Integration",
-      "url": "https://github.com/tryabby/abby/issues/68",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "tryabby",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "tryabby/abby",
-      "repo_archived": false,
-      "repo_last_push": "2025-07-24",
-      "contested_prs": 7,
-      "contest_detail": [
-        {
-          "number": 141,
-          "user": "feliciien",
-          "title": "feat: Add Vue integration for Abby with feature parity to React",
-          "state": "open",
-          "age_days": 937
-        },
-        {
-          "number": 167,
-          "user": "asd55667",
-          "title": "feat: add vue integration",
-          "state": "open",
-          "age_days": 772
-        },
-        {
-          "number": 179,
-          "user": "godd-ctrl",
-          "title": "feat: add Vue integration package",
-          "state": "open",
-          "age_days": 233
-        },
-        {
-          "number": 181,
-          "user": "Iineman2",
-          "title": "Add Vue integration package",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 189,
-          "user": "fadhelcarlos",
-          "title": "feat: add @tryabby/vue integration (#68)",
-          "state": "open",
-          "age_days": 169
-        },
-        {
-          "number": 190,
-          "user": "mini0n-ai",
-          "title": "feat(vue): implement @tryabby/vue integration package (#68)",
-          "state": "open",
-          "age_days": 109
-        },
-        {
-          "number": 191,
-          "user": "agoratap",
-          "title": "feat(vue): add @tryabby/vue integration",
-          "state": "open",
-          "age_days": 88
-        }
-      ],
-      "dead_attempts": 6,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 46,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "tryabby/abby",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:08Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 517d ago (> 90d)",
-        "contested by 7 open PRs (> 1)"
-      ]
-    },
-    {
       "id": "bounty_sweep-844f920de2cbbcc2",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11284,353 +11915,6 @@
       ]
     },
     {
-      "id": "bounty_sweep-deebe910a484505f",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "speakers-in-tech/conference-data#10",
-      "title": "Add CodeMash to the conference data tracker",
-      "url": "https://github.com/speakers-in-tech/conference-data/issues/10",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "speakers-in-tech",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "unknown",
-      "repo": "speakers-in-tech/conference-data",
-      "repo_archived": false,
-      "repo_last_push": "2024-07-31",
-      "contested_prs": 14,
-      "contest_detail": [
-        {
-          "number": 289,
-          "user": "vinfinity7",
-          "title": "codemash details added",
-          "state": "open",
-          "age_days": 1027
-        },
-        {
-          "number": 293,
-          "user": "akay41024",
-          "title": "fix/10 codemash details add to the dataset #10",
-          "state": "open",
-          "age_days": 875
-        },
-        {
-          "number": 294,
-          "user": "vegapunk9527",
-          "title": "Add CodeMash conference data",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 298,
-          "user": "SlaVKsVolks",
-          "title": "Add CodeMash to conference data",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 299,
-          "user": "JYZ-LESLIE",
-          "title": "Add CodeMash, QCon, and Scala Days conference entries",
-          "state": "open",
-          "age_days": 225
-        },
-        {
-          "number": 301,
-          "user": "nguyenquockhang1610",
-          "title": "data: add CodeMash and ScalaDays",
-          "state": "open",
-          "age_days": 225
-        },
-        {
-          "number": 302,
-          "user": "haocyan0723-code",
-          "title": "Add CodeMash conference data",
-          "state": "open",
-          "age_days": 223
-        },
-        {
-          "number": 318,
-          "user": "ayskobtw-lil",
-          "title": "Add CodeMash conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 324,
-          "user": "lukaIvanic",
-          "title": "Add CodeMash conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 327,
-          "user": "arthurgervais",
-          "title": "Add CodeMash, QCon, and Scala Days conference data",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 332,
-          "user": "AmanKishore",
-          "title": "Add CodeMash, QCon, and Scala Days conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 333,
-          "user": "artrmkr",
-          "title": "Add Scala Days conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 334,
-          "user": "artrmkr",
-          "title": "Add CodeMash conference data",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 336,
-          "user": "junbuilds96",
-          "title": "Add CodeMash to conference data tracker",
-          "state": "open",
-          "age_days": 215
-        }
-      ],
-      "dead_attempts": 11,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 93,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "speakers-in-tech/conference-data",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:28Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "11 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "repo last push 875d ago (> 90d)",
-        "last reply 93d ago (> 60d)",
-        "contested by 14 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-ba311ccebe490ba5",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "flydelabs/flyde#112",
-      "title": "Broken imports after moving files",
-      "url": "https://github.com/flydelabs/flyde/issues/112",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "flydelabs",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "flydelabs/flyde",
-      "repo_archived": false,
-      "repo_last_push": "2025-07-27",
-      "contested_prs": 16,
-      "contest_detail": [
-        {
-          "number": 256,
-          "user": "maoshuorz",
-          "title": "fix: update import paths when .flyde files are moved or renamed",
-          "state": "open",
-          "age_days": 291
-        },
-        {
-          "number": 259,
-          "user": "abisheik687",
-          "title": "Fix moved flow relative import resolution",
-          "state": "open",
-          "age_days": 231
-        },
-        {
-          "number": 260,
-          "user": "nexiumbiz-debug",
-          "title": "Keep Flyde imports working after file moves",
-          "state": "open",
-          "age_days": 228
-        },
-        {
-          "number": 261,
-          "user": "prashanthnimmagadda",
-          "title": "fix: resolve moved visual node imports",
-          "state": "open",
-          "age_days": 227
-        },
-        {
-          "number": 263,
-          "user": "ldthang0612",
-          "title": "fix(vscode): update Flyde imports after file moves",
-          "state": "open",
-          "age_days": 224
-        },
-        {
-          "number": 266,
-          "user": "dukunline-cyber",
-          "title": "fix(vscode): rewrite .flyde imports on file rename/move (#112)",
-          "state": "open",
-          "age_days": 221
-        },
-        {
-          "number": 267,
-          "user": "nam157",
-          "title": "fix(vscode): keep Flyde imports working after file moves",
-          "state": "open",
-          "age_days": 218
-        },
-        {
-          "number": 268,
-          "user": "ajjucoder",
-          "title": "Fix local Flyde imports after file moves",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 269,
-          "user": "Entr0zy",
-          "title": "Update Flyde imports after file rename",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 270,
-          "user": "SeanCordovaGit",
-          "title": "Resolve moved local node imports",
-          "state": "open",
-          "age_days": 216
-        },
-        {
-          "number": 271,
-          "user": "Catnap7",
-          "title": "Fix moved local Flyde imports",
-          "state": "open",
-          "age_days": 215
-        },
-        {
-          "number": 273,
-          "user": "jeremymu1506-prog",
-          "title": "fix(vscode): update local node paths after file moves",
-          "state": "open",
-          "age_days": 134
-        },
-        {
-          "number": 274,
-          "user": "MyTH-zyxeon",
-          "title": "fix: preserve flow references across VS Code file moves",
-          "state": "open",
-          "age_days": 107
-        },
-        {
-          "number": 275,
-          "user": "andrewscar34-ux",
-          "title": "fix(vscode): update Flyde imports when files move",
-          "state": "open",
-          "age_days": 107
-        },
-        {
-          "number": 276,
-          "user": "JoaquinBatser",
-          "title": "Update local flow imports before VS Code file and folder moves",
-          "state": "open",
-          "age_days": 107
-        },
-        {
-          "number": 277,
-          "user": "BreakYukino",
-          "title": "Preserve local flow imports when files or folders move in VS Code",
-          "state": "open",
-          "age_days": 106
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 71,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "flydelabs/flyde",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:32Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "CLAUDE.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 514d ago (> 90d)",
-        "last reply 71d ago (> 60d)",
-        "contested by 16 open PRs (> 1)"
-      ]
-    },
-    {
       "id": "bounty_sweep-8bea5e74b60f5bc1",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11819,7 +12103,7 @@
       "repo": "revertinc/revert",
       "repo_archived": false,
       "repo_last_push": "2025-04-07",
-      "contested_prs": 20,
+      "contested_prs": 19,
       "contest_detail": [
         {
           "number": 655,
@@ -11899,13 +12183,6 @@
           "age_days": 56
         },
         {
-          "number": 682,
-          "user": "DSP-AID",
-          "title": "feat(ats): [REVER-51] Workable Integration (closes #551)",
-          "state": "open",
-          "age_days": 50
-        },
-        {
           "number": 688,
           "user": "mau16ro",
           "title": "fix: solution for #551 ([REVER-51] Workable Integration)",
@@ -11962,7 +12239,7 @@
           "age_days": 29
         }
       ],
-      "dead_attempts": 11,
+      "dead_attempts": 12,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 12,
@@ -11992,123 +12269,9 @@
       ],
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
-        "11 prior attempts died unmerged (battle scars, D7)",
+        "12 prior attempts died unmerged (battle scars, D7)",
         "repo last push 625d ago (> 90d)",
-        "contested by 20 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-96b6e127c6a6387c",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "arakoodev/EdgeChains#279",
-      "title": "BOUNTY: add support for Google Palm2 API in javascript/typescript",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/279",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "arakoodev",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "arakoodev/EdgeChains",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-27",
-      "contested_prs": 6,
-      "contest_detail": [
-        {
-          "number": 432,
-          "user": "Myopes",
-          "title": "feat: add Palm2/Gemini API support (#279)",
-          "state": "open",
-          "age_days": 292
-        },
-        {
-          "number": 435,
-          "user": "maoshuorz",
-          "title": "feat: complete Gemini API support with types, tests, and jsonnet example",
-          "state": "open",
-          "age_days": 291
-        },
-        {
-          "number": 451,
-          "user": "Samir-atra",
-          "title": "feat: add Google PaLM 2 (Bison) API support #279",
-          "state": "open",
-          "age_days": 253
-        },
-        {
-          "number": 460,
-          "user": "l8888888",
-          "title": "Add Palm2-compatible Google AI provider",
-          "state": "open",
-          "age_days": 246
-        },
-        {
-          "number": 466,
-          "user": "alceops",
-          "title": "Add Google PaLM2 API support",
-          "state": "open",
-          "age_days": 242
-        },
-        {
-          "number": 475,
-          "user": "apollo-jpg",
-          "title": "feat(js): add Google PaLM2 API client",
-          "state": "open",
-          "age_days": 226
-        }
-      ],
-      "dead_attempts": 3,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 71,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "arakoodev/EdgeChains",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:19:49Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 26d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "3 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "last reply 71d ago (> 60d)",
-        "contested by 6 open PRs (> 1)"
+        "contested by 19 open PRs (> 1)"
       ]
     },
     {
@@ -12567,7 +12730,7 @@
       "repo": "lablab-ai/community-content",
       "repo_archived": false,
       "repo_last_push": "2026-10-12",
-      "contested_prs": 18,
+      "contested_prs": 17,
       "contest_detail": [
         {
           "number": 1001,
@@ -12647,13 +12810,6 @@
           "age_days": 53
         },
         {
-          "number": 1105,
-          "user": "DSP-AID",
-          "title": "docs(tutorials): add comprehensive Vectara Chat tutorial and reference app (clos",
-          "state": "open",
-          "age_days": 50
-        },
-        {
           "number": 1107,
           "user": "DarkAlireza",
           "title": "feat(tutorials): Crafting a Comprehensive Tutorial for Vectara Chat (#462)",
@@ -12696,7 +12852,7 @@
           "age_days": 26
         }
       ],
-      "dead_attempts": 6,
+      "dead_attempts": 7,
       "merged_attempts": 2,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 14,
@@ -12727,178 +12883,8 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "2 merged fix attempt(s) \u2014 purse likely already claimed (D7)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "contested by 18 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-a0cb8a161eab08b6",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "arakoodev/EdgeChains#273",
-      "title": "BOUNTY: add support for qdrant vector database in javascript sdk",
-      "url": "https://github.com/arakoodev/EdgeChains/issues/273",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "arakoodev",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "javascript",
-      "repo": "arakoodev/EdgeChains",
-      "repo_archived": false,
-      "repo_last_push": "2026-11-27",
-      "contested_prs": 14,
-      "contest_detail": [
-        {
-          "number": 420,
-          "user": "Somnath-Mishra",
-          "title": "BOUNTY #273: add support for qdrant vector database in javascript sdk",
-          "state": "open",
-          "age_days": 720
-        },
-        {
-          "number": 433,
-          "user": "maoshuorz",
-          "title": "feat(vector-db): add Qdrant vector database support",
-          "state": "open",
-          "age_days": 291
-        },
-        {
-          "number": 456,
-          "user": "tarai-dl",
-          "title": "feat: add Qdrant vector database client for JavaScript SDK (#273)",
-          "state": "open",
-          "age_days": 248
-        },
-        {
-          "number": 463,
-          "user": "alceops",
-          "title": "Add Qdrant vector database client",
-          "state": "open",
-          "age_days": 243
-        },
-        {
-          "number": 464,
-          "user": "moluscorichman-oss",
-          "title": "feat: add Qdrant vector database client",
-          "state": "open",
-          "age_days": 243
-        },
-        {
-          "number": 469,
-          "user": "frankyueng12",
-          "title": "Add Qdrant support to vector-db package",
-          "state": "open",
-          "age_days": 229
-        },
-        {
-          "number": 470,
-          "user": "mySebbe",
-          "title": "Add Qdrant REST support to vector-db SDK",
-          "state": "open",
-          "age_days": 227
-        },
-        {
-          "number": 472,
-          "user": "jchatelet",
-          "title": "Add Qdrant vector database support",
-          "state": "open",
-          "age_days": 227
-        },
-        {
-          "number": 473,
-          "user": "apollo-jpg",
-          "title": "feat(js): add qdrant vector database client",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 478,
-          "user": "Recoveredd",
-          "title": "Add Qdrant vector database support",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 479,
-          "user": "HunterCML",
-          "title": "Add Qdrant vector database client",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 484,
-          "user": "milesfeldstein",
-          "title": "Add Qdrant vector database client",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 485,
-          "user": "FlyawayDL",
-          "title": "Add Qdrant vector database client",
-          "state": "open",
-          "age_days": 226
-        },
-        {
-          "number": 488,
-          "user": "richboyneedcash",
-          "title": "Add Qdrant vector database support",
-          "state": "open",
-          "age_days": 225
-        }
-      ],
-      "dead_attempts": 4,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 206,
-      "trap": {
-        "verdict": "CAUTION",
-        "score": 15,
-        "rules": [
-          {
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "rule": "NOTHING_EVER_MERGES",
-            "severity": 15,
-            "source": "repo metadata",
-            "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
-          }
-        ],
-        "target": "arakoodev/EdgeChains",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:19:49Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-23",
-      "last_checked": "2026-12-23",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "repo pushed 26d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "4 prior attempts died unmerged (battle scars, D7)",
-        "trap verdict CAUTION (wall requires CLEAN)",
-        "last reply 206d ago (> 60d)",
-        "contested by 14 open PRs (> 1)"
+        "7 prior attempts died unmerged (battle scars, D7)",
+        "contested by 17 open PRs (> 1)"
       ]
     },
     {
