@@ -71,6 +71,7 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| getdozer | 4 | 0 | 0 | 2 | 2 |
 | flydelabs | 1 | 0 | 0 | 0 | 0 |
 | arakoodev | 3 | 0 | 0 | 1 | 1 |
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
@@ -82,7 +83,6 @@
 | Bu1ldTh3Futur3 | 1 | 0 | 0 | 1 | 1 |
 | outerbase | 1 | 0 | 0 | 1 | 1 |
 | SecureBananaLabs | 5 | 0 | 0 | 5 | 5 |
-| getdozer | 4 | 0 | 0 | 2 | 2 |
 | UnsafeLabs | 8 | 0 | 0 | 10 | 10 |
 | mohan-bee | 1 | 0 | 0 | 1 | 1 |
 | highlight | 3 | 0 | 0 | 0 | 0 |
