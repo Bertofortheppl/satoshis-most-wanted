@@ -5629,7 +5629,7 @@
       "language": "python",
       "repo": "lnbits/lnbits",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-25",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 2,
@@ -5664,7 +5664,7 @@
         "purse 20000 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "responded recently",
         "uncontested",
         "rewarder ok/unknown"
@@ -6738,7 +6738,7 @@
       "language": "go",
       "repo": "getAlby/hub",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-25",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6769,7 +6769,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7417,7 +7417,7 @@
       "language": "go",
       "repo": "getAlby/hub",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-25",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -7448,7 +7448,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 2d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
