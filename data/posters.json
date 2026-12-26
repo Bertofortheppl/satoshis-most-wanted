@@ -2854,7 +2854,7 @@
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -8002,6 +8002,311 @@
       ]
     },
     {
+      "id": "bounty_sweep-844f920de2cbbcc2",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "highlight/highlight#8032",
+      "title": "document sveltekit backend instrumentation",
+      "url": "https://github.com/highlight/highlight/issues/8032",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "highlight",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "typescript",
+      "repo": "highlight/highlight",
+      "repo_archived": false,
+      "repo_last_push": "2026-12-10",
+      "contested_prs": 9,
+      "contest_detail": [
+        {
+          "number": 10308,
+          "user": "Abhi-tupe",
+          "title": "docs: add SvelteKit backend instrumentation guide",
+          "state": "open",
+          "age_days": 319
+        },
+        {
+          "number": 10336,
+          "user": "Drgonzoh",
+          "title": "feat: document SvelteKit backend instrumentation",
+          "state": "open",
+          "age_days": 290
+        },
+        {
+          "number": 10386,
+          "user": "kmxunan",
+          "title": "docs: add SvelteKit backend instrumentation quickstart",
+          "state": "open",
+          "age_days": 254
+        },
+        {
+          "number": 10387,
+          "user": "tarai-dl",
+          "title": "docs: add SvelteKit backend instrumentation walkthrough",
+          "state": "open",
+          "age_days": 254
+        },
+        {
+          "number": 10412,
+          "user": "rafael81",
+          "title": "Add SvelteKit server instrumentation docs",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 10416,
+          "user": "JYZ-LESLIE",
+          "title": "docs(sveltekit): add backend instrumentation in hooks.server.ts",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 10427,
+          "user": "Auro-rium",
+          "title": "docs(sveltekit): add backend instrumentation guide",
+          "state": "open",
+          "age_days": 227
+        },
+        {
+          "number": 10428,
+          "user": "digzrow-coder",
+          "title": "docs: add SvelteKit backend instrumentation",
+          "state": "open",
+          "age_days": 227
+        },
+        {
+          "number": 10434,
+          "user": "chenchong0215",
+          "title": "docs: add SvelteKit server-side quickstart for backend instrumentation",
+          "state": "open",
+          "age_days": 225
+        }
+      ],
+      "dead_attempts": 6,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 182,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "highlight/highlight",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:20:13Z",
+        "checked_files": [
+          "CONTRIBUTING.md",
+          "README.md",
+          "CLAUDE.md",
+          "SECURITY.md",
+          "issue #10709"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "repo pushed 16d ago",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "6 prior attempts died unmerged (battle scars, D7)",
+        "last reply 182d ago (> 60d)",
+        "contested by 9 open PRs (> 1)"
+      ]
+    },
+    {
+      "id": "bounty_sweep-5f992497b7c0e959",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "javelin-anticheat/py-workedtask#2",
+      "title": "[Feature] Implement Basic Anti-Cheat Protection",
+      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/2",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "javelin-anticheat",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "c++",
+      "repo": "javelin-anticheat/py-workedtask",
+      "repo_archived": false,
+      "repo_last_push": "2025-08-18",
+      "contested_prs": 16,
+      "contest_detail": [
+        {
+          "number": 1,
+          "user": "giteku",
+          "title": "feat(anticheat): Add basic debugger and suspicious process detection",
+          "state": "open",
+          "age_days": 495
+        },
+        {
+          "number": 5,
+          "user": "aybanda",
+          "title": "Add python anti-cheat implementation",
+          "state": "open",
+          "age_days": 494
+        },
+        {
+          "number": 19,
+          "user": "reguorier",
+          "title": "feat: add Python anti-cheat monitor and baseline regression tests",
+          "state": "open",
+          "age_days": 259
+        },
+        {
+          "number": 20,
+          "user": "reguorier",
+          "title": "feat: add SHA-256 integrity verification for Python anti-cheat path",
+          "state": "open",
+          "age_days": 259
+        },
+        {
+          "number": 24,
+          "user": "rafael81",
+          "title": "Add baseline anti-cheat guards",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 26,
+          "user": "KaannKara",
+          "title": "feat: add baseline Python anti-cheat monitor",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 27,
+          "user": "TJCurnutte",
+          "title": "feat: add baseline anti-cheat guards",
+          "state": "open",
+          "age_days": 227
+        },
+        {
+          "number": 31,
+          "user": "jianmosier",
+          "title": "feat: add baseline anti-cheat guards",
+          "state": "open",
+          "age_days": 223
+        },
+        {
+          "number": 39,
+          "user": "attaboy11",
+          "title": "Add baseline anti-cheat monitor",
+          "state": "open",
+          "age_days": 210
+        },
+        {
+          "number": 67,
+          "user": "bigchungusai",
+          "title": "feat(anticheat): implement baseline anti-cheat protection in C++ and Python (clo",
+          "state": "open",
+          "age_days": 64
+        },
+        {
+          "number": 73,
+          "user": "khoap1220-hue",
+          "title": "feat(anticheat): implement basic anti-cheat debugger and suspicious process prot",
+          "state": "open",
+          "age_days": 62
+        },
+        {
+          "number": 84,
+          "user": "mau16ro",
+          "title": "fix: solution for #2 ([Feature] Implement Basic Anti-Cheat Protection)",
+          "state": "open",
+          "age_days": 51
+        },
+        {
+          "number": 91,
+          "user": "vandurmedries",
+          "title": "feat: implement cross-platform Python anti-cheat guard (#2)",
+          "state": "open",
+          "age_days": 48
+        },
+        {
+          "number": 92,
+          "user": "VideoSales",
+          "title": "Implement baseline anti-cheat protection",
+          "state": "open",
+          "age_days": 48
+        },
+        {
+          "number": 95,
+          "user": "tremendare",
+          "title": "feat(anticheat): implement cross-platform debugger and process guards",
+          "state": "open",
+          "age_days": 43
+        },
+        {
+          "number": 101,
+          "user": "braintrust-agent",
+          "title": "fix: Add a minimal Python monitor to detect debuggers and suspicious processes, ",
+          "state": "open",
+          "age_days": 18
+        }
+      ],
+      "dead_attempts": 5,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 0,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "javelin-anticheat/py-workedtask",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:19:45Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-26",
+      "last_checked": "2026-12-26",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "5 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 495d ago (> 90d)",
+        "contested by 16 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-560400be06557283",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -11615,136 +11920,6 @@
         "3 prior attempts died unmerged (battle scars, D7)",
         "repo last push 395d ago (> 90d)",
         "contested by 3 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-844f920de2cbbcc2",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "highlight/highlight#8032",
-      "title": "document sveltekit backend instrumentation",
-      "url": "https://github.com/highlight/highlight/issues/8032",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "highlight",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "typescript",
-      "repo": "highlight/highlight",
-      "repo_archived": false,
-      "repo_last_push": "2026-12-10",
-      "contested_prs": 9,
-      "contest_detail": [
-        {
-          "number": 10308,
-          "user": "Abhi-tupe",
-          "title": "docs: add SvelteKit backend instrumentation guide",
-          "state": "open",
-          "age_days": 319
-        },
-        {
-          "number": 10336,
-          "user": "Drgonzoh",
-          "title": "feat: document SvelteKit backend instrumentation",
-          "state": "open",
-          "age_days": 290
-        },
-        {
-          "number": 10386,
-          "user": "kmxunan",
-          "title": "docs: add SvelteKit backend instrumentation quickstart",
-          "state": "open",
-          "age_days": 254
-        },
-        {
-          "number": 10387,
-          "user": "tarai-dl",
-          "title": "docs: add SvelteKit backend instrumentation walkthrough",
-          "state": "open",
-          "age_days": 254
-        },
-        {
-          "number": 10412,
-          "user": "rafael81",
-          "title": "Add SvelteKit server instrumentation docs",
-          "state": "open",
-          "age_days": 228
-        },
-        {
-          "number": 10416,
-          "user": "JYZ-LESLIE",
-          "title": "docs(sveltekit): add backend instrumentation in hooks.server.ts",
-          "state": "open",
-          "age_days": 228
-        },
-        {
-          "number": 10427,
-          "user": "Auro-rium",
-          "title": "docs(sveltekit): add backend instrumentation guide",
-          "state": "open",
-          "age_days": 227
-        },
-        {
-          "number": 10428,
-          "user": "digzrow-coder",
-          "title": "docs: add SvelteKit backend instrumentation",
-          "state": "open",
-          "age_days": 227
-        },
-        {
-          "number": 10434,
-          "user": "chenchong0215",
-          "title": "docs: add SvelteKit server-side quickstart for backend instrumentation",
-          "state": "open",
-          "age_days": 225
-        }
-      ],
-      "dead_attempts": 6,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 182,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "highlight/highlight",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:20:13Z",
-        "checked_files": [
-          "CONTRIBUTING.md",
-          "README.md",
-          "CLAUDE.md",
-          "SECURITY.md",
-          "issue #10709"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-26",
-      "last_checked": "2026-12-26",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "repo pushed 16d ago",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "6 prior attempts died unmerged (battle scars, D7)",
-        "last reply 182d ago (> 60d)",
-        "contested by 9 open PRs (> 1)"
       ]
     },
     {
