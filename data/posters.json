@@ -6420,7 +6420,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 1,
@@ -6451,7 +6451,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6485,7 +6485,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6516,7 +6516,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6679,7 +6679,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -6718,7 +6718,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -6817,7 +6817,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6848,7 +6848,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -6946,7 +6946,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -6977,7 +6977,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -7150,7 +7150,7 @@
       "language": "typescript",
       "repo": "getAlby/lightning-browser-extension",
       "repo_archived": false,
-      "repo_last_push": "2026-12-23",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -7181,7 +7181,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 3d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
