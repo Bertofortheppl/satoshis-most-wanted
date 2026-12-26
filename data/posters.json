@@ -1325,7 +1325,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 30,
@@ -1423,7 +1423,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 43,
@@ -1521,7 +1521,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 37,
@@ -1619,7 +1619,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 48,
@@ -1717,7 +1717,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 32,
@@ -1815,7 +1815,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 27,
@@ -1913,7 +1913,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 18,
@@ -2011,7 +2011,7 @@
       "language": "typescript",
       "repo": "UnsafeLabs/Bounty-Hunters",
       "repo_archived": false,
-      "repo_last_push": "2026-12-03",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 42,
@@ -2321,7 +2321,7 @@
       "repo": "PrimalHQ/primal-ios-app",
       "repo_archived": false,
       "repo_last_push": "2026-10-19",
-      "contested_prs": 15,
+      "contested_prs": 16,
       "contest_detail": [
         {
           "number": 207,
@@ -2427,6 +2427,13 @@
           "title": "feat: TranslationService (LibreTranslate-first) for note translation",
           "state": "open",
           "age_days": 8
+        },
+        {
+          "number": 234,
+          "user": "millenialgrind05",
+          "title": "Add inline note translation",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 1,
@@ -2462,7 +2469,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "contested by 15 open PRs (> 1)"
+        "contested by 16 open PRs (> 1)"
       ]
     },
     {
@@ -2492,7 +2499,7 @@
       "repo": "PrimalHQ/primal-android-app",
       "repo_archived": false,
       "repo_last_push": "2026-11-23",
-      "contested_prs": 16,
+      "contested_prs": 17,
       "contest_detail": [
         {
           "number": 1056,
@@ -2605,6 +2612,13 @@
           "title": "Translate notes to the user's preferred language (LibreTranslate-first)",
           "state": "open",
           "age_days": 8
+        },
+        {
+          "number": 1130,
+          "user": "millenialgrind05",
+          "title": "Add inline translation for notes",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 2,
@@ -2643,7 +2657,7 @@
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
-        "contested by 16 open PRs (> 1)"
+        "contested by 17 open PRs (> 1)"
       ]
     },
     {
@@ -9466,7 +9480,7 @@
       "language": "python",
       "repo": "onyx-dot-app/onyx",
       "repo_archived": false,
-      "repo_last_push": "2026-12-25",
+      "repo_last_push": "2026-12-26",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -9508,7 +9522,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
