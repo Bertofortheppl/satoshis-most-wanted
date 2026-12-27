@@ -9961,7 +9961,7 @@
       "language": "python",
       "repo": "onyx-dot-app/onyx",
       "repo_archived": false,
-      "repo_last_push": "2026-12-26",
+      "repo_last_push": "2026-12-27",
       "contested_prs": 1,
       "contest_detail": [
         {
@@ -10003,7 +10003,7 @@
       "door": "tracked",
       "bar_pass_reasons": [
         "trap scan CLEAN",
-        "repo pushed 1d ago",
+        "repo pushed 0d ago",
         "rewarder ok/unknown"
       ],
       "bar_fail_reasons": [
@@ -11701,7 +11701,7 @@
       "repo": "getdozer/dozer",
       "repo_archived": false,
       "repo_last_push": "2024-06-18",
-      "contested_prs": 1,
+      "contested_prs": 2,
       "contest_detail": [
         {
           "number": 2503,
@@ -11709,6 +11709,13 @@
           "title": "Fix #1631: Create an Introductory Video for Dozer",
           "state": "open",
           "age_days": 180
+        },
+        {
+          "number": 2575,
+          "user": "t3ratech",
+          "title": "feat: add animated Dozer intro video + docs",
+          "state": "open",
+          "age_days": 0
         }
       ],
       "dead_attempts": 1,
@@ -11743,7 +11750,7 @@
       "bar_fail_reasons": [
         "no sats purse (negotiable/unknown)",
         "repo last push 922d ago (> 90d)",
-        "1 open PR but 180d old (> 30d)"
+        "contested by 2 open PRs (> 1)"
       ]
     },
     {
