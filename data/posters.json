@@ -28,7 +28,7 @@
       "repo_last_push": "2026-12-02",
       "contested_prs": 0,
       "contest_detail": [],
-      "dead_attempts": 16,
+      "dead_attempts": 17,
       "merged_attempts": 0,
       "maintainer_responded": true,
       "maintainer_last_reply_age_days": 0,
@@ -3081,7 +3081,7 @@
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -8235,6 +8235,321 @@
       ]
     },
     {
+      "id": "bounty_sweep-a5386903d7d2bdaf",
+      "source": "bounty_sweep",
+      "source_label": "Bounty-label sweep (GitHub-wide)",
+      "external_id": "javelin-anticheat/py-workedtask#4",
+      "title": "[Feature] Add Integrity Verification (Hash of Executable/Script)",
+      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/4",
+      "kind": "unranked",
+      "sats": null,
+      "escrow": null,
+      "rewarder": "javelin-anticheat",
+      "claim_mechanics": {
+        "steps": [
+          "Wild listings: terms are whatever the issue says \u2014 read every",
+          "requirement carefully; run the repo through a trap scan",
+          "(that is what this board is for) before committing anything."
+        ],
+        "payment": "varies by issuer; unverified",
+        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
+        "negotiated": false,
+        "paying_schedule": false
+      },
+      "language": "c++",
+      "repo": "javelin-anticheat/py-workedtask",
+      "repo_archived": false,
+      "repo_last_push": "2025-08-18",
+      "contested_prs": 36,
+      "contest_detail": [
+        {
+          "number": 3,
+          "user": "giteku",
+          "title": "[Infra] Set Up CI for Anti-Cheat module (Windows build, Python tests)",
+          "state": "open",
+          "age_days": 497
+        },
+        {
+          "number": 6,
+          "user": "Brijeshthummar02",
+          "title": " [Feature] Add Integrity Verification (Hash of Executable/Script)",
+          "state": "open",
+          "age_days": 495
+        },
+        {
+          "number": 7,
+          "user": "Pitrat-wav",
+          "title": "feat: implement SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 308
+        },
+        {
+          "number": 11,
+          "user": "writsop",
+          "title": "feat: SHA-256 self-integrity verification (Python + C++)",
+          "state": "open",
+          "age_days": 302
+        },
+        {
+          "number": 12,
+          "user": "yuliuyi717-ux",
+          "title": "feat: add SHA-256 integrity verification for C++ and Python paths",
+          "state": "open",
+          "age_days": 300
+        },
+        {
+          "number": 14,
+          "user": "promisingcoder",
+          "title": "feat: add SHA-256 integrity verification for C++ and Python (#4)",
+          "state": "open",
+          "age_days": 288
+        },
+        {
+          "number": 18,
+          "user": "SyedHannanMehdi",
+          "title": "fix: [Feature] Add Integrity Verification (Hash of Executable/Scr",
+          "state": "open",
+          "age_days": 274
+        },
+        {
+          "number": 20,
+          "user": "reguorier",
+          "title": "feat: add SHA-256 integrity verification for Python anti-cheat path",
+          "state": "open",
+          "age_days": 261
+        },
+        {
+          "number": 21,
+          "user": "Nigo-ly",
+          "title": "feat: add Python integrity verification with SHA-256",
+          "state": "open",
+          "age_days": 251
+        },
+        {
+          "number": 22,
+          "user": "sigelabriana-sketch",
+          "title": "feat: add Python integrity verification with SHA-256",
+          "state": "open",
+          "age_days": 251
+        },
+        {
+          "number": 23,
+          "user": "artylobos",
+          "title": "feat: add Python implementation with SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 238
+        },
+        {
+          "number": 25,
+          "user": "nguyenquockhang1610",
+          "title": "feat: add Python integrity verification (SHA-256)",
+          "state": "open",
+          "age_days": 230
+        },
+        {
+          "number": 24,
+          "user": "rafael81",
+          "title": "Add baseline anti-cheat guards",
+          "state": "open",
+          "age_days": 230
+        },
+        {
+          "number": 28,
+          "user": "0xdungki",
+          "title": "Add optional integrity verification",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 29,
+          "user": "sureshchouksey8",
+          "title": "Add Python SHA-256 integrity guard",
+          "state": "open",
+          "age_days": 228
+        },
+        {
+          "number": 32,
+          "user": "MINBBBIGcode",
+          "title": "feat: add optional integrity verification guards",
+          "state": "open",
+          "age_days": 222
+        },
+        {
+          "number": 33,
+          "user": "NguyenTienDat-GTR",
+          "title": "Add optional integrity verification",
+          "state": "open",
+          "age_days": 222
+        },
+        {
+          "number": 34,
+          "user": "darkredace-codex-0521",
+          "title": "Add optional integrity verification guards",
+          "state": "open",
+          "age_days": 221
+        },
+        {
+          "number": 35,
+          "user": "VexCode24",
+          "title": "Add optional C++ and Python integrity verification",
+          "state": "open",
+          "age_days": 217
+        },
+        {
+          "number": 36,
+          "user": "NightVibes33",
+          "title": "feat: add integrity verification guards",
+          "state": "open",
+          "age_days": 214
+        },
+        {
+          "number": 37,
+          "user": "misakaAron",
+          "title": "feat: add SHA-256 integrity verification for C++ and Python (fixes #4)",
+          "state": "open",
+          "age_days": 214
+        },
+        {
+          "number": 38,
+          "user": "romelespana07-create",
+          "title": "Add optional C++ and Python integrity verification",
+          "state": "open",
+          "age_days": 213
+        },
+        {
+          "number": 39,
+          "user": "attaboy11",
+          "title": "Add baseline anti-cheat monitor",
+          "state": "open",
+          "age_days": 212
+        },
+        {
+          "number": 40,
+          "user": "18166714330cl-maker",
+          "title": "Add SHA-256 self-integrity checks",
+          "state": "open",
+          "age_days": 211
+        },
+        {
+          "number": 41,
+          "user": "kitwongpixel",
+          "title": "Add robust integrity verification guards",
+          "state": "open",
+          "age_days": 210
+        },
+        {
+          "number": 42,
+          "user": "fxpolice1-sketch",
+          "title": "Add Python SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 209
+        },
+        {
+          "number": 45,
+          "user": "pvbang",
+          "title": "feat: add SHA-256 self-integrity verification for Python (#4)",
+          "state": "open",
+          "age_days": 195
+        },
+        {
+          "number": 46,
+          "user": "key1989han",
+          "title": "feat: add Python implementation with SHA-256 integrity verification",
+          "state": "open",
+          "age_days": 169
+        },
+        {
+          "number": 47,
+          "user": "key1989han",
+          "title": "docs: add CONTRIBUTING.md (fixes #4)",
+          "state": "open",
+          "age_days": 168
+        },
+        {
+          "number": 48,
+          "user": "cornerblue",
+          "title": "feat: integrity verification (SHA-256 Python + CRC32 C++) (#4)",
+          "state": "open",
+          "age_days": 161
+        },
+        {
+          "number": 49,
+          "user": "brok-best",
+          "title": "feat: integrity verification (SHA-256 / CRC32) for #4",
+          "state": "open",
+          "age_days": 152
+        },
+        {
+          "number": 50,
+          "user": "Solez-ai",
+          "title": "feat: add robust integrity verification for C++ and Python",
+          "state": "open",
+          "age_days": 151
+        },
+        {
+          "number": 51,
+          "user": "IvanFogel",
+          "title": "Add deterministic C++ and Python integrity verification",
+          "state": "open",
+          "age_days": 140
+        },
+        {
+          "number": 52,
+          "user": "wanieldd",
+          "title": "docs: address issue #4 (fixes #4)",
+          "state": "open",
+          "age_days": 123
+        },
+        {
+          "number": 54,
+          "user": "jialfaro",
+          "title": "feat(integrity): add executable and script integrity verification",
+          "state": "open",
+          "age_days": 114
+        },
+        {
+          "number": 56,
+          "user": "gilmarGNJ",
+          "title": "Add optional SHA-256 script and full-executable CRC32 integrity guards",
+          "state": "open",
+          "age_days": 112
+        }
+      ],
+      "dead_attempts": 8,
+      "merged_attempts": 0,
+      "maintainer_responded": true,
+      "maintainer_last_reply_age_days": 28,
+      "trap": {
+        "verdict": "CLEAN",
+        "score": 0,
+        "rules": [],
+        "target": "javelin-anticheat/py-workedtask",
+        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
+        "checked_at": "2026-12-22T06:19:45Z",
+        "checked_files": [
+          "README.md"
+        ]
+      },
+      "score": null,
+      "score_breakdown": {},
+      "status": "open",
+      "first_seen": "2026-12-28",
+      "last_checked": "2026-12-28",
+      "schema_version": 1,
+      "door": "tracked",
+      "bar_pass_reasons": [
+        "trap scan CLEAN",
+        "responded recently",
+        "rewarder ok/unknown"
+      ],
+      "bar_fail_reasons": [
+        "no sats purse (negotiable/unknown)",
+        "8 prior attempts died unmerged (battle scars, D7)",
+        "repo last push 497d ago (> 90d)",
+        "contested by 36 open PRs (> 1)"
+      ]
+    },
+    {
       "id": "bounty_sweep-6ba66333394cbdf2",
       "source": "bounty_sweep",
       "source_label": "Bounty-label sweep (GitHub-wide)",
@@ -10425,321 +10740,6 @@
         "trap verdict CAUTION (wall requires CLEAN)",
         "last reply 76d ago (> 60d)",
         "contested by 6 open PRs (> 1)"
-      ]
-    },
-    {
-      "id": "bounty_sweep-a5386903d7d2bdaf",
-      "source": "bounty_sweep",
-      "source_label": "Bounty-label sweep (GitHub-wide)",
-      "external_id": "javelin-anticheat/py-workedtask#4",
-      "title": "[Feature] Add Integrity Verification (Hash of Executable/Script)",
-      "url": "https://github.com/javelin-anticheat/py-workedtask/issues/4",
-      "kind": "unranked",
-      "sats": null,
-      "escrow": null,
-      "rewarder": "javelin-anticheat",
-      "claim_mechanics": {
-        "steps": [
-          "Wild listings: terms are whatever the issue says \u2014 read every",
-          "requirement carefully; run the repo through a trap scan",
-          "(that is what this board is for) before committing anything."
-        ],
-        "payment": "varies by issuer; unverified",
-        "gotchas": "this corpus is where the prompt-harvest traps live; never paste your agent configuration into a PR",
-        "negotiated": false,
-        "paying_schedule": false
-      },
-      "language": "c++",
-      "repo": "javelin-anticheat/py-workedtask",
-      "repo_archived": false,
-      "repo_last_push": "2025-08-18",
-      "contested_prs": 36,
-      "contest_detail": [
-        {
-          "number": 3,
-          "user": "giteku",
-          "title": "[Infra] Set Up CI for Anti-Cheat module (Windows build, Python tests)",
-          "state": "open",
-          "age_days": 497
-        },
-        {
-          "number": 6,
-          "user": "Brijeshthummar02",
-          "title": " [Feature] Add Integrity Verification (Hash of Executable/Script)",
-          "state": "open",
-          "age_days": 495
-        },
-        {
-          "number": 7,
-          "user": "Pitrat-wav",
-          "title": "feat: implement SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 308
-        },
-        {
-          "number": 11,
-          "user": "writsop",
-          "title": "feat: SHA-256 self-integrity verification (Python + C++)",
-          "state": "open",
-          "age_days": 302
-        },
-        {
-          "number": 12,
-          "user": "yuliuyi717-ux",
-          "title": "feat: add SHA-256 integrity verification for C++ and Python paths",
-          "state": "open",
-          "age_days": 300
-        },
-        {
-          "number": 14,
-          "user": "promisingcoder",
-          "title": "feat: add SHA-256 integrity verification for C++ and Python (#4)",
-          "state": "open",
-          "age_days": 288
-        },
-        {
-          "number": 18,
-          "user": "SyedHannanMehdi",
-          "title": "fix: [Feature] Add Integrity Verification (Hash of Executable/Scr",
-          "state": "open",
-          "age_days": 274
-        },
-        {
-          "number": 20,
-          "user": "reguorier",
-          "title": "feat: add SHA-256 integrity verification for Python anti-cheat path",
-          "state": "open",
-          "age_days": 261
-        },
-        {
-          "number": 21,
-          "user": "Nigo-ly",
-          "title": "feat: add Python integrity verification with SHA-256",
-          "state": "open",
-          "age_days": 251
-        },
-        {
-          "number": 22,
-          "user": "sigelabriana-sketch",
-          "title": "feat: add Python integrity verification with SHA-256",
-          "state": "open",
-          "age_days": 251
-        },
-        {
-          "number": 23,
-          "user": "artylobos",
-          "title": "feat: add Python implementation with SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 238
-        },
-        {
-          "number": 25,
-          "user": "nguyenquockhang1610",
-          "title": "feat: add Python integrity verification (SHA-256)",
-          "state": "open",
-          "age_days": 230
-        },
-        {
-          "number": 24,
-          "user": "rafael81",
-          "title": "Add baseline anti-cheat guards",
-          "state": "open",
-          "age_days": 230
-        },
-        {
-          "number": 28,
-          "user": "0xdungki",
-          "title": "Add optional integrity verification",
-          "state": "open",
-          "age_days": 228
-        },
-        {
-          "number": 29,
-          "user": "sureshchouksey8",
-          "title": "Add Python SHA-256 integrity guard",
-          "state": "open",
-          "age_days": 228
-        },
-        {
-          "number": 32,
-          "user": "MINBBBIGcode",
-          "title": "feat: add optional integrity verification guards",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 33,
-          "user": "NguyenTienDat-GTR",
-          "title": "Add optional integrity verification",
-          "state": "open",
-          "age_days": 222
-        },
-        {
-          "number": 34,
-          "user": "darkredace-codex-0521",
-          "title": "Add optional integrity verification guards",
-          "state": "open",
-          "age_days": 221
-        },
-        {
-          "number": 35,
-          "user": "VexCode24",
-          "title": "Add optional C++ and Python integrity verification",
-          "state": "open",
-          "age_days": 217
-        },
-        {
-          "number": 36,
-          "user": "NightVibes33",
-          "title": "feat: add integrity verification guards",
-          "state": "open",
-          "age_days": 214
-        },
-        {
-          "number": 37,
-          "user": "misakaAron",
-          "title": "feat: add SHA-256 integrity verification for C++ and Python (fixes #4)",
-          "state": "open",
-          "age_days": 214
-        },
-        {
-          "number": 38,
-          "user": "romelespana07-create",
-          "title": "Add optional C++ and Python integrity verification",
-          "state": "open",
-          "age_days": 213
-        },
-        {
-          "number": 39,
-          "user": "attaboy11",
-          "title": "Add baseline anti-cheat monitor",
-          "state": "open",
-          "age_days": 212
-        },
-        {
-          "number": 40,
-          "user": "18166714330cl-maker",
-          "title": "Add SHA-256 self-integrity checks",
-          "state": "open",
-          "age_days": 211
-        },
-        {
-          "number": 41,
-          "user": "kitwongpixel",
-          "title": "Add robust integrity verification guards",
-          "state": "open",
-          "age_days": 210
-        },
-        {
-          "number": 42,
-          "user": "fxpolice1-sketch",
-          "title": "Add Python SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 209
-        },
-        {
-          "number": 45,
-          "user": "pvbang",
-          "title": "feat: add SHA-256 self-integrity verification for Python (#4)",
-          "state": "open",
-          "age_days": 195
-        },
-        {
-          "number": 46,
-          "user": "key1989han",
-          "title": "feat: add Python implementation with SHA-256 integrity verification",
-          "state": "open",
-          "age_days": 169
-        },
-        {
-          "number": 47,
-          "user": "key1989han",
-          "title": "docs: add CONTRIBUTING.md (fixes #4)",
-          "state": "open",
-          "age_days": 168
-        },
-        {
-          "number": 48,
-          "user": "cornerblue",
-          "title": "feat: integrity verification (SHA-256 Python + CRC32 C++) (#4)",
-          "state": "open",
-          "age_days": 161
-        },
-        {
-          "number": 49,
-          "user": "brok-best",
-          "title": "feat: integrity verification (SHA-256 / CRC32) for #4",
-          "state": "open",
-          "age_days": 152
-        },
-        {
-          "number": 50,
-          "user": "Solez-ai",
-          "title": "feat: add robust integrity verification for C++ and Python",
-          "state": "open",
-          "age_days": 151
-        },
-        {
-          "number": 51,
-          "user": "IvanFogel",
-          "title": "Add deterministic C++ and Python integrity verification",
-          "state": "open",
-          "age_days": 140
-        },
-        {
-          "number": 52,
-          "user": "wanieldd",
-          "title": "docs: address issue #4 (fixes #4)",
-          "state": "open",
-          "age_days": 123
-        },
-        {
-          "number": 54,
-          "user": "jialfaro",
-          "title": "feat(integrity): add executable and script integrity verification",
-          "state": "open",
-          "age_days": 114
-        },
-        {
-          "number": 56,
-          "user": "gilmarGNJ",
-          "title": "Add optional SHA-256 script and full-executable CRC32 integrity guards",
-          "state": "open",
-          "age_days": 112
-        }
-      ],
-      "dead_attempts": 8,
-      "merged_attempts": 0,
-      "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 28,
-      "trap": {
-        "verdict": "CLEAN",
-        "score": 0,
-        "rules": [],
-        "target": "javelin-anticheat/py-workedtask",
-        "upstream_commit": "d56fd7ddb1e267d7060e28d16f17fc4a983e0d95",
-        "checked_at": "2026-12-22T06:19:45Z",
-        "checked_files": [
-          "README.md"
-        ]
-      },
-      "score": null,
-      "score_breakdown": {},
-      "status": "open",
-      "first_seen": "2026-12-28",
-      "last_checked": "2026-12-28",
-      "schema_version": 1,
-      "door": "tracked",
-      "bar_pass_reasons": [
-        "trap scan CLEAN",
-        "responded recently",
-        "rewarder ok/unknown"
-      ],
-      "bar_fail_reasons": [
-        "no sats purse (negotiable/unknown)",
-        "8 prior attempts died unmerged (battle scars, D7)",
-        "repo last push 497d ago (> 90d)",
-        "contested by 36 open PRs (> 1)"
       ]
     },
     {
