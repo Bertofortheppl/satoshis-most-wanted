@@ -71,6 +71,7 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | ClankerNation | 11 | 0 | 0 | 2 | 2 |
 | javelin-anticheat | 2 | 0 | 0 | 2 | 2 |
 | UnsafeLabs | 9 | 0 | 0 | 12 | 12 |
@@ -81,7 +82,6 @@
 | highlight | 2 | 0 | 0 | 0 | 0 |
 | tryabby | 1 | 0 | 0 | 1 | 1 |
 | madin-ll | 1 | 0 | 0 | 0 | 0 |
-| arakoodev | 3 | 0 | 0 | 1 | 1 |
 | speakers-in-tech | 3 | 0 | 0 | 4 | 4 |
 | Bu1ldTh3Futur3 | 1 | 0 | 0 | 1 | 1 |
 | outerbase | 1 | 0 | 0 | 1 | 1 |
