@@ -11025,12 +11025,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "Bu1ldTh3Futur3/bounty-hunter-test",
