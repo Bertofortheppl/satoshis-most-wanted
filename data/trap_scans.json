@@ -78,8 +78,8 @@
     "verdict": "CAUTION"
   },
   "ClankerNation/OpenAgents": {
-    "checked_at": "2026-12-22T06:20:21Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:14Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -135,12 +135,12 @@
         "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
       },
       {
-        "evidence": "6,414 PRs / 16 stars / 0 of last 30 merged",
+        "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
         "rule": "VOLUME_NO_RECEPTION",
         "severity": 15,
         "source": "repo metadata",
         "title": "Huge PR volume, almost no audience",
-        "why": "6,414 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
+        "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
       },
       {
         "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
@@ -200,8 +200,8 @@
     "verdict": "CLEAN"
   },
   "PG-AGI/toingg-jarvis": {
-    "checked_at": "2026-12-22T06:20:17Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:31Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md"
@@ -267,23 +267,20 @@
     "verdict": "CLEAN"
   },
   "SecureBananaLabs/bug-bounty": {
-    "checked_at": "2026-12-22T06:19:52Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:55Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
-      "README.md",
-      "issue #14043",
-      "issue #14039",
-      "issue #14038"
+      "README.md"
     ],
     "rules": [
       {
-        "evidence": "14,047 PRs / 348 stars / 0 of last 30 merged",
+        "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
         "rule": "VOLUME_NO_RECEPTION",
         "severity": 15,
         "source": "repo metadata",
         "title": "Huge PR volume, almost no audience",
-        "why": "14,047 PR numbers issued against 348 stars (40.4:1). Real projects attract readers roughly in proportion to contributors."
+        "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
       },
       {
         "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
@@ -327,8 +324,8 @@
     "verdict": "CLEAN"
   },
   "UnsafeLabs/Bounty-Hunters": {
-    "checked_at": "2026-12-22T06:20:04Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:22Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -400,8 +397,8 @@
     "verdict": "CLEAN"
   },
   "arakoodev/EdgeChains": {
-    "checked_at": "2026-12-22T06:19:49Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:10Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "README.md"
     ],
@@ -421,8 +418,8 @@
     "verdict": "CAUTION"
   },
   "caley-io/marketing": {
-    "checked_at": "2026-12-22T06:20:36Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:55:03Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "README.md",
       "issue #76"
@@ -454,8 +451,8 @@
     "verdict": "CLEAN"
   },
   "flydelabs/flyde": {
-    "checked_at": "2026-12-22T06:20:32Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:35Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -565,8 +562,8 @@
     "verdict": "CLEAN"
   },
   "getdozer/dozer": {
-    "checked_at": "2026-12-22T06:20:00Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:39Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -597,8 +594,8 @@
     "verdict": "CLEAN"
   },
   "highlight/highlight": {
-    "checked_at": "2026-12-22T06:20:13Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:43Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
@@ -613,8 +610,8 @@
     "verdict": "CLEAN"
   },
   "javelin-anticheat/py-workedtask": {
-    "checked_at": "2026-12-22T06:19:45Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:18Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "README.md"
     ],
@@ -757,17 +754,14 @@
     "verdict": "CAUTION"
   },
   "onyx-dot-app/onyx": {
-    "checked_at": "2026-12-22T06:19:56Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:27Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
       "AGENTS.md",
       "CLAUDE.md",
-      "SECURITY.md",
-      "issue #20172",
-      "issue #20171",
-      "issue #20170"
+      "SECURITY.md"
     ],
     "rules": [],
     "score": 0,
@@ -798,8 +792,8 @@
     "verdict": "CAUTION"
   },
   "revertinc/revert": {
-    "checked_at": "2026-12-22T06:20:25Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:59Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md"
@@ -825,8 +819,8 @@
     "verdict": "CLEAN"
   },
   "speakers-in-tech/conference-data": {
-    "checked_at": "2026-12-22T06:20:28Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:51Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "README.md"
     ],
@@ -868,8 +862,8 @@
     "verdict": "CAUTION"
   },
   "tryabby/abby": {
-    "checked_at": "2026-12-22T06:20:08Z",
-    "checked_date": "2026-12-22",
+    "checked_at": "2026-12-30T05:54:47Z",
+    "checked_date": "2026-12-30",
     "checked_files": [
       "README.md"
     ],
