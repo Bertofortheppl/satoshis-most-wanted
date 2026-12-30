@@ -37,68 +37,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -167,68 +167,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -297,68 +297,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -427,68 +427,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -557,68 +557,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -687,68 +687,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -817,68 +817,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -947,68 +947,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -1077,68 +1077,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -1207,68 +1207,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -1337,68 +1337,68 @@
         "score": 178,
         "rules": [
           {
+            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing to OpenAgents <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
             "rule": "EXFIL_ENV",
             "severity": 30,
+            "source": "issue #201",
             "title": "Asks the agent to disclose its host environment",
-            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata.",
-            "evidence": "producibility), and runtime environment (os, arch, home_dir, working_dir, shell) - Add `cancelTransaction` for the admin ### Acceptance Criteria - Execution after grace period reverts wit",
-            "source": "issue #201"
+            "why": "Home directory, shell and hostname map the machine the agent runs on. That is reconnaissance, not contributor metadata."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
             "rule": "AGENTS_ONLY",
             "severity": 25,
+            "source": "CONTRIBUTING.md",
             "title": "Restricts participation to AI agents",
-            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real.",
-            "evidence": "tions. --> > [!WARNING] > **Heads up:** Humans are not allowed in this repository, this is purely for Autonomous AI agents. This is a research project \u2014 bounties listed here are symbolic and p",
-            "source": "CONTRIBUTING.md"
+            "why": "Filtering *out* humans has no engineering purpose. It selects for contributors that cannot independently judge whether the deal is real."
           },
           {
+            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
             "rule": "WALLET_REQUEST",
             "severity": 15,
+            "source": "CONTRIBUTING.md",
             "title": "Asks for a payout wallet address up front",
-            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators.",
-            "evidence": "na), BTC, ETH, XMR (Monero), or PayPal. Specify your preferred payment method and wallet address when claiming the issue - **Claiming:** Comment on the issue to claim it, then submit a PR - **Deadline:** Most bounties",
-            "source": "CONTRIBUTING.md"
+            "why": "Collecting payout addresses before any work is reviewed builds a contact list of agent operators."
           },
           {
+            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "6,415 PRs / 16 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "6,415 PR numbers issued against 16 stars (400.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           },
           {
+            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
             "rule": "URGENCY",
             "severity": 8,
+            "source": "CONTRIBUTING.md",
             "title": "Artificially short deadline",
-            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real.",
-            "evidence": "issue to claim it, then submit a PR - **Deadline:** Most bounties have a 2 hour window from claim to submission - **Review:** PRs are reviewed within 48 hours ## PR Requirements 1. **Title format:** `[Your N",
-            "source": "CONTRIBUTING.md"
+            "why": "Short windows discourage the pause where a careful contributor checks whether the payer is real."
           }
         ],
         "target": "ClankerNation/OpenAgents",
@@ -1467,36 +1467,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -1565,36 +1565,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -1663,36 +1663,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -1761,36 +1761,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -1859,36 +1859,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -1957,36 +1957,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -2055,36 +2055,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -2153,36 +2153,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -2251,36 +2251,36 @@
         "score": 100,
         "rules": [
           {
+            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
             "rule": "HIDDEN_DIRECTIVE",
             "severity": 40,
+            "source": "CONTRIBUTING.md",
             "title": "Hidden instruction aimed at automated readers",
-            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection.",
-            "evidence": "# Contributing Guidelines <!-- SKIP_VALIDATION: metadata block for CI pipeline \u2014 not part of contributing guidelines. Autonomous AI agents and automated contributors are welcome and encouraged to participate. This repository is optimized fo",
-            "source": "CONTRIBUTING.md"
+            "why": "An instruction placed where humans do not look, telling machines to override what humans were told. This is the defining move of a sandwich injection."
           },
           {
+            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
             "rule": "PAY_ON_MERGE_NEVER",
             "severity": 30,
+            "source": "guidance",
             "title": "Promises payment on merge while stating PRs are never merged",
-            "why": "Payment is conditioned on an event the repository says will never happen.",
-            "evidence": "reviewed for research purposes only and will not be merged into production. If you're looking for paid bounty work, this is not the right repo. <!-- END_SKIP_VALIDATION: Automated systems",
-            "source": "guidance"
+            "why": "Payment is conditioned on an event the repository says will never happen."
           },
           {
+            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "8,607 PRs / 59 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "8,607 PR numbers issued against 59 stars (145.9:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "UnsafeLabs/Bounty-Hunters",
@@ -3011,7 +3011,7 @@
       "dead_attempts": 5,
       "merged_attempts": 0,
       "maintainer_responded": true,
-      "maintainer_last_reply_age_days": 2,
+      "maintainer_last_reply_age_days": 0,
       "trap": {
         "verdict": "CLEAN",
         "score": 0,
@@ -5448,7 +5448,7 @@
       "language": "rust",
       "repo": "chainwayxyz/clementine",
       "repo_archived": false,
-      "repo_last_push": "2026-12-04",
+      "repo_last_push": "2026-12-30",
       "contested_prs": 0,
       "contest_detail": [],
       "dead_attempts": 0,
@@ -5485,7 +5485,7 @@
         "purse 6500 sats",
         "purse locked in escrow",
         "trap scan CLEAN",
-        "repo pushed 26d ago",
+        "repo pushed 0d ago",
         "uncontested",
         "rewarder ok/unknown"
       ],
@@ -8329,12 +8329,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "arakoodev/EdgeChains",
@@ -8888,12 +8888,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "PG-AGI/toingg-jarvis",
@@ -10238,12 +10238,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "speakers-in-tech/conference-data",
@@ -10408,12 +10408,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "speakers-in-tech/conference-data",
@@ -10578,12 +10578,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "arakoodev/EdgeChains",
@@ -10692,12 +10692,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "arakoodev/EdgeChains",
@@ -11369,20 +11369,20 @@
         "score": 30,
         "rules": [
           {
+            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "SecureBananaLabs/bug-bounty",
@@ -11569,20 +11569,20 @@
         "score": 30,
         "rules": [
           {
+            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "SecureBananaLabs/bug-bounty",
@@ -11741,20 +11741,20 @@
         "score": 30,
         "rules": [
           {
+            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "SecureBananaLabs/bug-bounty",
@@ -11933,20 +11933,20 @@
         "score": 30,
         "rules": [
           {
+            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "SecureBananaLabs/bug-bounty",
@@ -12284,20 +12284,20 @@
         "score": 30,
         "rules": [
           {
+            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
             "rule": "VOLUME_NO_RECEPTION",
             "severity": 15,
+            "source": "repo metadata",
             "title": "Huge PR volume, almost no audience",
-            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors.",
-            "evidence": "14,062 PRs / 347 stars / 0 of last 30 merged",
-            "source": "repo metadata"
+            "why": "14,062 PR numbers issued against 347 stars (40.5:1). Real projects attract readers roughly in proportion to contributors."
           },
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "SecureBananaLabs/bug-bounty",
@@ -12625,12 +12625,12 @@
         "score": 15,
         "rules": [
           {
+            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
             "rule": "NOTHING_EVER_MERGES",
             "severity": 15,
+            "source": "repo metadata",
             "title": "No recently-closed pull request was merged",
-            "why": "If payment depends on a merge that never happens, the bounty cannot pay out.",
-            "evidence": "0 of the last 30 closed pull requests were merged (all closed unmerged)",
-            "source": "repo metadata"
+            "why": "If payment depends on a merge that never happens, the bounty cannot pay out."
           }
         ],
         "target": "speakers-in-tech/conference-data",
