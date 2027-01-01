@@ -71,9 +71,9 @@
 | keith-gardner | 1 | 0 | 0 | 0 | 0 |
 | sbddesign | 1 | 0 | 0 | 0 | 0 |
 | getAlby | 30 | 0 | 0 | 0 | 0 |
+| madin-ll | 1 | 0 | 0 | 0 | 0 |
 | ClankerNation | 11 | 0 | 0 | 2 | 2 |
 | SecureBananaLabs | 5 | 0 | 0 | 5 | 5 |
-| madin-ll | 1 | 0 | 0 | 0 | 0 |
 | highlight | 2 | 0 | 0 | 0 | 0 |
 | getdozer | 4 | 0 | 0 | 2 | 2 |
 | onyx-dot-app | 1 | 0 | 0 | 0 | 0 |
