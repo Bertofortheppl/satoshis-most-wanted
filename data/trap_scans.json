@@ -379,16 +379,15 @@
     "verdict": "TRAP"
   },
   "WillSmithTE/qdrant-qdrant": {
-    "checked_at": "2026-12-25T01:20:55Z",
-    "checked_date": "2026-12-25",
+    "checked_at": "2027-01-02T05:47:37Z",
+    "checked_date": "2027-01-02",
     "checked_files": [
       "CONTRIBUTING.md",
       "README.md",
       "docs/CONTRIBUTING.md",
       "issue #392",
       "issue #391",
-      "issue #390",
-      "issue #389"
+      "issue #390"
     ],
     "rules": [],
     "score": 0,
@@ -715,8 +714,8 @@
     "verdict": "CLEAN"
   },
   "mohan-bee/curve": {
-    "checked_at": "2026-12-25T01:20:52Z",
-    "checked_date": "2026-12-25",
+    "checked_at": "2027-01-02T05:47:34Z",
+    "checked_date": "2027-01-02",
     "checked_files": [
       "README.md",
       "issue #10",

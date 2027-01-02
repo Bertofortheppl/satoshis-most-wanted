@@ -4,7 +4,7 @@
 
 ## The Young Gun — freshest clean listing
 
-- **[Make it easier for components to be fully customized](https://github.com/getAlby/bitcoin-connect/issues/66)** — negotiable 🤝, getAlby bounty program, uncontested, first seen 2027-01-01
+- **[Make it easier for components to be fully customized](https://github.com/getAlby/bitcoin-connect/issues/66)** — negotiable 🤝, getAlby bounty program, uncontested, first seen 2027-01-02
 
 ## The wall
 
